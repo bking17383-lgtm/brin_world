@@ -1,0 +1,13 @@
+OCR BACKEND · Brin · 2026-07-12T15:28:11-07:00
+KIND=REAL
+LAW: Jane lite · bots run OCR · engines vote
+{
+        "uid": "f8f50c165dd15cbd",
+        "ok": true,
+        "chars": 16,
+        "engine": "tesseract",
+        "path": "/home/bking17383/drop_pile/eater/baseball/20260712_045759_468787_eat_1783857479101_5.jpg"
+      }
+    ]
+  }
+}

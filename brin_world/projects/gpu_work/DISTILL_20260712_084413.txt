@@ -1,0 +1,47 @@
+GPU WORK · 2026-07-12T08:44:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:42:13-07:00
+window_chars=512000 · digested_bytes=5630980 · rules=17288 · pass=764
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"Death came by sin, Bible says death reigned from Adam to Moses. Bible says by Man Came Death in Adam all die if the Gap theory is true you have death before sin, you have a serious theological problem I think a heresy."
+
+**RULE (RUNNABLE):**
+```python
+def check_gap_theory_consistency(bible_text):
+    # Check for mentions of "death" and "sin"
+    death_in_sin = "death came by sin" in bible_text.lower()
+    sin_before_death = "death reigned from Adam to Moses" in bible_text.lower()
+    
+    if not (death_in_sin and sin_before_death):
+        return False
+    else:
+        # Check for the Gap Theory implications
+        gap_theory_death_before_sin = "Gap theory is true you have death before sin" in bible_text.lower()
+        if gap_theory_death_before_sin:
+            return False
+    return True
+
+# Example usage
+bible_passage = """
+Death came by sin, Bible says death reigned from Adam to Moses. 
+Bible says by Man Came Death in Adam all die if the Gap theory is true you have death before sin,
+you have a serious theological problem I think a heresy.
+"""
+result = check_gap_theory_consistency(bible_passage)
+print("Consistent with Biblical teachings:", result)
+```
+
+This script checks if the given text is consistent with the Bible's teaching on death and sin, specifically addressing the Gap Theory.
+
+LAW: Vast earns keep · work or die · meter ≠ work

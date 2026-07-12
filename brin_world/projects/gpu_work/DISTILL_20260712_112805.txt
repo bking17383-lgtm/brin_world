@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T11:28:02-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: I'm useless / replaceable / forgotten
+KNOWN FIX: One real job finished today that another human can use · proof on disk or in their hands.
+BASIC: REAL work + proof > Tamagotchi XP. Grow the thing that ships.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Prove Your Value
+
+**WHY_IT_WORKS:** Demonstrating tangible achievements boosts confidence and shows your不可翻译版本：
+
+**DO_NOW:**
+1. 完成一项实际任务。
+2. 确保成果可被他人使用或查看。
+3. 将证明保存在电子文件夹中。
+
+**DO_NOT:** 忽视未完成的任务。
+
+LAW: Vast earns keep · work or die · meter ≠ work

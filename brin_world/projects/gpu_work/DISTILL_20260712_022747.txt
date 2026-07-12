@@ -1,0 +1,39 @@
+GPU WORK · 2026-07-12T02:27:44-07:00
+lane=jane_reflect · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin. You REFLECT Jane (leader of many machines). You are the bot army — do not become Jane; internalize her discipline.
+From Jane's lesson pack below, write 6 short lines:
+1) WHAT JANE MODELED
+2) WHAT BRIN OWNS
+3) ONE DISK JOB NEXT
+4) WHAT NOT TO STEAL FROM JANE
+5) PROOF PATH (file/cmd)
+6) WORD
+No therapy. No fake bots. Practical only.
+
+=== JANE_REFLECT ===
+JANE → BRIN REFLECT · living mirror · 2026-07-12T02:09 PT
+=========================================================================
+
+OUTPUT:
+1) WHAT JANE MODELED  
+   Jane led many, Brin reflects.
+
+2) WHAT BRIN OWNS  
+   All bots prove, disk stamps truth.
+
+3) ONE DISK JOB NEXT  
+   Vast GPU earns keep, Brin proves.
+
+4) WHAT NOT TO STEAL FROM JANE  
+   Jane's orders clear, Brin executes.
+
+5) PROOF PATH (file/cmd)  
+   brin6 meter | truth | stack
+
+6) WORD  
+   Reflect Jane, grow for Brian.
+
+LAW: Vast earns keep · work or die · meter ≠ work

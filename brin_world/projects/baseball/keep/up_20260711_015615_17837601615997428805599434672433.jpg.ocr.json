@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_015615_17837601615997428805599434672433.jpg",
+  "name": "up_20260711_015615_17837601615997428805599434672433.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 29.1,
+  "bw": true,
+  "chars": 63,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "ee PY te Ky ; seats seers Se3 max 6 i a . Ye a cv \\ y , ere ; -"
+}

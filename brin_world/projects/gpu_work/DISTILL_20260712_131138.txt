@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T13:11:22-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:06:26-07:00
+window_chars=512000 · digested_bytes=8690020 · rules=27001 · pass=1166
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.t
+
+OUTPUT:
+**QUOTE:**
+"75% of kids from Christian homes that go to public schools are going to lose their faith after one year of college. What’s in these books anyway? What are they teaching our kids? They tell them they've got evidence for evolution here's the evidence they give them evidence from fossils oh come on anybody with half a brain knows no fossil counts as evidence for evolution."
+
+**RULE:**
+Verify all scientific claims, especially those presented in educational materials. Fossils do not provide evidence for evolution; instead, many are better explained by natural processes and genetic information.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Beneficial mutations are pure imagination they don't exist in reality. You have to imagine that they happen oh wow it must have been a bunch of them too oh nobody ever shows one."
+
+**RULE:**
+Promote critical thinking and evidence-based learning. Encourage students to question claims and seek empirical validation for evolutionary concepts.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Natural selection selects if I said I'm going to select everybody in the room over 12 feet tall to survive everybody else dies. I don't have anybody to select from do I? No natural selection doesn't create."
+
+**RULE:**
+Educate on the mechanisms of evolution, emphasizing that natural selection is a conservative process and does not create new genetic information.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Survival of the fittest does not explain arrival of the fittest. And survival of the fittest I think is what's called a tautology, a sentence that means nothing."
+
+**RULE:**
+Teach students to recognize logical fallacies and understand the limitations of evolutionary theories.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Many animals have a similar forelimb structure. This is in every Biology book I've seen this one of the evidences for evolution they call it comparative anatomy."
+
+**RULE:**
+Promote critical examination of scientific evidence and encourage students to consider alternative explanations, such as common design.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Many doctors have been killed in Pensacola. Several clinics were blown up or burned down."
+
+**RULE:**
+Discuss the ethical implications of controversial topics and promote peaceful resolution of disagreements.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Natural selection is like quality control. It doesn't change it, oh no natural selection is not a creative force."
+
+**RULE:**
+Educate on the role of natural selection in maintaining species stability rather than driving evolutionary innovation.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Many kids from Christian homes lose their faith after college. We need to rescue them, and there are millions more that need rescued."
+
+**RULE:**
+Encourage open dialogue about faith and science, providing resources for students who may be struggling with these issues.
+
+**SOURCE:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

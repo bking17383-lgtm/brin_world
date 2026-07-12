@@ -1,0 +1,4 @@
+JOB · jane_email_poll_jane_hitme_dev_write_mai
+updated=2026-07-11T05:55:13-07:00
+KIND=REAL
+Jane email bot · poll + optional jane-mail send · Brin-made · Jane 1:1 wired

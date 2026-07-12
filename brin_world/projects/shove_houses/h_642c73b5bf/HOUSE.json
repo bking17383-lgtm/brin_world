@@ -1,0 +1,18 @@
+{
+  "house_id": "h_642c73b5bf",
+  "label": "away house",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "radius_m": 175.0,
+  "created": "2026-07-12T06:02:43-07:00",
+  "updated": "2026-07-12T06:02:43-07:00",
+  "last_lat": 37.7749,
+  "last_lon": -122.4194,
+  "last_accuracy_m": null,
+  "note": "auto-mint \u00b7 far from known houses",
+  "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_642c73b5bf/ITEMS.jsonl",
+  "label_mapped": "Mission, San Francisco, California",
+  "display_name": "Market Street, Civic Center, Mission, San Francisco, California, 94102, United States",
+  "geocode_source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence",
+  "geocode_as_of": "2026-07-12T16:26:50-07:00"
+}

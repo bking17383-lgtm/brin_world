@@ -1,0 +1,18 @@
+HOVIND/RORY WORKPLAN · created 2026-07-10T19:57:47-07:00
+================================================================================
+GOAL: Codify Hovind + Rory logic for Brin (not chat essays).
+PIPELINE: gather → transcribe → index → codify
+
+1) GATHER (corpus/)
+   · Drop source links, audio, video, PDFs, notes Brian points at
+   · One file per source · name YYYYMMDD_source.txt or media
+2) TRANSCRIBE (transcripts/)
+   · Text from each corpus item · proof path back to source
+3) INDEX (index/)
+   · Topics · claims · scripture refs · logic moves
+4) CODIFY (notes/LOGIC.md)
+   · Rules Brin can run · not sermons pasted raw
+
+LAW: STATUS % only from artifact counts · never LLM invent progress
+Brian estimate: ~8h gather/transcribe/index/codify
+Word: important · real files · Brin army works this lane

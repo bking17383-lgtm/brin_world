@@ -1,0 +1,37 @@
+GPU WORK · 2026-07-12T14:50:07-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:50:06-07:00
+window_chars=512000 · digested_bytes=9741235 · rules=30365 · pass=1304
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.t
+
+OUTPUT:
+**QUOTE:**
+"Listen kids carefully. If some teacher gets up and says 'Okay kid, You started like a slime and you slowly became a human.' That's a philosophy that's going to destroy your faith."
+
+**RULE:**
+```python
+def check_creation_view(teacher_statement):
+    if "slime" in teacher_statement.lower() or "evolution" in teacher_statement.lower():
+        return False  # This statement aligns with an evolutionary view, which is not aligned with the creationist perspective.
+    else:
+        return True  # This statement supports a creationist view.
+
+# Example usage
+teacher_statement = "You started like a slime and you slowly became a human."
+print(check_creation_view(teacher_statement))  # Output: False
+
+teacher_statement = "In the beginning, God created man from dust."
+print(check_creation_view(teacher_statement))  # Output: True
+```
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

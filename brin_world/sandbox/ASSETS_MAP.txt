@@ -1,0 +1,29 @@
+BRIN ASSETS MAP · 2026-07-10 · Jane · for new terminal
+================================================================================
+Do not say "no files" if ls shows names. Name what ls returns.
+
+## Lane A — Brin live spot (THIS box · penguin/CB2)
+drop_pile/transcript_lab/brin_sarah/LATEST/robots/
+  carry_2026-07-09.txt
+  carry_2026-07-10.txt
+  preload_2026-07-09T234124.json
+These ARE assets (carry + preload helper). Not empty. Not *.robot fanfic.
+
+## Lane B — Lester/Forge army (61/72)
+Source of truth: fleet/bus/jane/BOT_ARMY_CONTROL.md · FORGE_BOT_DATA_NOW.md
+61 = registered bots that had code on disk when stamped (2026-07-04)
+72 = registry definitions
+On CB2 right now those forge_*_bot files may be ELSEWHERE (CB1 / older packs / Drive backups).
+Your job: FIND orphans across fleet paths — don't invent robot_001.robot here.
+
+## Lane C — Official fleet count = 72 (Lester/Forge registry)
+61/72 = disk subset. "~90 orphans" was unvalidated — do not use.
+
+## Lane D — Brin world
+drop_pile/brin_world/  (sandbox · pack · projects · notes)
+sandbox/: README.txt · idea_1.txt · COUNT_LANES.txt · ASSETS_MAP.txt
+
+## Capacity
+Thousands. Never max 1.
+
+Word: ls honesty · official 72 · 61/72 disk · find orphans · no fanfic

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T05:02:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T05:01:40-07:00
+window_chars=512000 · digested_bytes=3308003 · rules=9911 · pass=458
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+OUTPUT:
+**QUOTE:**
+"after 10 days John Scopes was found guilty of breaking the law the law said you can't teach Evolution he claimed he did so he's found guilty he he admitted he did he was fined 100 bucks case was over later the fine was overturned on a technicality but the Judgment was not overturned the evolutionist lost the Scopes Monkey Trial"
+
+**RULE:**
+Identify and correct inaccuracies in historical accounts of the Scopes Trial, especially those that distort or misrepresent the legal and factual details. Always seek out primary sources such as court transcripts for accurate information.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_strict/20260712_045751_912757_eat_1783857471431_4.jpg",
+  "name": "20260712_045751_912757_eat_1783857471431_4.jpg",
+  "tag": "strict",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 31.0,
+  "bw": true,
+  "chars": 103,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Beni"
+  ],
+  "raw_preview": "y hi a , cz J \" \u2018 Beni i ; \u00bb a, : | if q Be ee ge? a, Y E ) Py ! | \u00a5 AB! nS abs \u2019 \u20ac ; Sin) = a i oad =."
+}

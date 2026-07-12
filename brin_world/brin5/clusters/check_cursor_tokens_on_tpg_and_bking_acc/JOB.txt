@@ -1,0 +1,4 @@
+JOB · check_cursor_tokens_on_tpg_and_bking_acc
+updated=2026-07-12T13:10:53-07:00
+KIND=REAL
+Probe tpg usage-summary + agent about · report bking authInfo/lock · stamp TOKEN_PROBE_LATEST.

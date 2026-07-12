@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_064009_17837772019984458524124765984609.jpg",
+  "name": "up_20260711_064009_17837772019984458524124765984609.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 44.8,
+  "bw": false,
+  "chars": 97,
+  "years": [],
+  "brands": [],
+  "names": [
+    "SAMSUNG"
+  ],
+  "raw_preview": "ae a ' 2a \u201d A ) ct bhp =@= ate WAG XK SAMSUNG \u2014 vm = \u2014\u2014 sib => f = > = _\u2014 r = ee Js lat Se 1 /"
+}

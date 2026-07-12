@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T08:02:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:00:43-07:00
+window_chars=512000 · digested_bytes=5190722 · rules=15850 · pass=704
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_ad_man_ted_audak
+
+OUTPUT:
+**QUOTE:**
+"all value is actually relative all valuers perceive value for those who don't speak Spanish hudaa is actually the Spanish this is actually it's not the dollar it's actually the peso in buzera a very clever buzer Street vendors decided to practice price discrimination to the detriment of any passing Gringo tourists as an advertising man I have to admire that"
+
+**RULE:**
+Value perception can be manipulated through strategic marketing and pricing strategies. Companies should understand and leverage local perceptions and cultural nuances to create perceived value, even if it means temporarily reducing their own profit margins.
+
+Source: Rory Sutherland, "Life lessons from an ad man | Rory Sutherland," [https://www.youtube.com/watch?v=audakxABYUc](https://www.youtube.com/watch?v=audakxABYUc)
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,4 @@
+JOB · devin_receipts
+updated=2026-07-12T16:28:02-07:00
+KIND=REAL
+Devin-side ACK only · stamp RECEIPTS_LATEST.

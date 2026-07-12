@@ -1,0 +1,52 @@
+GPU WORK · 2026-07-12T06:08:06-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:04:18-07:00
+window_chars=512000 · digested_bytes=3998306 · rules=12052 · pass=548
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_irrationality_te
+
+OUTPUT:
+**QUOTE:**
+"what I'm saying is here's that we make a mistake by not looking at the world nearly enough from a network perspective. In many cases, I think that uh technological problems are often marketing problems and perception problems in disguise."
+
+**RULE:**
+Analyze complex issues through a network lens rather than focusing solely on individual behaviors or technical solutions. Technologies like electronic cigarettes can fail due to social acceptance barriers, not just personal health concerns.
+
+**QUOTE:**
+"the real success of it is I got my wife to go on the same thing at the same time."
+
+**RULE:**
+Design behavioral change programs that are socially reinforcing and binary for better adherence. For instance, a diet or smoking cessation program can be more effective if participants commit collectively rather than individually.
+
+**QUOTE:**
+"the French got very worried that people were working too hard, which was causing unemployment, so they created a very French rationalistic thing, which is called, I think, the uh working time directive."
+
+**RULE:**
+Consider creating arbitrary but universally applicable laws or heuristics to address social behaviors effectively. For example, implementing a universal work week limit can be more socially reinforcing than individual daily self-regulation.
+
+**QUOTE:**
+"the Minnesota zipper merge was I I don't know whether it actually came in when Jesse Ventura the professional wrestler was governor of that state but it's a beautiful thing."
+
+**RULE:**
+Incorporate simple, intuitive heuristics into social norms to improve collective behavior. The "zipper merge" rule can reduce accidents and traffic congestion by making lane changes predictable and socially acceptable.
+
+**QUOTE:**
+"Steve Jobs was not a technologist he was a pitch man he was a brilliant salesman he was a fantastic marketer when products succeed we forget the extent to which marketing was actually instrumental or decisive in their success."
+
+**RULE:**
+Recognize that successful products often owe more to effective marketing and perception management than purely technological innovation. Companies should focus on creating compelling narratives around their products.
+
+**QUOTE:**
+"the urge to appear serious is in many ways a disaster in marketing"
+
+**RULE:**
+Embrace idiosyncrasies and counterintuitive elements in product design and marketing strategies. These can capture more attention and interest than conventional approaches, making the product or service seem more unique and appealing.
+
+LAW: Vast earns keep · work or die · meter ≠ work

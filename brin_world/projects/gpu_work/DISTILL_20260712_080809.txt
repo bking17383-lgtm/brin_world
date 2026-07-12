@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T08:08:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:04:07-07:00
+window_chars=512000 · digested_bytes=5227108 · rules=15986 · pass=710
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_
+
+OUTPUT:
+**QUOTE:**
+"Business is a game of poker, whereas in reality business is dominated by people who think it's a game of chess."
+
+**RULE:**
+Incorporate psychological and creative solutions into decision-making processes to achieve better outcomes than purely rational approaches.
+
+Source filename: /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

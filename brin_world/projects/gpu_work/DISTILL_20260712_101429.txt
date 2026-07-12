@@ -1,0 +1,64 @@
+GPU WORK · 2026-07-12T10:14:15-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:12:19-07:00
+window_chars=512000 · digested_bytes=6687442 · rules=20650 · pass=902
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_behavioural_thin
+
+OUTPUT:
+**QUOTE:**
+"Sometimes the role of advertising in terms of complementarity is simply to be gorgeous and I always say that because in a climate where we try and measure the value of every penny this argument fits very uncomfortably nonethless no one's actually told peacocks about accountancy and they continue to do what they do."
+
+**RULE:**
+Incorporate aesthetic and emotional appeal into marketing strategies without necessarily adding tangible value, as it can enhance consumer perception and satisfaction. This approach leverages the psychological benefit of beauty and elegance to boost brand confidence and customer loyalty.
+
+**SOURCE:** 20260710_rory_sutherland_behavioural_thinking_digital_zUeJoS3cTu8.txt
+
+---
+
+**QUOTE:**
+"By the way, if you allow people to pay for something contactlessly, it feels 15% cheaper."
+
+**RULE:**
+Utilize payment methods like contactless transactions to create a psychological perception of cost savings, enhancing customer satisfaction and potentially increasing sales.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Even though some statements here weren't really accurate, but as a marketing case, this is actually genius."
+
+**RULE:**
+Evaluate and refine marketing claims to maximize their psychological impact on consumers. Even if the details are not entirely factual, the overall message can be highly effective in influencing consumer behavior.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"People don't need speed. People need distractions."
+
+**RULE:**
+Implement psychological solutions to address perceived issues, such as using mirrors in elevators to occupy passengers and reduce complaints about wait times. This can be more cost-effective than technical improvements.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"By the way, this is the case that's also used in the hotel industry very widely because every time you arrive to your hotel and you find that little piece of chocolate on your pillow."
+
+**RULE:**
+Include small gestures like complimentary items or unexpected gifts to enhance customer experience and create a perception of added value, even if they do not significantly impact costs.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

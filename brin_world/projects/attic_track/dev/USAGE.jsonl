@@ -1,0 +1,67 @@
+{"t": "2026-07-12T00:49:54-07:00", "kind": "usage", "event": "door_open", "door": "bootstrap"}
+{"t": "2026-07-12T00:49:58-07:00", "kind": "usage", "event": "door_open", "door": "local-test", "source": "api"}
+{"t": "2026-07-12T00:57:53-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T00:57:53-07:00", "kind": "usage", "event": "geo_later", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T00:57:54-07:00", "kind": "usage", "event": "chrome_eyes", "door": "https://shove.hitme.dev/", "chars": 22, "title": "test", "source": "smoke"}
+{"t": "2026-07-12T00:58:12-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T00:58:12-07:00", "kind": "usage", "event": "geo_later", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T02:28:29-07:00", "kind": "usage", "event": "door_open", "door": "scrape.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T02:28:29-07:00", "kind": "usage", "event": "geo_later", "door": "scrape.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T02:28:32-07:00", "kind": "usage", "event": "door_open", "door": "scrape.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T02:28:33-07:00", "kind": "usage", "event": "geo_later", "door": "scrape.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T03:52:30-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T03:52:32-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T03:53:13-07:00", "kind": "usage", "event": "catalog_open", "door": "shove.hitme.dev", "source": "api"}
+{"t": "2026-07-12T04:17:20-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T04:17:22-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T04:17:27-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T04:17:37-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T04:17:48-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T04:17:59-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T04:18:11-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T04:19:17-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T05:19:16-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T05:19:18-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T05:19:22-07:00", "kind": "usage", "event": "catalog_open", "door": "shove.hitme.dev", "source": "api"}
+{"t": "2026-07-12T05:25:01-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T05:25:03-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T05:27:59-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T05:28:01-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:12:47-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:12:49-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:13:03-07:00", "kind": "usage", "event": "catalog_open", "door": "shove.hitme.dev", "source": "api"}
+{"t": "2026-07-12T08:13:36-07:00", "kind": "usage", "event": "video_ok", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:28:22-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:28:24-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:28:32-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T08:28:39-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T08:28:48-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T08:28:56-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T08:29:02-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T08:29:35-07:00", "kind": "usage", "event": "video_ok", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:29:57-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:29:59-07:00", "kind": "usage", "event": "catalog_open", "door": "shove.hitme.dev", "source": "api"}
+{"t": "2026-07-12T08:30:09-07:00", "kind": "usage", "event": "geo_later", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T08:31:17-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:31:25-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:31:31-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:31:40-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:31:48-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:31:57-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:32:04-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:32:12-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T08:32:23-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "home", "source": "api"}
+{"t": "2026-07-12T11:47:18-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T11:47:20-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T11:47:33-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T11:47:40-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T11:47:53-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T12:27:15-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T12:27:17-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T12:27:28-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T15:46:02-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T15:46:06-07:00", "kind": "usage", "event": "catalog_open", "door": "shove.hitme.dev", "source": "api"}
+{"t": "2026-07-12T15:46:23-07:00", "kind": "usage", "event": "door_open", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T15:46:27-07:00", "kind": "usage", "event": "geo_mapped", "door": "shove.hitme.dev", "v": "v1", "source": "api"}
+{"t": "2026-07-12T15:46:38-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}
+{"t": "2026-07-12T15:46:57-07:00", "kind": "usage", "event": "snap_ok", "door": "shove.hitme.dev", "v": "v1", "house_id": "h_375fe0393a", "source": "api"}

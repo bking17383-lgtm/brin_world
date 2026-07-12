@@ -1,0 +1,3 @@
+JOB · tpg_parachute
+KIND=REAL
+brin_tpg_parachute.sh mail

@@ -1,0 +1,13 @@
+{
+  "house_id": "home",
+  "label": "home_test_bind",
+  "lat": 37.8044,
+  "lon": -122.2712,
+  "radius_m": 175.0,
+  "items_path": "/home/bking17383/drop_pile/brin_world/projects/attic_track/ITEMS.jsonl",
+  "created": "2026-07-11T04:35:25-07:00",
+  "updated": "2026-07-11T04:35:25-07:00",
+  "note": "legacy attic_track \u00b7 bind GPS on first locate at home",
+  "last_lat": 37.8045,
+  "last_lon": -122.2713
+}

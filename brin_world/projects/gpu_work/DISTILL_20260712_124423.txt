@@ -1,0 +1,71 @@
+GPU WORK · 2026-07-12T12:44:05-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:42:12-07:00
+window_chars=512000 · digested_bytes=8414190 · rules=26161 · pass=1130
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.t
+
+OUTPUT:
+**QUOTE:**
+"Dr. Hovind, you're right about the hyperbaric conditions and plant growth. If the pre-Flood world had such conditions, plants would grow incredibly fast. But Genie Scott is wrong about the coal layers; there's just too much of it to be explained by today’s rates."
+
+**RULE:**
+Analyze geological formations using biblical timelines for accurate interpretation, rather than current environmental rates.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"Before the Flood, people lived to be over 900 years old. The bones of your face never stop growing; Jack Kazo studied this extensively. Neanderthals are just old humans with arthritis."
+
+**RULE:**
+Evaluate human fossils and skeletal remains within a biblical framework that accounts for extended lifespans before the Flood.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"Coal formation happened during the Flood. The Bible says there were green herbs over all the Earth, and we find leaves in Antarctica that shouldn't be there if today's conditions prevailed."
+
+**RULE:**
+Interpret geological formations within a pre-Flood biblical context to explain anomalies like coal deposits and fossilized plants in unlikely locations.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"X-rays are harmful, but we're constantly exposed to them from the sun. This is why many people get old and wrinkled."
+
+**RULE:**
+Educate on the dangers of x-ray exposure while highlighting natural radiation sources like sunlight.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"Before the Flood, there was a canopy of water above the firmament. This explains why people lived much longer and plants grew faster."
+
+**RULE:**
+Consider the pre-Flood canopy theory when explaining geological and biological phenomena observed in Earth's history.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"Evolution says we started off tiny, but the Bible indicates we started off bigger and got smaller over time."
+
+**RULE:**
+Contrast evolutionary theories with biblical accounts of human development to provide a comprehensive understanding.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"Lucy, the famous fossil, is actually just a chimpanzee. The knee joint and other features don't prove anything about human evolution."
+
+**RULE:**
+Critically evaluate fossil evidence using scientific methods to challenge evolutionary interpretations.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=40000 -----
+**QUOTE:**
+"The footprints found in hardened volcanic ash are human, not ape-like. This challenges the evolutionary timeline and supports a biblical interpretation."
+
+**RULE:**
+Interpret fossilized footprints within a biblical framework that aligns with historical geological events.
+
+LAW: Vast earns keep · work or die · meter ≠ work

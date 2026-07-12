@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T14:20:13-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:16:19-07:00
+window_chars=512000 · digested_bytes=9377923 · rules=29191 · pass=1256
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome
+
+OUTPUT:
+**QUOTE:**
+"Most human behavior doesn't follow physical laws. This is very good because most people are actually extraordinarily oblique and strange in their behavior."
+
+**RULE (RUNNABLE):**
+Identify and leverage psychological biases to design more effective incentives and interventions. Avoid the "physics envy" trap by recognizing that complex systems, including human behaviors, do not always respond predictably to linear inputs.
+
+Source: `20260710_rory_sutherland_behavioural_thinking_digital_zUeJoS3cTu8.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

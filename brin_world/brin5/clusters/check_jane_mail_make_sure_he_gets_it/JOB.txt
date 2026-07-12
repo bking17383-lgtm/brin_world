@@ -1,0 +1,4 @@
+JOB · check_jane_mail_make_sure_he_gets_it
+updated=2026-07-12T16:28:02-07:00
+KIND=REAL
+Disk audit of mail_nag + TPG/max-backup · make sure he gets it · no IMAP hang.

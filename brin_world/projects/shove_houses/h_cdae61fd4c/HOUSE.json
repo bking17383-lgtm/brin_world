@@ -1,0 +1,14 @@
+{
+  "house_id": "h_cdae61fd4c",
+  "label": "nyc_probe",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "radius_m": 175.0,
+  "created": "2026-07-11T04:35:36-07:00",
+  "updated": "2026-07-11T04:35:36-07:00",
+  "last_lat": 40.7128,
+  "last_lon": -74.006,
+  "last_accuracy_m": null,
+  "note": "auto-mint \u00b7 far from known houses",
+  "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_cdae61fd4c/ITEMS.jsonl"
+}

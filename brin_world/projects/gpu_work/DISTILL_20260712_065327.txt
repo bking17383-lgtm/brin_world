@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T06:53:23-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:49:33-07:00
+window_chars=512000 · digested_bytes=4497746 · rules=13646 · pass=614
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"Evolution is not part of science that's the problem. Watch this now if we prevent our students from learning what science has to offer we run the risk that they will not be able to compete effectively in college classrooms or in today's global economy."
+
+**RULE (runnable):**
+Identify and separate factual scientific observations from evolutionary theories in educational materials. Ensure that all presented information is accurate, verifiable, and based on empirical evidence. Advocate for transparency in how scientific interpretations are framed and avoid conflating interpretation with established fact.
+
+*Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt*
+
+LAW: Vast earns keep · work or die · meter ≠ work

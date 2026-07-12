@@ -1,0 +1,28 @@
+GPU WORK · 2026-07-12T06:23:32-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:20:49-07:00
+window_chars=512000 · digested_bytes=4174815 · rules=12613 · pass=572
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.tx
+
+OUTPUT:
+**QUOTE:**
+"If your parents messed up you just shut
+your mouth and go serve God with your
+life Okay Paul used Timothy in a great
+way He was an illegitimate child Never
+should have been born."
+
+**RULE:**
+Identify and address the logical fallacies in arguments by focusing on empirical evidence rather than personal attacks or irrelevant details. Always seek to understand the context and intent behind statements, especially those involving historical or scientific claims.
+
+Source: 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

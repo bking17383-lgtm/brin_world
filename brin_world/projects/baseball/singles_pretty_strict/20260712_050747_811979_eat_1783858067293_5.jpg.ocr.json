@@ -1,0 +1,21 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_050747_811979_eat_1783858067293_5.jpg",
+  "name": "20260712_050747_811979_eat_1783858067293_5.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 800,
+  "area": 480000,
+  "chroma": 95.9,
+  "bw": false,
+  "chars": 174,
+  "years": [],
+  "brands": [],
+  "names": [
+    "PaneeRs",
+    "Bey Tid",
+    "Sama"
+  ],
+  "raw_preview": "\u201cWS \\) Jie os a eee Z o -%, + ( j/\u2014____'9\u00b0 2 i PAU jj PaneeRs} Bey Tid = LS typ ; = 6 _ ae > Sama ae d os > : . OT Cee =e y. f OS iS A 5 y) X 5 * EN YA HOD. ZA 9 \\ \u20183 ae OC y"
+}

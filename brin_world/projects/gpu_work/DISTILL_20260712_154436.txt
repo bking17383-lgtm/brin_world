@@ -1,0 +1,34 @@
+GPU WORK · 2026-07-12T15:44:25-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:44:24-07:00
+window_chars=512000 · digested_bytes=10338028 · rules=32284 · pass=1382
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.
+
+OUTPUT:
+**QUOTE:**
+"fluenced thousands of people over time you don't even know about some of them and you're going to have a crowd of people gathered around you and somebody else is going to walk up and say where'd you get all them you say well I got them down yet on the earth y'all could have had one if and you have wanted one what do you want you want to win somebody to the Lord or do you want to find out who throws the ball through the hoop it just the longer I live the less some of those things matter to me"
+
+**RULE:**
+Develop a strategy for evangelism that focuses on personal impact over theological debates, emphasizing practical applications and relatable stories. Engage with diverse audiences by sharing personal experiences and adapting messages to resonate with different backgrounds.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"the world was overflowed with water and perished this world was totally annihilated by a flood every inch of ground underwater so Christians need to have an answer how could this happen where'd the water come from where did it go and where's the evidence of all this"
+
+**RULE:**
+Provide clear, accessible explanations for biblical events like the Flood, emphasizing scientific and historical context. Use multiple sources and analogies to bridge gaps in understanding between faith and science.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

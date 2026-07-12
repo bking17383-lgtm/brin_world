@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T12:56:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:54:31-07:00
+window_chars=512000 · digested_bytes=8552561 · rules=26600 · pass=1148
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.t
+
+OUTPUT:
+**QUOTE:**
+"Antic swamp there have been reports of dinosaurs in that swamp in the last 200 years there could be a few dinosaurs still alive folks. We cover lots more on that in the next session but basically God made dinosaurs with Adam and Eve they were big lizards Before the Flood Noah took them on the ark people began killing them there are very very few left today but there might be a few still around."
+
+**RULE:**
+Identify and document all reported sightings of large, unidentified creatures in remote swamps or lakes. Compare these reports to known species and consider the possibility of living dinosaurs or other extinct animals. Encourage critical thinking by evaluating both scientific and anecdotal evidence.
+
+Source filenames: 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

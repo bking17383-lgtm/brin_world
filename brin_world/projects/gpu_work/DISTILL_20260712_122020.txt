@@ -1,0 +1,55 @@
+GPU WORK · 2026-07-12T12:20:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:18:08-07:00
+window_chars=512000 · digested_bytes=8148492 · rules=25250 · pass=1094
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing
+
+OUTPUT:
+**QUOTE:** "There are exceptions to that. Even the iPhone, let's face it okay was preceded by the iPod. Consumers effectively like to migrate their behavior rather than reinventing their behavior."
+
+**RULE:** Identify and leverage consumer migration behaviors in product development to ensure new products build on familiar user experiences.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "one of the things you need to preserve is slightly odd things so in a of the 1990s you turned on the light above your head the reading light or the central light with a switch that was actually on the central console every other car you reached up and you flick the switch in the Jaguar you pressed the button to the bottom and the light came on at the top"
+
+**RULE:** Incorporate subtle, unique features into product designs that enhance user experience without overwhelming them. Highlight these features as distinctiveness markers.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "Rolls-Royce's were the only cars which still had a pedal on the floor where you dipped and undipped your headlamps rather than having a stalk uh you know"
+
+**RULE:** Introduce small, distinctive features that add value or character to products. These can set them apart in subtle yet meaningful ways.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "you know keep those things you know actually distinctiveness really matters"
+
+**RULE:** Emphasize the importance of distinctiveness in product design and marketing. Small, unique features can significantly enhance a product's appeal.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "Rolls-Royce was the last car now obviously Now cars did their headlamps automatically or you have an automatic setting but for years Rolls-Royce's were the only cars which still had a pedal on the floor where you dipped and undipped your headlamps"
+
+**RULE:** Maintain unique features that set products apart, even if they deviate from industry norms. These can become brand identifiers.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "you know and those things which I you know I always cite things like the um the double treat cookie when you check in for example"
+
+**RULE:** Use unconventional or counterintuitive elements to create memorable experiences. These can differentiate a brand and engage customers more effectively.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "you know and those things which I you know I always cite things like the um the double treat cookie when you check in for example"
+
+**RULE:** Implement surprising or unexpected elements in customer experiences to create a lasting impression. These can make brands more memorable.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "you know and those things which I you know I always cite things like the um the double treat cookie when you check in for example"
+
+**RULE:** Introduce quirky, memorable elements into customer interactions to enhance brand loyalty and engagement.
+
+LAW: Vast earns keep · work or die · meter ≠ work

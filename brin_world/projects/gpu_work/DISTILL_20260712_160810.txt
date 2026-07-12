@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T16:08:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T16:06:09-07:00
+window_chars=512000 · digested_bytes=10613747 · rules=33107 · pass=1418
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.
+
+OUTPUT:
+**QUOTE:**
+"Look, there's no contradiction here. Chapter one has plants grass trees made on day three; chapter two has them made on day six. Chapter one has birds made out of the water on day five; chapter two has them made after man on day six."
+
+**RULE:**
+Identify and resolve apparent contradictions by examining the context, such as different time frames or specific details within biblical passages. For example, Genesis 1 describes creation in a general overview, while Genesis 2 focuses more on the Garden of Eden.
+
+Source filename: `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

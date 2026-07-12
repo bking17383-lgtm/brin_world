@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T03:32:16-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:28:02-07:00
+window_chars=512000 · digested_bytes=2312117 · rules=6690 · pass=326
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+OUTPUT:
+**QUOTE:**
+"nature magazine back in April of 1970 they had gave other example where they had dated a layer of Ash called the KBS tough named after K brenen me this layer of Ash was dated at between 22 and 230 million years old. I mean for Years everybody had dated this layer of Ash and everybody agreed it's 200 you know over 200 million years old what they'll do is if you look at the picture here they will have different layers of Ash that they will assign dates to these are from volcanic eruptions lava flows or Ash layers. If you find a fossil between two layers, you can guess how old it was based upon the potassium argon date of the one above and the date of the one below sounds good doesn't work uh they Brack at the sample by the uh it's called an event horizon is the term they use for they'll say well there's a volcanic eruption and made this layer of Ash over the whole Countryside any fossils found below that layer have to be older any fossils found above this layer have to be younger sounds good and uh tell Richard leaky found a skull called the KNN m r for U they give all these the numbers kme 1470 the skull was found under the KBS tough now here everybody had been saying the KBS stuff was over 200 million years old and they find a normal human skull under it oh now you got a problem so they redated this the ash layers the KBS Stu they they would never have done redated it if it hadn't found that skull they redated the ash layers and took 10 samples and got numbers from 0.5 million to 2.64 million well first I'd like to point out that's way down from 212 and still that's a 500% error it doesn't work I mean a 500% error they'd laugh at you if you put this in a court of law."
+
+**RULE:**
+When dating fossils using the potassium-argon method, scientists often encounter significant discrepancies. For instance, the KBS tuff layer initially dated to over 200 million years old was re-evaluated after finding a human skull under it, resulting in dates ranging from 0.5 million to 2.64 million years ago—a 500% error. This inconsistency highlights the unreliability of such dating methods and suggests that they are prone to significant errors when applied to samples of unknown age.
+
+**SOURCE:** `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

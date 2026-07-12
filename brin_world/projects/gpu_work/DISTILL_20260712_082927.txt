@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T08:29:21-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:26:10-07:00
+window_chars=512000 · digested_bytes=5461282 · rules=16694 · pass=740
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_
+
+OUTPUT:
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible"
+
+**RULE (RUNNABLE):**
+Identify and reframe negative experiences or challenges to enhance perception and overall satisfaction. For instance, reframing unemployment as "a year off" for upper-middle-class individuals can significantly improve their psychological state.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

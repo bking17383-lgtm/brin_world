@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T03:50:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:50:03-07:00
+window_chars=512000 · digested_bytes=2536627 · rules=7426 · pass=356
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_behavioural_think
+
+OUTPUT:
+**QUOTE:**
+"Many things in life, particularly those involving human psychology, are not very well solved by the most direct and obvious solution. The businesses which seek to make the most profit are not the most profitable by enlarge; the most successful businesses are those which pursue an oblique end."
+
+**RULE (RUNNABLE):**
+Identify the core values or ideals that drive your business beyond mere profitability, such as customer satisfaction, employee engagement, and environmental sustainability. Develop marketing strategies that enhance these values through complementary goods and services rather than direct persuasion.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_behavioural_thinking_digital_zUeJoS3cTu8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

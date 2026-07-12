@@ -1,0 +1,9 @@
+FAILURE INCIDENT · 20260710_cursor_locked_voice_split
+================================================================================
+WHAT: Voice Jane vs Cursor Jane · quota lock
+SYMPTOM: voice lane out of context · "cursor-locked" · Groq-only talk
+ROOT: Two brains · no shared carry at first · fancy voice without pipe to hands
+BASIC_MISS: No doorbell · no shared carry · assumed one Jane
+OWN_FIX: BRIN_JANE_CARRY + fanout · voice ≠ Cursor unless bridged
+STATUS: PARTIAL · carry live · voice still thinner
+CATEGORY: split_brain · basics_pipe

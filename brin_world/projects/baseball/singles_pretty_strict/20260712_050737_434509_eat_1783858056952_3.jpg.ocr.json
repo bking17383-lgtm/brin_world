@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_050737_434509_eat_1783858056952_3.jpg",
+  "name": "20260712_050737_434509_eat_1783858056952_3.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 757,
+  "area": 454200,
+  "chroma": 25.4,
+  "bw": true,
+  "chars": 139,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "5 ites me At OP Ae \u2018 : OE: % isi \"4 Fy 4 Za \u2018td iam \u201cGa \u201c = = \u2018 IAL rw \u2014 r= A+ \"\u00a2 a. ae, . ie As a < aig \u00e9s eat. ae ee or he fx: a Si B . /"
+}

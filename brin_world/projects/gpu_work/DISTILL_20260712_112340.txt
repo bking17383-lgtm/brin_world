@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T11:23:33-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:20:25-07:00
+window_chars=512000 · digested_bytes=7458818 · rules=23138 · pass=1004
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.t
+
+OUTPUT:
+**QUOTE:**
+"things we can do folks to fix this number one you can demand that the schools cut out the pages with false information."
+
+**RULE:**
+Identify and challenge inaccuracies in school textbooks by requesting the removal of incorrect pages or adding warning stickers. Contact your local school board to propose these changes.
+
+**SOURCE:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt @off=48000
+
+LAW: Vast earns keep · work or die · meter ≠ work

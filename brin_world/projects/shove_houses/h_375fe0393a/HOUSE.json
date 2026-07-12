@@ -1,0 +1,18 @@
+{
+  "house_id": "h_375fe0393a",
+  "label": "away house",
+  "lat": 34.373517,
+  "lon": -119.0658251,
+  "radius_m": 175.0,
+  "created": "2026-07-11T04:52:31-07:00",
+  "updated": "2026-07-12T15:46:27-07:00",
+  "last_lat": 34.3735061,
+  "last_lon": -119.0657757,
+  "last_accuracy_m": 14.713000297546387,
+  "note": "auto-mint \u00b7 far from known houses",
+  "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_375fe0393a/ITEMS.jsonl",
+  "label_mapped": "Santa Paula, California",
+  "display_name": "Royal Oaks Place, Santa Paula, Ventura County, California, 93061, United States",
+  "geocode_source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence",
+  "geocode_as_of": "2026-07-12T16:26:49-07:00"
+}

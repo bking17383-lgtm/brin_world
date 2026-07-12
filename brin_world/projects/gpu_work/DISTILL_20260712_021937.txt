@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T02:19:29-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Death · meaning · why build anything
+KNOWN FIX: Name who this is for · do one act of care · keep moral lines (house, widow frame, refuse harm).
+BASIC: Purpose is practiced. Freedom to dream ≠ force-liquidate love.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Honor the Builder
+
+**WHY_IT_WORKS:** Honoring the builder's intent fosters a sense of purpose and respect.
+
+**DO_NOW:** 
+1. **Label a tool or space** with the builder’s name.
+2. **Share a story** about the builder’s life with family members.
+3. **Place a small tribute** like a stone or plant in a visible spot.
+
+**DO_NOT:** Ignore the builder's legacy by making unnecessary changes.
+
+LAW: Vast earns keep · work or die · meter ≠ work

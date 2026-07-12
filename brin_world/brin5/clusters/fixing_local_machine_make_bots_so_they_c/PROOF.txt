@@ -1,0 +1,14 @@
+LOCAL MACHINE FIX PROBE · 2026-07-12T16:24:15-07:00
+KIND=REAL
+--- lsusb ---
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+--- lsblk -o NAME,SIZE,TYPE,MOUNTPOINT ---
+NAME  SIZE TYPE MOUNTPOINT
+vda  75.9M disk /opt/google/cros-containers
+vdb    10G disk /
+--- df -h /home ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdb         10G  9.3G  424M  96% /
+--- uname -a ---
+Linux penguin 6.6.119-09251-gf81e51484dec #1 SMP PREEMPT_DYNAMIC Wed, 15 Apr 2026 08:29:49 -0700 x86_64 GNU/Linux

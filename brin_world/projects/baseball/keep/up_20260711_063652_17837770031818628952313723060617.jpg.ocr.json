@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_063652_17837770031818628952313723060617.jpg",
+  "name": "up_20260711_063652_17837770031818628952313723060617.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 39.9,
+  "bw": false,
+  "chars": 100,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "Ee ty El 7 at eae y y ieee \\\\ Tm a= & a > \u201cSs Zz a it y a ed y a a y | \u2018SG J F | a 32 | bs be on oe"
+}

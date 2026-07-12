@@ -1,0 +1,78 @@
+GPU WORK · 2026-07-12T03:20:17-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:18:03-07:00
+window_chars=512000 · digested_bytes=2084398 · rules=6022 · pass=296
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+OUTPUT:
+**QUOTE:**
+"fluenced thousands of people over time you don't even know about some of them and you're going to have a crowd of people gathered around you and somebody else is going to walk up and say where'd you get all them you say well I got them down yet on the earth y'all could have had one if and you have wanted one what do you want you want to win somebody to the Lord or do you want to find out who throws the ball through the hoop it just the longer I live the less some of those things matter to me"
+
+**RULE:**
+Develop a strategy for community outreach that focuses on personal testimonies and practical, relatable examples. Engage with diverse groups by asking open-ended questions that encourage reflection and introspection. Prioritize the relevance of spiritual matters over secondary concerns as one's life progresses.
+
+--- 
+
+**QUOTE:**
+"first night I went out there and I'm bringing folks back to the back of the tent introducing them to the soul winner this this is good man this is fun third night I believe I'm out there talking to this big old football player"
+
+**RULE:**
+Incorporate relatable stories and personal experiences when sharing your faith. Use engaging narratives that resonate with the audience, such as those involving sports or other common interests, to make the message more accessible and memorable.
+
+--- 
+
+**QUOTE:**
+"he said yeah I would I said come with me we went to the back of the tent I opened up the tent flap and there was nobody there I later found out they had been down at this it's circus you know they had been down talking to the Siamese twins"
+
+**RULE:**
+Prepare for unexpected situations by having a flexible approach. Be ready to adapt your outreach methods when faced with unforeseen circumstances, such as people being distracted or engaged in other activities. Always be prepared to revisit and follow up with those who show interest but may not have been fully attentive.
+
+--- 
+
+**QUOTE:**
+"we read the whole track to him said well la one you're a sinner you deserve to go to hell you know Christ died for you went through the whole Plan of Salvation with God's four spiritual laws at the end that had a prayer to pray said would you like to receive Christ"
+
+**RULE:**
+Provide a comprehensive and clear explanation of the plan of salvation. Use structured, step-by-step approaches to guide individuals through understanding their sinfulness, the need for redemption, and the process of accepting Jesus as savior. Ensure clarity in communication by using simple language and practical examples.
+
+--- 
+
+**QUOTE:**
+"the God of Peace shall bruise Satan under your feet shortly the grace of the Lord Jesus Christ be with you he saw an angel come down from heaven having a key to the bottomless pit and a great chain in his hand he laid hold on the dragon that old serpent which is the devil"
+
+**RULE:**
+Emphasize the ongoing battle against evil and encourage believers to stand firm in their faith. Use scriptural references and vivid imagery to illustrate the power of God's grace and protection, reminding listeners of their role in the spiritual warfare.
+
+--- 
+
+**QUOTE:**
+"Rule and reign with Christ for a thousand years then we're going to see Satan cast into the Lake of Fire forever you choose which side you want to be on I choose the win inside amen"
+
+**RULE:**
+Urge your audience to make a conscious decision about their eternal destiny. Highlight the importance of choosing the side of Christ and the promise of eternal life, while also acknowledging the consequences of choosing otherwise. Use compelling language and direct calls to action to motivate listeners.
+
+--- 
+
+**QUOTE:**
+"you could do the same thing there's no magic words just get off by yourself and just say something like Lord would you please forgive me God be merciful to me I deserve to go to hell forgive me and save me"
+
+**RULE:**
+Simplify the process of coming to faith. Encourage individuals to take a personal, direct approach in their spiritual journey, emphasizing that there are no magical words required for salvation. Provide clear instructions on how to receive Christ as one's savior.
+
+--- 
+
+**QUOTE:**
+"the Bible says in the beginning God created the Heaven that space and the Earth that's matter time space matter all made at the same time it's called a the Trinity of trinities"
+
+**RULE:**
+When discussing creation, use clear and concise language to
+
+LAW: Vast earns keep · work or die · meter ≠ work

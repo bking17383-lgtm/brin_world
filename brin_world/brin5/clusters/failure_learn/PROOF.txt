@@ -1,0 +1,6 @@
+FAILURE_LEARN · 2026-07-12T16:24:16-07:00
+KIND=REAL
+incidents=7 openish=2 fixed=4
+lessons=/home/bking17383/drop_pile/brin_world/projects/failure_corpus/lessons/LESSONS.md
+index=/home/bking17383/drop_pile/brin_world/projects/failure_corpus/index/INDEX.txt
+law=own what we touch · basics before fancy

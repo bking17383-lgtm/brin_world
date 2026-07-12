@@ -1,0 +1,34 @@
+GPU WORK · 2026-07-12T16:14:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T16:10:20-07:00
+window_chars=512000 · digested_bytes=10709142 · rules=33417 · pass=1430
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_ad_man_ted_aud
+
+OUTPUT:
+**QUOTE:**
+"the opposite of a good idea can be another good idea."
+
+**RULE (RUNNABLE):**
+Innovate by considering ideas that seem contradictory or counterintuitive. For instance, in the context of promoting electric car adoption, instead of focusing solely on range anxiety, explore solutions like treating everything in your kitchen as if it's dishwasher-proof for two years to identify what truly withstands this rigorous test and could be adopted into everyday life.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"we're perishing for want of Wonder not for want of Wonders"
+
+**RULE (RUNNABLE):**
+Revitalize products or services by focusing on the wonder and magic they can bring, rather than just their practical benefits. For example, redesign train carriages to include small desks and USB chargers along the windows, providing a balance between standing and sitting options that could enhance passenger experience without significantly altering the existing infrastructure.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_ad_man_ted_audakxABYUc.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,8 @@
+HOVIND/RORY GROW TICK · 2026-07-11T15:12:45-07:00
+event={'cluster': 'hovind_rory', 'ts': '2026-07-11T15:12:45-07:00'}
+artifacts={'cluster_corpus': 17, 'cluster_transcripts': 16, 'cluster_index': 2, 'cluster_notes': 1, 'project_corpus': 35, 'project_transcripts': 16, 'project_index': 2, 'project_notes': 1}
+hovind_corp=7 hovind_tx=7 rory_n=19
+total_artifacts=90
+pct_honest=95
+NEXT: tighten LOGIC quote→rule links
+BECAUSE: important aspect · grow grow grow · no theater

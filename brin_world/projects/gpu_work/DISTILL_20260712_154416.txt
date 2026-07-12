@@ -1,0 +1,23 @@
+GPU WORK · 2026-07-12T15:44:10-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:41:13-07:00
+window_chars=512000 · digested_bytes=10290028 · rules=32139 · pass=1376
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.
+
+OUTPUT:
+**QUOTE:**
+"Hitler's mind was captivated by evolutionary thinking. Probably since he was a boy, evolutionary ideas lie at the basis of all that is worst in mankind and in his speeches Hitler offered to send the Jews to anybody who would take them."
+
+**RULE:** Identify and challenge the influence of evolutionary theory on ideologies such as Nazism and modern political movements. Educate communities about the dangers of using scientific theories for ideological purposes, promoting critical thinking and separation of science from harmful ideologies.
+
+*Source:* 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

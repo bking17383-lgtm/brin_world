@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T13:20:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:18:28-07:00
+window_chars=512000 · digested_bytes=8826423 · rules=27483 · pass=1184
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.t
+
+OUTPUT:
+**QUOTE:**
+"if you want to keep up on the latest of what's happening in education you might want to watch the video crisis in the classroom from Eagle Forum Phyllis schley's organization now I would disagree with Phyllis on several philosophical things but I think she's got a great done great job with this video here on what's Happening so what people say what about the separation of church and state doesn't the Constitution say that there's no such phrase mentioned in the Constitution that phrase is found mentioned in a letter that Thomas Jefferson wrote to the Baptist Association in Danbury Connecticut"
+
+**RULE:**
+Review educational policies for compliance with constitutional principles, focusing on the Establishment Clause. Advocate for balanced science education that includes critical analysis of scientific theories and their historical context. Encourage teachers to present information objectively without promoting religious or philosophical views.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

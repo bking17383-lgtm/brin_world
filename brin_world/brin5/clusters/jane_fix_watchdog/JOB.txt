@@ -1,0 +1,5 @@
+JOB · jane_fix_watchdog
+Brin monitors Jane's shipped fixes (continuity / watch / nudge).
+Run: brin5 run jane_fix_watchdog
+Or:  python3 ~/jane/crew/brin_jane_fix_watchdog.py watch
+Ask Brin: watchdog · jane fixes · watch status

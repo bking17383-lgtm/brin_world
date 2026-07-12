@@ -1,0 +1,4 @@
+PROOF · cluster=brian_deal
+written=2026-07-10T05:57:52-07:00
+source=doctrine_seed
+files=README.txt,JOB.txt,handler.py,PROOF.txt

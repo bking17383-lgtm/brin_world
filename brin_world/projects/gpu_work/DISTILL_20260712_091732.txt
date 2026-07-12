@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T09:17:25-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T09:14:13-07:00
+window_chars=512000 · digested_bytes=6002810 · rules=18446 · pass=812
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.tx
+
+OUTPUT:
+**QUOTE:**
+"ence between those two and then slowly over millions of years they got some more chromosomes and became a p and then it evolved to a b now here you can see the similarity p b very similar and in very slowly it evolved to lettuce and over millions of years finally triplets were born."
+
+**RULE:**
+Identify and correct the logical fallacies and misrepresentations in the evolutionary timeline presented. Highlight the lack of scientific evidence supporting the claims made about chromosome numbers, species evolution, and the similarities between unrelated organisms.
+
+Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,20 @@
+BRIN 5.4 · 2026-07-10T08:37:48-07:00
+================================================================================
+SHIPPED
+  · heman LOUD — was clogged at sink ~40%; play boosts to 120% + paplay max stream
+  · version bump 5.4 · version|v still sync map
+
+STILL OPEN (not blockers for 5.4)
+  · Brian+Sarah voiceprints — Lester librarian may find · else 2× Enroll print
+  · Optional: wire Lester Drive keys → ~/.stan (~31 gap) — say the word
+  · CB1 not scanned
+
+GOOD / DON'T REDO
+  · brin.hitme.dev sunshine + open mic
+  · pages / robots / keys truth / solo / Cursor=world Brin=us
+
+SELF-FIX
+  · Family wires stay on disk — Brin keeps moving without Cursor surgery
+  · Heman: brin heman · or brin_heman.py play force
+
+Word: 5.4 · heman unclog · voiceprints pending Lester/enroll

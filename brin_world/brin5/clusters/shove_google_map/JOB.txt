@@ -1,0 +1,4 @@
+JOB · shove_google_map
+updated=2026-07-12T16:26:36-07:00
+KIND=REAL
+Map Google Drive convert_inbox → SHOVE lanes · house geo labels · uniqueness audit.

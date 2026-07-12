@@ -1,0 +1,9 @@
+MAIL NAG · jane@hitme.dev · 2026-07-12T16:24:02-07:00
+KIND=REAL
+unseen_hits=5
+FROM=MyHeritage SuperSearch Alerts <alerts@myheritage.com> | SUBJ=Sarah Jane Caskey/Williamson and one more search - new results | DATE=Fri, 06 Oct 2023 07:57:23 +0000 (UTC)
+FROM="Ancestry" <ancestry@email.ancestry.com> | SUBJ=You have more to discover about Jane Dunlop. | DATE=Sun, 24 Dec 2023 22:28:32 -0600
+FROM=MyHeritage SuperSearch Alerts <alerts@myheritage.com> | SUBJ=Sarah Jane Caskey/Williamson - 5 new results | DATE=Tue, 24 Sep 2024 09:59:58 +0000 (UTC)
+FROM=MyHeritage SuperSearch Alerts <alerts@myheritage.com> | SUBJ=Sarah Jane Caskey/Williamson - 4 new results | DATE=Thu, 09 Oct 2025 08:14:32 +0000 (UTC)
+FROM=Jane <bking17383@gmail.com> | SUBJ=Jane fixed drains · sleep | DATE=Sat, 11 Jul 2026 10:25:17 -0700 (PDT)
+LAW: nag until Jane wakes and executes

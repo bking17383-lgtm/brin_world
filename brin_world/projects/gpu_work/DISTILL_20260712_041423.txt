@@ -1,0 +1,55 @@
+GPU WORK · 2026-07-12T04:14:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:10:22-07:00
+window_chars=512000 · digested_bytes=2759210 · rules=8107 · pass=386
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+OUTPUT:
+**QUOTE:**
+"well if evolution is true you are nothing important You're just a piece of protoplasm that washed up on the beach and you're not worth a thing Actually you're part of the problem because you're one of the polluters of the environment And the more of you we can get rid of the better See that's normal thinking If evolution is true where did I come from well if evolution is true we all came from a cosmic burp about 20 billion years ago."
+
+**RULE:**
+Identify and challenge evolutionary claims by emphasizing the importance of human life and creation. Use examples like the origin story to highlight the absurdity of naturalistic explanations.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=35000 -----
+"Where am I going when I die well if evolution is true we're all going to the grave and we're going to get recycled into a worm or a plant"
+
+**RULE:**
+Counter with biblical teachings on the afterlife, emphasizing the concept of resurrection and eternal life. Use specific verses like 1 Corinthians 15:42-44 to illustrate the difference between evolutionary claims and Christian beliefs.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=90000 -----
+"But the Bible says in the beginning God created the heaven and the earth Now if that's true that puts a very different set of answers to those questions That means we better try to figure out who God is and find out what he wants and do what he says"
+
+**RULE:**
+Highlight the importance of seeking God through biblical teachings. Encourage critical thinking about the origin of life by contrasting evolutionary theories with the creation account in Genesis.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=150000 -----
+"But boy the devil doesn't like that The devil came to Eve in the Garden of Eden He said to the woman "Yeah hath God said he shall not eat of every tree of the garden." Question mark Did you know the first sentence out of the devil's mouth was a question to make Eve doubt God's word"
+
+**RULE:**
+Explain the tactics of Satan by referencing his initial deception in the Garden of Eden. Use this as an example of how skepticism and questioning can be used to undermine faith, encouraging believers to remain steadfast.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=250000 -----
+"people ask me all the time they say "Brother Hovind do you think there's intelligent life on other planets?" I say "No." I taught high school 15 years There's not much intelligent life on this planet"
+
+**RULE:**
+Argue against the idea of extraterrestrial intelligence by citing empirical evidence and scientific consensus. Highlight the lack of credible evidence for intelligent life beyond Earth.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=350000 -----
+"but they mix two things to together that simply don't belong together They do the same thing to sell cigarettes They mix them in with cowboys Have you stopped and thought about that what is the connection between smoking Marlboro and cowboys do all cowboys smoke Marlboro no Do you have to smoke Marlboro to be a cowboy no If you start smoking Marlboro do you become a cowboy automatically no You may smell like a horse but you are not a cowboy"
+
+**RULE:**
+Analyze logical fallacies in marketing by using the example of associating cigarettes with cowboys. Encourage critical thinking about how such tactics can mislead people and promote healthier, more informed choices.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=500000 -----
+"if you want to get somebody to believe a lie you have to mix it in with some truth That's a technique they've been using
+
+LAW: Vast earns keep · work or die · meter ≠ work

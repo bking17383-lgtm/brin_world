@@ -1,0 +1,221 @@
+source=20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+offset=16000
+len=8000
+ts=2026-07-12T08:23:27-07:00
+
+at you encourage
+people to do you basically are intent on
+convincing people to think less
+logically to think less rationally which
+I think is pretty counterintuitive to a
+lot of people especially in business
+where they're told be more rational be
+more logical I think I think what it is
+is psychology is a branch of complexity
+Theory okay and there are lots of things
+in it which are nonlinear Butterfly
+Effects small things that have a huge
+effect and there are also lots of things
+which are if you like like Yin and Yang
+in other words what I say is the
+opposite of a good idea can be another
+good
+idea you know I will say there are two
+great ways to check into a hotel one of
+them is insanely High touch and the
+other way is no touch you it' be pretty
+cool to check into a hotel where
+basically you just walked in with your
+mobile phone and unlocked your room that
+would be pretty cool it's also pretty
+cool if you go to the Mandarin Oriental
+in Hong Kong that they take you up to
+your room show you how to use the
+television the shower I hope cuz that's
+always a baffling thing and that
+actually make you a cup of tea in the
+room while you're filling out the
+paperwork at your vast desk you know
+they're both pretty great ways to check
+into a hotel they're complete opposites
+but they are distinctive I think
+understanding the fact that what we're
+trying to do is we're trying to run the
+world of business entirely to a
+reductionist kind of maths and physics
+and finance
+model you know where everything's kind
+of and everything works in straight
+lines and everything's proportionate and
+the opposite of a good idea is wrong and
+the past is a fantastic Guide to the
+future you know we're basing our
+decision making on kind of high school
+maths questions it always bothers me by
+the way that intelligence tests are
+multiple choice you know the SAT is a
+multiple choice in the US I think aren't
+they very weirdly great aunt of mine
+actually was who spent some time in the
+US I think at Princeton was actually
+involved with the guy who designed those
+kind of early intelligence tests uh by
+the way she she had her doubts one of
+the things she commented on was that
+basically if they did an intelligence
+test in which kind of white academics
+didn't come top they rejected it as a
+measure of intelligence so they found
+for example I think that Native
+Americans and African-Americans were for
+instance better at memorizing poetry
+than white people were okay and you know
+all credit to my great aunt you know
+they rejected this then as a measure of
+intelligence because it didn't fit their
+narrative but the other thing that
+bothers me well you know I'm slightly
+proud of my great aun for spotting this
+calling this out as a bit of [&nbsp;__&nbsp;] to
+abut honest um but um the other thing
+that always bothers me is that by
+definition multiple choice questions
+have a single right
+answer okay theoretically you could have
+multiple right answers and you simply
+have to choose one that is acceptable I
+guess but basically they got a right
+answer and three wrong answers that's
+how you do multiple CH questions but
+real life decisions aren't like that you
+can have multiple right answers and also
+you don't have all the information you
+need uh to answer the question contained
+within the question and some of the
+information you have which you think is
+important is actually irrelevant to
+answering the
+question so we have this kind of you
+know how when you look at those
+intelligence test sat measures IQ tests
+they're all you know two buses leave a
+bus station one travels due north they
+all have you know an assumption of
+complete proportionality and linearity
+the buses are all traveling in a
+straight line you know you have to
+calculate what time it is when the buses
+are 100 kilometers a okay and there's a
+single right
+answer and all the information in the
+question is gerain to the answer that
+you know generally there isn't any
+extraneous information which you have to
+ignore and there's a famous experiment
+actually which I think originated in
+France where they said you know this
+ship stops you know uh you know 27 goats
+get on three sheep get off then then
+they add 25 cows how old is the captain
+of the
+ship and what they found is actually
+pretty intelligent kids would not give
+the answer it is impossible to tell
+they'd assume that the information in
+the question because it's in the
+question had to be of use in formulating
+the answer
+and if you can Google it because it then
+appeared in a Chinese I think a Chinese
+School exam and it was a very
+interesting experiment done I think by a
+French philosopher or psychologist which
+is what happens if you actually just
+give people a load of data and then you
+give them a question are they so
+habituated by kind of high school
+questions to assume that what's in the
+question must therefore give you you
+know a single right answer and this is
+exactly what happened and I you know if
+you look at real life I business
+decisions which anything that involves
+human behavior it's simply you know all
+those conditions that we we are expected
+to look for in something when we call it
+scientific none of those conditions are
+met you know single right answer
+proportionality you know the scale of
+the input being proportionate to the
+scale of the effect none of those things
+are none of those things are met in real
+world decisions and yet we select and
+promote people on their ability to
+perform those artificial activities I'm
+curious if you've seen a company figure
+out how to do this better so you clearly
+are incredibly good at out of the box
+thinking thinking incredibly creatively
+all these examples are examples of where
+something was not what you would expect
+have you seen anyone actually Implement
+a way to operate where they allow their
+employees and companies to think way
+just a few really interesting stories of
+companies which have a much less topown
+in other words it's a much
+more you know you know how in evolution
+there's this theory of multi-level
+selection which is we don't just select
+for individuals or genes we select for
+groups for example two examples I've
+heard of anecdotally which are
+interesting there's a British company
+called octopus energy which also has a
+software division called Ken which is a
+kind of it's effectively a way a way of
+managing Utilities in a much more
+sophisticated pricing environment you
+know and they have extraordinary tariffs
+where you know if you charge your car
+after midnight you you know you pay a
+tiny fraction of what you pay the rest
+of the time it's very much about
+marrying supply and demand the way they
+operate is almost
+multicellular in that you have lots of
+small autonomous teams they ultimate
+brief what the objective of the company
+is is very very clear but actually they
+allow people considerable autonomy uh
+within teams of sort of 10 15 20 people
+uh in terms of how they actually achieve
+their friends uh the second example is
+Shopify where their customer service
+teams are in groups of
+10 and Toby Shannon who was the chief
+operating officer of uh Shopify modeled
+this on sports teams he said if you look
+at teams of people in sport your typical
+sport will have somewhere between sort
+of you know okay rugby might be 15 and
+soccer is 11 and cricket's 11 but
+generally teams have those double digit
+kind of team sizes and he thought there
+was something meaningful about that and
+so there although although it meant a
+you know in some ways a much less lean
+structure because in normally in a call
+center environment you'd have one person
+managing a hundred people and you had
+effectively a team leader with a team of
+10 and what was interesting that emerged
+from this is you know although you know
+he had to fight for this to an extent
+these people were extraordinarily happy
+in their jobs and extraordinarily
+motivated but also kept each other
+motivated because the teams were small
+enough where people felt kind of debts
+of obligation to their other teammates
+in other words i

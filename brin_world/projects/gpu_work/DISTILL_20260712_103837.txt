@@ -1,0 +1,43 @@
+GPU WORK · 2026-07-12T10:38:20-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:36:20-07:00
+window_chars=512000 · digested_bytes=6998585 · rules=21633 · pass=944
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:** "the Brachiosaurus was about 85 ft long and weighed between 30 and 80 tons but there's a problem the nostrils were the same size of a modern day horse's nostrils did they suffocate or was there a different atmosphere on Earth 6,000 years ago learn how the environment of the original creation vastly differed from ours today and how this allowed men to live over 900 years it produced huge plants and animals and provided perfect conditions for the growth of the dinosaurs."
+
+**RULE:** Analyze the environmental differences between the pre-flood world described by Hovind and modern Earth, focusing on atmospheric composition and its impact on large animal and plant life. Use scientific data to challenge or support claims about the suffocation risk posed by dinosaur nostrils in a different atmosphere.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=0 -----
+**QUOTE:** "the Bible says during this time the people lived over 900 years you could learn a lot in 900 years Adam spoke every language in the world well there's only one but he spoke it he's married to the prettiest girl in the world too by the way the only one there was so things were very different Before the Flood came we're going to talk about that this morning."
+
+**RULE:** Investigate historical and scientific evidence regarding human lifespans, linguistic diversity, and marriage patterns as described in various ancient texts. Compare these accounts with modern understanding of genetics, anthropology, and linguistics to evaluate their accuracy or plausibility.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=0 -----
+**QUOTE:** "the Bible says the scoffers are ignorant of how God made the heavens by his word and the Earth standing out of the water and in the water now how can the Earth be out of the water and in the water at the same time well we're going to cover that in just a moment"
+
+**RULE:** Examine the biblical text on creation, specifically Genesis 1:2, which mentions "the earth was without form and void, and darkness was over the face of the deep." Analyze this verse within the context of modern scientific understanding of Earth's formation and geology to address Hovind's claim about the Earth being both out of and in water simultaneously.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=0 -----
+**QUOTE:** "the first Earth was destroyed and God had to remake the Earth John haggy television evangelist has a huge beautiful chart about the first Earth the second Earth and the third Earth and he said the first Earth was destroyed you know when Satan fell from heaven and then God made the second Earth for Adam to live on"
+
+**RULE:** Critique Hovind's assertion that the first Earth was destroyed due to Lucifer's fall by comparing it with biblical texts such as Ezekiel 28:14, which mentions Satan's creation but not a pre-creation Earth. Use geological evidence and scientific theories about Earth's formation to challenge claims of multiple Earths.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zQ.txt @off=0 -----
+**QUOTE:** "the Gap theory was invented in 1814 by a Scottish preacher named Chalmers it is not the obvious teaching of the scripture um it violates numerous Scriptures it violates Hebrews chapter 1 it violates Exodus chapter 20 it puts death before Adam's sin it has Satan fall before day seven it has lots of problems folks"
+
+**RULE:** Research and present an objective analysis of the Gap Theory, including its historical origins, theological implications, and scientific challenges. Compare this theory with other interpretations of Genesis 1:1-2 to determine if it aligns more closely with biblical texts or modern scientific understanding.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zQ.txt @off=0 -----
+**QUOTE:** "the word let used to mean hindered
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,32 @@
+GPU WORK · 2026-07-12T06:38:07-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:37:32-07:00
+window_chars=512000 · digested_bytes=4359375 · rules=13238 · pass=596
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"we hope you've enjoyed this video series on creation, evolution and dinosaurs much. More important though than knowing all the truth and facts about science is to know the truth about whether you're going to heaven or not."
+
+**RULE:**  
+Identify key elements of Christian salvation as presented in the seminar, such as acknowledging sin, repentance, and accepting Christ as a savior, and discuss their relevance in modern contexts. Cite specific Bible verses for support.
+
+Source: 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+**QUOTE:**  
+"Welcome to our third uh video tape our session on dinosaurs and the Bible."
+
+**RULE:**  
+Examine the seminar's approach to integrating creationist views with biblical interpretations, particularly regarding dinosaur existence and Noah’s Ark. Highlight logical fallacies or unsupported claims.
+
+Source: 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

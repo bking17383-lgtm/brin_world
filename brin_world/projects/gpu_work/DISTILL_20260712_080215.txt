@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T08:02:11-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:00:43-07:00
+window_chars=512000 · digested_bytes=5190722 · rules=15850 · pass=704
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_ad_man_ted_audak
+
+OUTPUT:
+**QUOTE:**
+"all value is actually relative, all valuers perceive value for those who don't speak Spanish hudaa is actually the Spanish this is actually it's not the dollar it's actually the peso in buzer a very clever buer Street vendors decided to practice price discrimination to the detriment of any passing Gringo tourists as an advertising man I have to admire that but the first thing is all value all value is subjective."
+
+**RULE:**
+Identify and leverage perceived value over intrinsic value. In contexts where direct material improvements are limited, focus on enhancing perception or creating symbolic value through branding, marketing, and contextual communication.
+
+Source: Rory Sutherland, "Life lessons from an ad man | Rory Sutherland," [https://www.youtube.com/watch?v=audakxABYUc](https://www.youtube.com/watch?v=audakxABYUc)
+
+LAW: Vast earns keep · work or die · meter ≠ work

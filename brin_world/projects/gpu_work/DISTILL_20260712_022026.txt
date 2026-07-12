@@ -1,0 +1,34 @@
+GPU WORK · 2026-07-12T02:20:16-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:17:59-07:00
+window_chars=512000 · digested_bytes=1040512 · rules=2504 · pass=158
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+OUTPUT:
+**QUOTE:**
+"if a whole Army crossed the Red Sea there ought to be some evidence of this. Would you find evidence for the Bible being true? Well in Exodus 14 it says they're going to encamp by the Sea where God commanded them to. Exodus 14 tells us that when they went across the waters, they went on dry ground and the water was a wall on the right hand and on the left hand so they're not waiting across shallow water they're actually is a miracle."
+
+**RULE:**
+Investigate historical and geological evidence for biblical events can provide insights into their plausibility. For instance, examining the Red Sea crossing in Exodus 14 through satellite imagery and geographical features like the Gulf of Aaba supports the narrative of a miraculous event rather than natural causes alone.
+
+Source: `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+---
+
+**QUOTE:**
+"Engineers, medical people, scientific people have an obsession with solving the problems of reality when actually most problems once you reach a basic level of wealth in society most problems are actually of perception."
+
+**RULE:**
+Addressing societal issues often requires focusing on perceptual changes rather than tangible solutions. For example, enhancing public perception through marketing or education can lead to significant behavioral shifts without the need for extensive resource allocation.
+
+Source: `20260710_rory_sutherland_ad_man_ted_audakxABYUc.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

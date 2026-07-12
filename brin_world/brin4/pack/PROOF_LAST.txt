@@ -1,0 +1,12 @@
+BRIN4 PROOF AUDIT · 2026-07-10T05:59:51-07:00
+routes=9 · fail=0 · extra_dirs=[]
+============================================================
+PASS · maintenance → maintenance · /home/bking17383/drop_pile/brin_world/brin4/clusters/maintenance
+PASS · catalog → memorabilia · /home/bking17383/drop_pile/brin_world/brin4/clusters/memorabilia
+PASS · memorabilia → memorabilia · /home/bking17383/drop_pile/brin_world/brin4/clusters/memorabilia
+PASS · sandbox_gym → sandbox_gym · /home/bking17383/drop_pile/brin_world/brin4/clusters/sandbox_gym
+PASS · orphan_hunt → orphan_hunt · /home/bking17383/drop_pile/brin_world/brin4/clusters/orphan_hunt
+PASS · hovind_rory → hovind_rory · /home/bking17383/drop_pile/brin_world/brin4/clusters/hovind_rory
+PASS · brian_deal → brian_deal · /home/bking17383/drop_pile/brin_world/brin4/clusters/brian_deal
+PASS · fingers → fingers · /home/bking17383/drop_pile/brin_world/brin4/clusters/fingers
+PASS · assets_inventory → assets_inventory · /home/bking17383/drop_pile/brin_world/brin4/clusters/assets_inventory

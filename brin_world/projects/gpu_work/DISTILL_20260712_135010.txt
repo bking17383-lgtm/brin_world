@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T13:50:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:48:21-07:00
+window_chars=512000 · digested_bytes=9059762 · rules=28113 · pass=1214
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.t
+
+OUTPUT:
+**QUOTE:**
+"the Pacific Ocean is gigantic and that's just one of the oceans okay. when they climb Mount Everest 1953 they began to find something strange up near the top of Mount Everest tallest mountain that we know of in the world they began to find petrified clams in the closed position."
+
+**RULE:**
+"Examine geological formations and fossils for evidence of rapid burial, such as petrified clams found at high altitudes on Mount Everest. This supports a global flood scenario where water rapidly covered and preserved organisms, including those that typically live in shallow waters or coastal areas."
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

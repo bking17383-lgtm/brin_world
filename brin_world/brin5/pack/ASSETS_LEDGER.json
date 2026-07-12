@@ -1,0 +1,34 @@
+{
+  "updated": "2026-07-10T07:46:55-07:00",
+  "unique_api_keys": 42,
+  "keys_breakdown": {
+    "unique_lester_drive": 38,
+    "unique_jane_cb2": 11,
+    "unique_brin_brains": 5,
+    "jane_only": 4,
+    "lester_only": 31,
+    "shared": 7
+  },
+  "brin5_clusters": [
+    "assets_inventory",
+    "brian_deal",
+    "discord_companion",
+    "fingers",
+    "google_drive_scan",
+    "hovind_rory",
+    "maintenance",
+    "memorabilia",
+    "orphan_hunt",
+    "sandbox_gym",
+    "scan_orphans_on_disk"
+  ],
+  "brin5_cluster_count": 11,
+  "fleet_registry": "72 (NOT a key count)",
+  "webpages": [
+    "brin-is-happy"
+  ],
+  "webpage_urls": [
+    "https://brin.hitme.dev/pages/brin-is-happy/"
+  ],
+  "live_chat": "https://brin.hitme.dev/"
+}

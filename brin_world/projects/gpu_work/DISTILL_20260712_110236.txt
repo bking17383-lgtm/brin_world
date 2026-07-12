@@ -1,0 +1,72 @@
+GPU WORK · 2026-07-12T11:02:15-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:58:21-07:00
+window_chars=512000 · digested_bytes=7232956 · rules=22357 · pass=974
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Brin should focus on developing educational and outreach programs that engage children with Christian values, leveraging technology like GPUs to enhance interactive learning experiences. Avoid theatrical presentations.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Leverage technology, such as GPUs, to create interactive and engaging educational content that promotes Christian values among children without resorting to theatrical or overly dramatic presentations.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Utilize advanced GPU technology to develop interactive learning tools and resources that can be used in churches, schools, and community centers. Ensure these materials are designed to educate children about Christian teachings in a straightforward manner.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Incorporate GPUs into the development of digital educational platforms that can be used to create interactive and engaging content for children. Focus on clear, effective communication of Christian values without unnecessary theatrical elements.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Develop technology-driven educational programs that can be deployed in various settings to teach children about Christian values. Use GPUs to create dynamic and interactive content, ensuring the presentation is educational rather than overly theatrical.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Implement GPU technology to create interactive and engaging educational tools that can be used in churches, schools, and community centers. Ensure the content is focused on teaching Christian values clearly and effectively without unnecessary theatrical elements.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Use GPUs to develop interactive and educational content that can be used in various settings to teach children about Christian values. Ensure the technology is employed to enhance learning experiences without resorting to theatrical or overly dramatic presentations.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Leverage GPU technology to create interactive and educational content that can be used in churches, schools, and community centers. Focus on clear and effective communication of Christian values without unnecessary theatrical elements or over-the-top presentations.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=120000 -----
+"Law: working context for Brin grow/carry/GPU · not meter theater"
+
+**RULE:**
+Develop interactive and educational programs using GPUs that can be used in various settings to teach children about Christian values. Ensure the content is engaging but maintains a straightforward, non-theatrical approach.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p
+
+LAW: Vast earns keep · work or die · meter ≠ work

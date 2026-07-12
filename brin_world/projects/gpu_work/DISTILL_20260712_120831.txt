@@ -1,0 +1,75 @@
+GPU WORK · 2026-07-12T12:08:14-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:06:18-07:00
+window_chars=512000 · digested_bytes=8010318 · rules=24833 · pass=1076
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome
+
+OUTPUT:
+**QUOTE:**
+"Let's rest on our laurels for a few years. But Will isn't like that. And he takes his team to the number one restaurant in the world. And his team all start doing what we all instinctively do as human beings, which is looking for things to copy."
+
+**RULE:**
+Identify and challenge the tendency to benchmark against competitors by seeking out areas where they are underperforming and excelling in those instead.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"Reverse benchmarking is a really interesting idea. Find out what the other people are doing badly and do it really, really well."
+
+**RULE:**
+Analyze competitors' weaknesses to identify opportunities for differentiation and innovation in your own business practices.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"Warren Buffett said a wonderful thing. He said, 'Although lemmings exhibit a very foolish form of behavior, there is not a case of an individual lemming being singled out for blame. If you do the same dumb things as your competitors, you never really get held up and blamed for it.'"
+
+**RULE:**
+Embrace unconventional strategies by aligning with the crowd's mistakes to avoid individual criticism while still achieving differentiation.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"The more you are like yourself, the less you are like anyone else. Uh which makes you unique."
+
+**RULE:**
+Focus on leveraging your unique strengths and identity rather than trying to emulate others.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"Reverse benchmarking is a fundamental reframing of the thing. And this natural tendency of humans to benchmark against their competition doesn't do the market any favors because it makes categories less valuable."
+
+**RULE:**
+Reframe your approach by focusing on unique value propositions rather than competing directly with others.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"By the way, for those of you near DC or Virginia, there's now one uh somewhere over there. It's just opened. Uh one of the first ones outside the Southwest."
+
+**RULE:**
+Identify and capitalize on regional opportunities that others might overlook.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"Take the thing that everybody else is terrible at, make it brilliant."
+
+**RULE:**
+Focus on improving and excelling in areas where your competitors are weakest.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"By the way, there's a great Soviet problem-solving toolkit called Tris. Uh pioneered precisely because he was in the Soviet Union and saw the obstacles to innovation created in the Soviet Union he went and studied American innovation and asked what were the recurring patterns that you could find."
+
+**RULE:**
+Adopt an external perspective by studying successful practices from other industries or regions to identify transferable solutions.
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt @off=32000 -----
+**QUOTE:**
+"Reverse benchmarking on car rental and there's something I don't understand when I book a taxi to take me home from the airport that costs me about £60. The taxi driver comes to arrivals, he meets me if I want him to he'll push my trolley he takes me all the way to the car puts the luggage in the car and then drives me
+
+LAW: Vast earns keep · work or die · meter ≠ work

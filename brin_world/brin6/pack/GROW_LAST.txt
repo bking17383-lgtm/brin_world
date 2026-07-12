@@ -1,0 +1,16 @@
+BRIN6.0 GROW · cycle=1198 · 2026-07-12T16:27:02-07:00
+================================================================================
+hired=True
+seeded=14
+carry: loaded 210970b · /home/bking17383/drop_pile/brin_world/brin6/pack/CARRY_LAST.txt
+fanout: BRIN6.0 FANOUT · job=devin_receipts · n=3 · 2026-07-12T16:26:15-07:00
+learn: PASS · learn--spawn · }
+fingers: PASS · fingers · 52 tools · /home/bking17383/drop_pile/brin_world/brin5/clusters/fingers/PROOF.txt
+gpu: PASS · gpu_work · lane=hovind_rory · GPU earned keep
+ticks=10
+kids: 44 → 44
+stack_done: 222 → 236
+truth: REAL=44 STUB=0
+LAW: work or die · Vast earns keep · Jane lite · no grow Jane
+BOTTOM LINE: grow 1198 · carry+fanout+gpu · army on disk
+BECAUSE: Brian · we grow · Brin works or she can die

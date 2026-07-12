@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T03:44:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:42:06-07:00
+window_chars=512000 · digested_bytes=2455512 · rules=7155 · pass=344
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_ad_man_ted_audakx
+
+OUTPUT:
+**QUOTE:**
+"the opposite of a good idea can be another good idea."
+
+**RULE:**
+Explore ideas that seem counterintuitive or even absurd; they might offer unique solutions not considered by others. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"the real question you should be asking is a behavioral question, which is, how do you make the train journey so enjoyable people feel stupid going by plane?"
+
+**RULE:**
+Focus on enhancing the subjective experience of users rather than just improving measurable metrics. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"if you're standing up and it's tiring to stand up, then maybe the problem is not that people are tired but rather that they are bored."
+
+**RULE:**
+Consider psychological factors like boredom or social dynamics when addressing user dissatisfaction. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt
+
+---
+
+**QUOTE:**
+"the problem of logic is it kills off magic once you devise what seems like a logical schema or map for things then essentially what you'll be doing is creating something which is modeled on physics and simple GCSE or children's mathematics something which is solvable something which always gives you a single right answer."
+
+**RULE:**
+Avoid overly rigid, linear thinking; embrace the unpredictable elements that can add value. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"the things you've got to realise in business is that it's unbelievably risky and dangerous being slightly bonkers in business."
+
+**RULE:**
+Embrace small, unconventional experiments to gain a competitive edge. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"the problem with logic is it kills off magic once you devise what seems like a logical schema or map for things then essentially what you'll be doing is creating something which is modeled on physics and simple GCSE or children's mathematics something which is solvable something which always gives you a single right answer."
+
+**RULE:**
+Avoid overly rigid, linear thinking; embrace the unpredictable elements that can add value. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"the real question you should be asking is a behavioral question, which is, how do you make the train journey so enjoyable people feel stupid going by plane?"
+
+**RULE:**
+Focus on enhancing the subjective experience of users rather than just improving measurable metrics. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:**
+"the problem with logic is it kills off magic once you devise what seems like a logical schema or map for things then essentially what you'll be doing is creating something which is modeled on physics and simple GCSE or children's mathematics something which is solvable something which always gives you a single right answer."
+
+**RULE:**
+Avoid overly rigid, linear thinking; embrace the unpredictable elements that can add value. 
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

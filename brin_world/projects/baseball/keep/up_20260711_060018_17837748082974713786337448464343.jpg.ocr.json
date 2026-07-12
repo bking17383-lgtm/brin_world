@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_060018_17837748082974713786337448464343.jpg",
+  "name": "up_20260711_060018_17837748082974713786337448464343.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 27.9,
+  "bw": true,
+  "chars": 18,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "s at | 4 Ly 4 1 an"
+}

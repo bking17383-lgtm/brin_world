@@ -1,0 +1,27 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_strict/up_20260712_083138_17838702902798485743181372652613.jpg",
+  "name": "up_20260712_083138_17838702902798485743181372652613.jpg",
+  "tag": "strict",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 135.6,
+  "bw": false,
+  "chars": 237,
+  "years": [
+    "1951",
+    "1975"
+  ],
+  "brands": [],
+  "names": [
+    "ATHLETICS CARDS",
+    "YEARS",
+    "BASEBALL",
+    "CARDS",
+    "AMERICAN LEAGUE",
+    "NATIONAL LEAGUE"
+  ],
+  "raw_preview": "ea Soe he Sex Rd a | i \u2018 es sig ai Ng \u2018en \u201cy va\u2019 , ile ATHLETICS CARDS vidablue e - pitcher Q5 joetorre \u00a9 3rd base = Se \u201cmse = YEARS ate 8 9 ae \u2014\u2014 %..\u201cees] BASEBALL Kj is CARDS a - Wa 1951 1975 AMERICAN LEAGUE JO NATIONAL LEAGUE * eo, ="
+}

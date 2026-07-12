@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-11T21:10:28-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Bad date · weird call · trapped socially
+KNOWN FIX: Open Bad Nephew · trusted contacts first · hold for help · leave.
+BASIC: Contacts before the date. App is useless empty.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Trusted Contacts Protocol
+
+**WHY_IT_WORKS:** Establishing a support network ensures you have immediate assistance when needed.
+
+**DO_NOW:**  
+1. Share your schedule with trusted contacts.  
+2. Keep emergency numbers handy.  
+3. Practice leaving safely if uncomfortable.
+
+**DO_NOT:** Ignore your instincts or delay seeking help.
+
+LAW: Vast earns keep · work or die · meter ≠ work

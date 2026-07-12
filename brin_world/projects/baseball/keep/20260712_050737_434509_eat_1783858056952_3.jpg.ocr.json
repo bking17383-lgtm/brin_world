@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/20260712_050737_434509_eat_1783858056952_3.jpg",
+  "name": "20260712_050737_434509_eat_1783858056952_3.jpg",
+  "tag": "keep_wood",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 31.7,
+  "bw": true,
+  "chars": 90,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Gute"
+  ],
+  "raw_preview": "Me me oem: Me NS Sad a 22k? ! f yi he = = \u2019 CA q rw +74\u2014- : Gute hee be : ; he ge A wa ~ ."
+}

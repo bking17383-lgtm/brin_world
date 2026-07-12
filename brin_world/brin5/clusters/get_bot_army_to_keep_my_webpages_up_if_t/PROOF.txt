@@ -1,0 +1,14 @@
+WEBPAGES UP · 2026-07-12T16:27:01-07:00
+KIND=REAL
+job: keep webpages up · probe doors · no downtime theater
+doors=6 · down=0
+
+  [OK] hitme     200    250ms  https://hitme.dev/
+  [OK] shove     200    182ms  https://shove.hitme.dev/
+  [OK] scrape    200    232ms  https://scrape.hitme.dev/
+  [OK] brin      200    164ms  https://brin.hitme.dev/
+  [OK] jane      200    305ms  https://jane.hitme.dev/
+  [OK] jobs      200    124ms  https://hitme.dev/jobs.html
+
+BOTTOM LINE: all probed doors up · bad form avoided
+BECAUSE: stub→REAL · bot army watches pages · Jane lite

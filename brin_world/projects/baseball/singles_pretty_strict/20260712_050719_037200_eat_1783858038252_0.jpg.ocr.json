@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_050719_037200_eat_1783858038252_0.jpg",
+  "name": "20260712_050719_037200_eat_1783858038252_0.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 716,
+  "area": 429600,
+  "chroma": 29.1,
+  "bw": true,
+  "chars": 29,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "\\t\u00a2 P | =i i oe dG 4) Be 35 :"
+}

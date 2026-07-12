@@ -1,0 +1,11 @@
+brain learn 2026-07-10T05:59:48-07:00
+keys_files=['groq.env', 'gemini.env', 'openrouter.env', 'brin.env']
+proposals=8 spawn=False
+- brian_deal: negotiate with Brian
+- fingers: gather information about agency
+- assets_inventory: inventory assets
+- orphan_hunt: find orphaned robots
+- hovind_rory: investigate Hovind and Rory
+- sandbox_gym: train and test robots in a safe environment
+- new_specialist: create a new specialist cluster for key management
+- maintenance: perform maintenance on existing robots

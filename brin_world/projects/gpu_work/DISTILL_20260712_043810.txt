@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T04:38:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:34:22-07:00
+window_chars=512000 · digested_bytes=3034141 · rules=9043 · pass=422
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+OUTPUT:
+**QUOTE:**
+"Does the light cause the wind it sure does ask any weatherman the sunlight causes the ground to warm up and the air to warm up and it causes it to expand the air and the wind is cut from the sunlight God said that 4,000 years ago."
+
+**RULE (Runnable):**
+Examine natural phenomena through scientific understanding rather than attributing them directly to divine intervention. For example, recognize that sunlight influences weather patterns by warming the ground and causing air expansion, leading to wind formation.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

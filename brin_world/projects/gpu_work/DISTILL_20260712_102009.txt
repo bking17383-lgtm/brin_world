@@ -1,0 +1,23 @@
+GPU WORK · 2026-07-12T10:20:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:18:19-07:00
+window_chars=512000 · digested_bytes=6780887 · rules=20888 · pass=914
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_
+
+OUTPUT:
+**QUOTE:**
+"at you encourage people to do you basically are intent on convincing people to think less logically to think less rationally which I think is pretty counterintuitive to a lot of people especially in business where they're told be more rational be more logical."
+
+**RULE:** Encourage critical thinking and creativity by recognizing that rationality alone may not always lead to the best solutions, especially in complex human-centric environments. Promote decision-making frameworks that integrate psychological insights with traditional logic.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

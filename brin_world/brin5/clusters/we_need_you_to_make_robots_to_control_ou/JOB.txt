@@ -1,0 +1,5 @@
+JOB · we_need_you_to_make_robots_to_control_ou
+Control house Rokus via local ECP (port 8060). No payout API key.
+Sarah utility hook: https://brin.hitme.dev/pages/roku/
+Run: brin5 run we_need_you_to_make_robots_to_control_ou
+Or: python3 ~/jane/crew/roku_ecp.py devices

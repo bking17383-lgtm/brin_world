@@ -1,0 +1,49 @@
+GPU WORK · 2026-07-12T07:47:31-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T07:46:03-07:00
+window_chars=512000 · digested_bytes=5047327 · rules=15380 · pass=686
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"been tested for c14 and I've never met anybody who has but I would say that's a reasonable assumption but it is an assumption okay when the plant animal dies it doesn't get any more c14 so whatever it had begins to Decay it was decaying while it was alive but you never noticed it because it's being replenished so the balance would stay but as soon as it dies it begins to go out of balance so basically carbon dating is measuring the amount of carbon in the object with the amount of carbon in the atmosphere and getting a balance if the atmosphere is 65% and the object you're dating is only half as much they would assume it's been dead for one half life if it's only 1/4 as much it's been dead for two half lives 2 * 5730 and then it goes to a fourth to an eighth to a sixteenth so they're comparing the amount in the object with the amount in the atmosphere this is how carbon dating Works"
+
+**RULE:**
+Implement a function `carbon_date_calculator` that calculates the approximate age of organic material based on its current C14 content compared to the modern atmospheric C14 level. The function should take two parameters: `current_c14_ratio`, which is the ratio of C14 in the sample to the present-day atmosphere, and `half_life_years`, which is the half-life of C14 (5730 years). It should return the estimated age of the sample in years.
+
+```python
+def carbon_date_calculator(current_c14_ratio, half_life_years=5730):
+    """
+    Calculate the approximate age of organic material based on its current C14 content.
+    
+    Parameters:
+        current_c14_ratio (float): The ratio of C14 in the sample to the present-day atmosphere.
+        half_life_years (int): The half-life of C14, default is 5730 years.
+        
+    Returns:
+        int: Estimated age of the sample in years.
+    """
+    import math
+    
+    # Calculate number of half-lives
+    num_half_lives = -math.log(current_c14_ratio) / math.log(2)
+    
+    # Calculate age based on half-lives and half-life duration
+    estimated_age_years = int(num_half_lives * half_life_years)
+    return estimated_age_years
+
+# Example usage:
+print(carbon_date_calculator(0.5))  # Should output approximately 5730 years for one half-life
+```
+
+**Source File:** `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

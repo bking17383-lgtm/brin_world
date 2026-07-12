@@ -1,0 +1,5 @@
+BRIN5.0 PACK · 2026-07-10T10:09:32-07:00
+talk=brin5 (not brin4)
+proof_pass=False events=41 clusters=['assets_inventory', 'brian_deal', 'discord_companion', 'fingers', 'fixing_local_machine_make_bots_so_they_c', 'google_drive_scan', 'hovind_rory', 'maintenance', 'memorabilia', 'orphan_hunt', 'sandbox_gym', 'scan_orphans_on_disk']
+pct_overall=82%
+keys: brin5 keys · learn --brain · learn --brain --spawn

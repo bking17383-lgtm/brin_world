@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T07:02:59-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:58:07-07:00
+window_chars=512000 · digested_bytes=4587205 · rules=13941 · pass=626
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.tx
+
+OUTPUT:
+**QUOTE:**
+"criminal rob me isn't that exactly what it says our founding fathers gave us the Second Amendment the right to keep and bear arms the purpose of the Second Amendment is not so you can go duck hunting the purpose of the Second Amendment is so you can protect yourself if the government goes bad that's why we got it hey did you know there's an awful lot of animals that eat grass that have horns you don't need horns to eat grass but see you need the horns to explain to the lion stay off my back so I can eat the grass and that's the purpose of the Second Amendment so the citizens can explain to everybody else leave me alone I just want to work and earn my money now leave me alone right"
+
+**RULE:**
+Identify and discuss the underlying principles of the Second Amendment in the context of self-defense against government tyranny, using analogies like protecting oneself from a lion. Ensure that discussions on constitutional rights are grounded in historical intent rather than personal anecdotes or hypothetical scenarios.
+
+Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

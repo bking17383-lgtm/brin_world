@@ -1,0 +1,27 @@
+GPU WORK · 2026-07-12T05:01:09-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Alone at night · house sounds · something wrong
+KNOWN FIX: One room walk · lights on path · one trusted ping · honest status (PARTIAL ok).
+BASIC: Eyes + one human. Not more scrapes. Not spam Roku Home.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Nighttime Safety Walk
+
+**WHY_IT_WORKS:** Establishing a routine walk ensures the room is safe and visible.
+
+**DO_NOW:**  
+1. Take one trusted friend or family member.
+2. Walk through the room with lights on.
+3. Check all areas, report back honestly.
+
+**DO_NOT:**  
+- Invite more people or bring unnecessary items.
+- Leave the room until fully checked.
+
+LAW: Vast earns keep · work or die · meter ≠ work

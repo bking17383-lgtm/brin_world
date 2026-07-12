@@ -1,0 +1,91 @@
+=== BRIN 6.0 AUTONOMOUS SYSTEM KNOWLEDGE DIGEST ===
+
+📂 CATEGORY: assets_scan (10 Jobs Closed)
+ ▪ Context Sample: swarm inventory | swarm inventory | swarm inventory | swarm inventory | swarm inventory | swarm inventory | swarm inventory | swarm inventory | swarm inventory | swarm inventory
+
+📂 CATEGORY: brian_deal (10 Jobs Closed)
+ ▪ Context Sample: swarm brian deal notes | swarm brian deal notes | swarm brian deal notes | swarm brian deal notes | swarm brian deal notes | swarm brian deal notes | swarm brian deal notes | swarm brian deal notes | ...
+
+📂 CATEGORY: cbox_watch (6 Jobs Closed)
+ ▪ Context Sample: swarm watch cbox video drops · Jane too busy for phones | swarm watch cbox video drops · Jane too busy for phones | swarm watch cbox video drops · Jane too busy for phones | swarm watch cbox video dro...
+
+📂 CATEGORY: check (10 Jobs Closed)
+ ▪ Context Sample: swarm health | swarm health | swarm health | swarm health | swarm health | swarm health | swarm health | swarm health | swarm health | swarm health
+
+📂 CATEGORY: devin_receipts (45 Jobs Closed)
+ ▪ Context Sample: swarm get Devin receipts · Jane leads | brute 1/3 · job=devin_receipts · angle=A · direct proof · write strongest PROOF.txt · grow-cycle brute | brute 2/3 · job=devin_receipts · angle=B · inventory+ve...
+
+📂 CATEGORY: discord_companion (8 Jobs Closed)
+ ▪ Context Sample: swarm discord status | swarm discord status | swarm discord status | swarm discord status | swarm discord status | swarm discord status | swarm discord status | swarm discord status
+
+📂 CATEGORY: eater_scan (6 Jobs Closed)
+ ▪ Context Sample: swarm OCR eater.hitme.dev photos+video · baseball beep | swarm OCR eater.hitme.dev photos+video · baseball beep | swarm OCR eater.hitme.dev photos+video · baseball beep | swarm OCR eater.hitme.dev pho...
+
+📂 CATEGORY: failure_learn (7 Jobs Closed)
+ ▪ Context Sample: swarm learn from failure corpus | swarm learn from failure corpus | swarm learn from failure corpus | swarm learn from failure corpus | swarm learn from failure corpus | swarm learn from failure corpu...
+
+📂 CATEGORY: fear_fix (8 Jobs Closed)
+ ▪ Context Sample: swarm common fear beyond nephew | swarm common fear beyond nephew | swarm common fear beyond nephew | swarm common fear beyond nephew | swarm common fear beyond nephew | swarm common fear beyond nephe...
+
+📂 CATEGORY: fingers (10 Jobs Closed)
+ ▪ Context Sample: swarm fingers inventory | swarm fingers inventory | swarm fingers inventory | swarm fingers inventory | swarm fingers inventory | swarm fingers inventory | swarm fingers inventory | swarm fingers inve...
+
+📂 CATEGORY: fixing_local_machine (10 Jobs Closed)
+ ▪ Context Sample: swarm local usb/disk probe | swarm local usb/disk probe | swarm local usb/disk probe | swarm local usb/disk probe | swarm local usb/disk probe | swarm local usb/disk probe | swarm local usb/disk probe...
+
+📂 CATEGORY: floater_tester (7 Jobs Closed)
+ ▪ Context Sample: swarm floater smoke | swarm floater smoke | swarm floater smoke | swarm floater smoke | swarm floater smoke | swarm floater smoke | swarm floater smoke
+
+📂 CATEGORY: google_drive_scan (7 Jobs Closed)
+ ▪ Context Sample: swarm Google Drive name inventory | swarm Google Drive name inventory | swarm Google Drive name inventory | swarm Google Drive name inventory | swarm Google Drive name inventory | swarm Google Drive n...
+
+📂 CATEGORY: gpu_work (7 Jobs Closed)
+ ▪ Context Sample: swarm Vast GPU earn keep · work or die | swarm Vast GPU earn keep · work or die | swarm Vast GPU earn keep · work or die | swarm Vast GPU earn keep · work or die | swarm Vast GPU earn keep · work or d...
+
+📂 CATEGORY: hovind_rory (10 Jobs Closed)
+ ▪ Context Sample: swarm hovind/rory IMPORTANT | swarm hovind/rory IMPORTANT | swarm hovind/rory IMPORTANT | swarm hovind/rory IMPORTANT | swarm hovind/rory IMPORTANT | swarm hovind/rory IMPORTANT | swarm hovind/rory IM...
+
+📂 CATEGORY: jane_mail_check (6 Jobs Closed)
+ ▪ Context Sample: swarm make sure he gets jane mail | swarm make sure he gets jane mail | swarm make sure he gets jane mail | swarm make sure he gets jane mail | swarm make sure he gets jane mail | swarm make sure he g...
+
+📂 CATEGORY: learn (10 Jobs Closed)
+ ▪ Context Sample: swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn | swarm learn spawn
+
+📂 CATEGORY: mail_nag (8 Jobs Closed)
+ ▪ Context Sample: swarm nag jane@hitme.dev mail | swarm nag jane@hitme.dev mail | swarm nag jane@hitme.dev mail | swarm nag jane@hitme.dev mail | swarm nag jane@hitme.dev mail | swarm nag jane@hitme.dev mail | swarm na...
+
+📂 CATEGORY: maintenance (9 Jobs Closed)
+ ▪ Context Sample: swarm maintenance health | swarm maintenance health | swarm maintenance health | swarm maintenance health | swarm maintenance health | swarm maintenance health | swarm maintenance health | swarm maint...
+
+📂 CATEGORY: memorabilia (10 Jobs Closed)
+ ▪ Context Sample: swarm memorabilia catalog | swarm memorabilia catalog | swarm memorabilia catalog | swarm memorabilia catalog | swarm memorabilia catalog | swarm memorabilia catalog | swarm memorabilia catalog | swar...
+
+📂 CATEGORY: orphan_hunt (10 Jobs Closed)
+ ▪ Context Sample: swarm orphans | swarm orphans | swarm orphans | swarm orphans | swarm orphans | swarm orphans | swarm orphans | swarm orphans | swarm orphans | swarm orphans
+
+📂 CATEGORY: robot_army (9 Jobs Closed)
+ ▪ Context Sample: swarm robot army rollup | swarm robot army rollup | swarm robot army rollup | swarm robot army rollup | swarm robot army rollup | swarm robot army rollup | swarm robot army rollup | swarm robot army r...
+
+📂 CATEGORY: sandbox_gym (10 Jobs Closed)
+ ▪ Context Sample: swarm sandbox experiment | swarm sandbox experiment | swarm sandbox experiment | swarm sandbox experiment | swarm sandbox experiment | swarm sandbox experiment | swarm sandbox experiment | swarm sandb...
+
+📂 CATEGORY: scan_orphans_on_disk (10 Jobs Closed)
+ ▪ Context Sample: swarm scan orphans disk | swarm scan orphans disk | swarm scan orphans disk | swarm scan orphans disk | swarm scan orphans disk | swarm scan orphans disk | swarm scan orphans disk | swarm scan orphans...
+
+📂 CATEGORY: shove_google_map (7 Jobs Closed)
+ ▪ Context Sample: swarm map Google Drive → SHOVE lanes · house geo · unique | swarm map Google Drive → SHOVE lanes · house geo · unique | swarm map Google Drive → SHOVE lanes · house geo · unique | swarm map Google Dri...
+
+📂 CATEGORY: specialist_clusters (9 Jobs Closed)
+ ▪ Context Sample: swarm specialist inventory | swarm specialist inventory | swarm specialist inventory | swarm specialist inventory | swarm specialist inventory | swarm specialist inventory | swarm specialist inventory...
+
+📂 CATEGORY: video_edit_school (7 Jobs Closed)
+ ▪ Context Sample: swarm ffmpeg video school · cuts/web encode · no OCR | swarm ffmpeg video school · cuts/web encode · no OCR | swarm ffmpeg video school · cuts/web encode · no OCR | swarm ffmpeg video school · cuts/we...
+
+📂 CATEGORY: watchdog (10 Jobs Closed)
+ ▪ Context Sample: swarm watch | swarm watch | swarm watch | swarm watch | swarm watch | swarm watch | swarm watch | swarm watch | swarm watch | swarm watch
+
+📂 CATEGORY: webpages_up (7 Jobs Closed)
+ ▪ Context Sample: swarm keep public doors up · no downtime | swarm keep public doors up · no downtime | swarm keep public doors up · no downtime | swarm keep public doors up · no downtime | swarm keep public doors up ·...
+
+📂 CATEGORY: wisdom_test (7 Jobs Closed)
+ ▪ Context Sample: swarm weird-job wisdom exam | swarm weird-job wisdom exam | swarm weird-job wisdom exam | swarm weird-job wisdom exam | swarm weird-job wisdom exam | swarm weird-job wisdom exam | swarm weird-job wisd...

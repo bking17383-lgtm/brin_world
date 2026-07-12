@@ -1,0 +1,11 @@
+╔══════════════════════════════════════════════════════╗
+║  BRIN GROWTH METER · brin6 benchmark · 2026-07-12T16:28:11
+╠══════════════════════════════════════════════════════╣
+║  LEVEL 99  wild      XP 96460   next [████░░░░░░░░░░░░░░░░░░░░]  15.0%
+║  POWER [████████████████████] 100.0%  vs brin5/6 feel
+║  REAL 44 · STUB  0 · kids 44 · grow×1198 · stack✓244
+║  hovind/rory: READY · 100% · ctx 512000 · dig 100.0% · rules 201
+║  SINCE LAST OPEN: ▲ GROWING  ΔREAL+0 Δgrow+1 ΔXP+144 Δstack+22
+║  HIRED · cron */5 grow ON
+╚══════════════════════════════════════════════════════╝
+  type: brin6 grow | brin6 truth | meter   · Jane stays lite

@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "cluster": "cbox_watch",
+  "stub": false,
+  "new": 0,
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/cbox_watch/PROOF.txt",
+  "bl": "PASS \u00b7 cbox_watch \u00b7 new=0 \u00b7 /home/bking17383/drop_pile/brin_world/brin5/clusters/cbox_watch/PROOF.txt"
+}

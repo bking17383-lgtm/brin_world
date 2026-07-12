@@ -1,0 +1,54 @@
+GPU WORK · 2026-07-12T03:35:08-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:32:30-07:00
+window_chars=512000 · digested_bytes=2360117 · rules=6845 · pass=332
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+OUTPUT:
+**QUOTE:**
+"Remember it was the Muslims that bombed PanAm flight 103, it was the Muslims that bombed the World Trade Center in 1993, they bombed the Marine Barracks in Lebanon, they bombed military barracks in Saudi Arabia, they bombed the American embassy in Africa, they bombed the USS Cole, and they bombed the Twin Towers on 9/11. This is a dangerous religion."
+
+**RULE:**
+Identify and refute specific historical events attributed to Muslims by providing accurate timelines and context. Use reliable sources to verify claims about terrorist attacks and their perpetrators.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+--- 
+
+**QUOTE:**
+"Genesis 1 tells us on verse 12 that God made the trees, the grass, the plants on the third day. Genesis 2:7 and the Lord God formed man of the Dust of the ground and the Lord God planted a guard in Eastward and Eden and there he put the man whom he had formed."
+
+**RULE:**
+Explain the sequence of events as described in both chapters to show that they are consistent, with chapter 1 describing creation in general terms and chapter 2 focusing on details within the Garden of Eden.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+--- 
+
+**QUOTE:**
+"First Kings says Solomon had 40,000 stalls of horses for his chariots and 12,000 Horsemen. When you read the same parallel passage in 2 Chronicles it says Solomon had 4,000 stalls for horses and chariots and 12,000 Horsemen."
+
+**RULE:**
+Demonstrate that both passages are consistent by explaining that the number of stalls can be calculated based on the number of horses per chariot. Use the example of 10 horses per chariot to show how the numbers align.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+--- 
+
+**QUOTE:**
+"First Kings chapter 9 it says Solomon made a Navy of ships and they went to Ophir and they got 420 talents of gold. When you read 2 Chronicles R it says Hiram sent him ships and they went to Ophir and got 450 talents of gold."
+
+**RULE:**
+Show that both passages are consistent by explaining that the King James version uses "Hiram's Navy" while First Kings refers to Solomon's Navy, and that the total amount of gold can be accounted for over multiple trips.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

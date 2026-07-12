@@ -1,0 +1,52 @@
+GPU WORK · 2026-07-12T04:05:30-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:02:36-07:00
+window_chars=512000 · digested_bytes=2678072 · rules=7823 · pass=374
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_Y
+
+OUTPUT:
+**QUOTE:**
+"everybody assumes you're French unless you're a painter from the Middle Ages in which case you're not called Belgian at all you're called Flemish okay there're actually a lot of famous belgians but everybody assumes they're either French or they're called Flemish because they painted in the 16th century or something and interestingly for the same reason there aren't very many famous marketing campaigns to launch new Innovative products because when a product succeeds everybody forgets the fact that it was the marketing that was instrumental to its success."
+
+**RULE:**
+Identify and document the critical role of marketing in the success of innovative products. Avoid overlooking the impact of marketing by recognizing its importance, even if it is overshadowed by the final product's success.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"Steve Jobs was not a technologist he was a pitch man he was a Huer I mean this as compliments okay he was a brilliant salesman he was a fantastic marketer the tech people at Apple didn't respect him they said I don't get what Steve even does like he can't even code okay but he was absolutely brilliant in everything from product design to uh you know to uh to focusing on a limited number to extraordinary taste to giving those presentations and you know selling things as a magician effectively making making everybody believe that Apple was capable of magic and therefore you didn't need the skepticism."
+
+**RULE:**
+Acknowledge and value the role of marketing, particularly in technology companies. Recognize that effective marketing can significantly influence product success by shaping consumer perception and driving adoption.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"Marketing plays a much greater role in both the speed of adoption and the success of adoption of anything remotely new or innovative but in hindsight we forget the marketing and we don't say because of the great marketing I bought that product we go I bought it because it was a great product."
+
+**RULE:**
+Incorporate marketing into the narrative of product success. Emphasize that marketing is crucial for driving adoption, even if its impact is often overlooked in historical reflections.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"there's this huge psychological hurdle to changing Behavior or to getting people to uh adopt Behavior which is slightly unusual there was massive I mean okay one story I I then bought my my own mobile phone this would have been about n this wasn't it was 89 I was borrowing the phone it would have been about 9596 when I actually had my own mobile phone maybe 94 I'm trying to work it out and I'm on the top of a bus in London and somebody Rings me so I haven't on the I have to answer it okay so I'm speaking on a mobile phone in Oxford Street bu well the business streets in London in 1989 two people shout abuse at me from passing cars for using a mobile phone."
+
+**RULE:**
+Understand the social and psychological barriers that can affect product adoption. Recognize how societal norms and perceptions can impact the acceptance of new technologies.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"the wine box I mean you know it should have basically you know we should it keeps for weeks okay it's got its own tap you can have a glass of wine in the evening without opening a bottle and letting the other five you know five glasses go off you're not forced to become a raging alcoholic if you live alone right which you kind of are with wine bottles okay right all of these things vastly better you know keep it in the fridge d d da well you know didn't succeed entirely."
+
+**RULE:**
+Evaluate products based on their potential benefits and user experience, even when market adoption is limited. Consider the underlying value proposition and how it could be improved or marketed more effectively.
+
+----- SOURCE 20260710_rory
+
+LAW: Vast earns keep · work or die · meter ≠ work

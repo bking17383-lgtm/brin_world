@@ -1,0 +1,44 @@
+GPU WORK · 2026-07-12T12:29:13-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:26:29-07:00
+window_chars=512000 · digested_bytes=8238390 · rules=25542 · pass=1106
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_perspective_ted
+
+OUTPUT:
+**QUOTE:**
+"Those strange little signs that actually flash 35 at you occasionally accompanying with a little smiley face or a frown according to whether they you're within or outside the speed limit um those are actually more effective at preventing Road accidents than speed cameras which come with the actual threat of real punishment."
+
+**RULE:**
+Implement subtle, positive reinforcement mechanisms (like visual cues) over punitive measures for behavior modification. This approach can be more effective in changing attitudes and behaviors.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"Large organizations including government of course the largest organization of all have actually become completely disconnected with what actually matters to people."
+
+**RULE:**
+Regularly seek feedback from end-users and stakeholders to ensure that organizational strategies align with their needs and values. This can help bridge the gap between large-scale operations and individual experiences.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+
+---
+
+**QUOTE:**
+"Every religion including atheism which is a religion you see you have to believe there is no God There's no way to know that But every religion tries to answer these four fundamental questions of life Who am I where did I come from why am I here and where am I going when I die."
+
+**RULE:**
+Engage in open dialogue about the foundational questions of existence, acknowledging diverse perspectives including atheism. This can foster a more inclusive understanding of human experience.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

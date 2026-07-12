@@ -1,0 +1,80 @@
+GPU WORK · 2026-07-12T08:53:48-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:50:17-07:00
+window_chars=512000 · digested_bytes=5726980 · rules=17600 · pass=776
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"God made a perfect world, man wrecked it. When God got done looking at it, He said it was very good."
+
+**RULE:**
+Examine the geological and biological evidence for a pre-flood world with abundant landmass and diverse ecosystems that have since been altered by the flood.
+
+*Source:* 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+**QUOTE:**
+"Paul said in Second Corinthians, I knew a man who was caught up to the third heaven and he heard things that it's not lawful to utter."
+
+**RULE:**
+Consider the spiritual experiences of individuals like Paul as evidence for the existence of realms beyond our understanding.
+
+*Source:* 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+**QUOTE:**
+"God's going to fix the world back like it used to be. The wolf shall dwell with the lamb, and the leopard shall lie down with the kid."
+
+**RULE:**
+Predict future events based on biblical prophecy, such as the restoration of a harmonious natural order.
+
+*Source:* 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+**QUOTE:**
+"Paul said in Second Corinthians I knew a man who was caught up to the third heaven and he heard things that it's not lawful to utter."
+
+**RULE:**
+Reflect on the spiritual experiences of individuals like Paul as evidence for the existence of realms beyond our understanding.
+
+*Source:* 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+**QUOTE:**
+"God made this world, folks. He owns it, he makes the rules."
+
+**RULE:**
+Understand that God is sovereign over creation and has established moral laws.
+
+*Source:* 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+**QUOTE:**
+"Adam spoke every language in the world. There's only one, but he spoke it."
+
+**RULE:**
+Consider the linguistic unity of humanity before the Tower of Babel as described in Genesis.
+
+*Source:* 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+**QUOTE:**
+"Reptiles never stop growing. People stop growing when you're 16 or 18."
+
+**RULE:**
+Examine the biological implications of a world where creatures like dinosaurs could live much longer than modern animals.
+
+*Source:* 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+**QUOTE:**
+"Paul said in Second Corinthians, I knew a man who was caught up to the third heaven and he heard things that it's not lawful to utter."
+
+**RULE:**
+Reflect on the spiritual experiences of individuals like Paul as evidence for the existence of realms beyond our understanding.
+
+*Source:* 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

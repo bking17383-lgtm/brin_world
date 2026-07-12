@@ -1,0 +1,11 @@
+BRIN6.0 STATUS · ContextSwitch · OUR TEAM · 2026-07-12T02:00:01-07:00
+================================================================================
+switch=brin6.0 · archive=brin5.5
+role: check · fill-in · robot army · NEVER jane-queue
+stack: pending=15 done=1124
+kids(brin5+brin6)=36
+events=31929
+proof=/home/bking17383/drop_pile/brin_world/brin6/pack/PROOF_LAST.txt
+Dream: Jane world/fun · Brin team · more Jane later
+BOTTOM LINE: brin6.0 live · stack is the work · Jane stays clear
+BECAUSE: working switch · not chat shell

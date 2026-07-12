@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T13:14:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:11:52-07:00
+window_chars=512000 · digested_bytes=8738020 · rules=27151 · pass=1172
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.t
+
+OUTPUT:
+**QUOTE:**
+"RPM I've done a lot of Automotive work / in my time I've rebuilt a few Motors how would you like to have a motor that turns 100,000 RPM the guy who's third in the nation got saved third in the nation racing motorcycles got saved in my seminar one time."
+
+**RULE:**
+Create an interactive demonstration where students can experience the power of a high-revving engine by allowing them to safely rev up a modified motorcycle or car. Use this as a metaphor for the complexity and design evident in biological systems, emphasizing that just as the motorcycle's engine is finely tuned, so too are living organisms.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

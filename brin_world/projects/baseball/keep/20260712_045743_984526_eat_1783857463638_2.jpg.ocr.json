@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/20260712_045743_984526_eat_1783857463638_2.jpg",
+  "name": "20260712_045743_984526_eat_1783857463638_2.jpg",
+  "tag": "keep_wood",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 37.1,
+  "bw": false,
+  "chars": 129,
+  "years": [],
+  "brands": [],
+  "names": [
+    "TORE"
+  ],
+  "raw_preview": "ore TORE || EE : = ee Me 4 \u2014 = Wt on Bhs = : . | Me SN ot Nee ee > 4 [See ag \\= ; \u2018 oad \\ > G \u2018 g91n & : = un le = a os \u2014 . = : '"
+}

@@ -1,0 +1,76 @@
+GPU WORK · 2026-07-12T16:08:48-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T16:06:09-07:00
+window_chars=512000 · digested_bytes=10613747 · rules=33107 · pass=1418
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.
+
+OUTPUT:
+**QUOTE:**
+"tched
+away one guy reported that 's messenger
+told him that n the non-muslim eats in
+seven intestines while the Muslim has
+one so if you're not a Muslim you have
+seven intest this is silly okay it's
+not true Don Boyce has an excellent book
+called America's Trojan Horse about
+Islam and what a dangerous religion this
+is now look I'm not anti-muslim for the
+people I'm anti- what they teach I'm for
+truth I'm against error even if it's my
+own mother if she's 99% right and 1%
+wrong I'll praise her for the 99 and say
+Mom you're wrong on the one so I'm not
+anti I'm not anti- anybody I'm anti-
+error and what they teach is error it's
+not true remember it was the Muslims
+that bombed PanAm flight 103 it was the
+Muslims that bombed the World Trade
+Center 1993 it was the Muslims that
+bombed the Marine Barracks in Lebanon
+they bombed military barracks in Saudi
+Arabia they bombed the American emby in
+Africa they bombed the USS coal they
+bombed the Twin Towers
+9911 this is a dangerous there there you
+cannot be a good Muslim without wanting
+to kill everybody else who's not a
+Muslim that's what the Quran commands so
+get out of that religion and accept
+Jesus Christ as your savior okay next
+question are there contradictions in the
+Bible as a young Christian I just got
+saved February
+1969 and my parents sent me to the
+Methodist Church camp I started going to
+a little independent temperamental
+Baptist church and was really getting on
+fire and radical for the Lord and they
+wanted to calm me down a little bit so I
+went to this Methodist Church camp and
+the counselor there set us guys down in
+the camp and he said okay guys I'm your
+counselor for the week he said I want
+you to know I go to Illinois State
+University and he said I'm a
+humanist well I didn't know what a
+humanist was so I said does that mean you believe in humans he said well I do
+believe in humans but no that's not what
+that means I said well do you believe the
+Bible he said no he said the Bible's a good book but it contains
+contradictions"
+
+**RULE:**
+Identify and resolve apparent contradictions within religious texts by cross-referencing verses, understanding historical contexts, and considering textual variations. For example, in the Bible, discrepancies like the number of stalls for horses or the number of men killed can be reconciled through careful examination of context and additional biblical passages.
+
+Source Filenames: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

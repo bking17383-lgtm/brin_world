@@ -1,0 +1,23 @@
+GPU WORK · 2026-07-12T14:32:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:29:19-07:00
+window_chars=512000 · digested_bytes=9516097 · rules=29608 · pass=1274
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing
+
+OUTPUT:
+**QUOTE:** "Steve Jobs was not a technologist he was a pitch man. He was a brilliant salesman, a fantastic marketer when products succeed we forget the extent to which marketing was actually instrumental or decisive in their success."
+
+**RULE (RUNNABLE):**
+Identify key marketing strategies that contributed significantly to product success and highlight them in your project documentation. For instance, if you're developing a new software tool, document how a well-crafted pitch and sales approach can drive adoption even when the underlying technology might not be revolutionary.
+
+**SOURCE FILENAME:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,84 @@
+GPU WORK · 2026-07-12T02:56:10-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:56:02-07:00
+window_chars=512000 · digested_bytes=1762536 · rules=4797 · pass=254
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+OUTPUT:
+**QUOTE:**
+"Dr. Hovind taught science for 15 years, then he got his PhD in education. He’s always had a love for teaching but one thing that he's discovered is that in many of the science textbooks across America today there are some fallacies, some false information being presented."
+
+**RULE:**
+Identify and challenge any misinformation or bias in educational materials by cross-referencing with reliable scientific sources.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Evolution is a fact, not Theory. Birds arose from non-birds and humans from non-humans."
+
+**RULE:**
+Promote accurate scientific terminology by distinguishing between scientific facts and theories.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"the geologic column is actually the Bible for the evolutionist. It can only be found one place on planet Earth."
+
+**RULE:**
+Educate on the scientific method and evidence-based reasoning, emphasizing that the geologic column is a tool used by scientists to understand geological history.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"there are two interpretations of how it got there the evolutionist is going to tell you that Canyon forms slowly by a little bit of water and lots of time, millions of years."
+
+**RULE:**
+Present multiple scientific viewpoints fairly and encourage critical thinking about natural phenomena.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"the Bible warned us that was going to happen second Peter chapter 3 knowing this first there shall come in the last days scoffers."
+
+**RULE:**
+Separate scientific discussions from religious beliefs and encourage evidence-based education.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"the geologic column is actually the Bible for the evolutionist. It can only be found one place on planet Earth."
+
+**RULE:**
+Promote a balanced and evidence-based approach to teaching geological history.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"the guys who believe in evolution are continually trying to erase the line between their interpretation and the fact column."
+
+**RULE:**
+Encourage transparency and clear distinction between scientific evidence and interpretations.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

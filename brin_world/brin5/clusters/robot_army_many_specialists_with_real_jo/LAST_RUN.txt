@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "cluster": "robot_army_many_specialists_with_real_jo",
+  "event": {
+    "cluster": "robot_army_many_specialists_with_real_jo",
+    "ts": "2026-07-12T16:28:05-07:00"
+  },
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/robot_army_many_specialists_with_real_jo/PROOF.txt",
+  "bl": "PASS \u00b7 robot_army \u00b7 REAL=44 STUB=0"
+}

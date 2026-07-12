@@ -1,0 +1,235 @@
+source=20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+offset=16000
+len=8000
+ts=2026-07-12T10:18:19-07:00
+
+ou notice very
+easy to buy because you get to the end
+of the supermarket and you go oh look
+there's wine. I'll have red and white
+and I'll remember to put the white in
+the fridge and you usually don't. Okay?
+If you want to buy spirits suddenly you
+realize at that point the path
+dependency is working against you.
+You have to double back, go and find
+some mixers and then
+in the case of Pimm's of course you have
+to return all the way to the beginning
+of the store to buy seven different
+types of fruit against the direction of
+traffic in the store so you default to
+wine. An experiment interestingly in
+path dependency was done by a group of
+retailers and spirits manufacturers who
+created a cocktail pod right at the end
+of the supermarket and it was it had a
+freezer freezer full of ice. It had a
+whole rack of mixers and it had two
+baskets of lemons and limes and it just
+said cocktail pod but it was at the
+point in the supermarket where it was
+effectively alongside your what shall I
+drink tonight, what shall I offer our
+guests point rather than requiring you
+to double back.
+When they introduced that sales of
+spirits in those stores overall went up
+by about 8%.
+It's an extraordinary effect simply the
+product of path dependency. Now when all
+these when this concatenation of various
+stuff all comes together there's also
+the thing that we actually like alcohol
+and wine is the acceptable middle class
+dressing in which to consume it. Stand
+around with a glass of wine at lunchtime
+and you're seen as a bit of a bon viveur
+but basically a respectable bourgeois
+chap.
+Tequila shots in the office at lunchtime
+on the other hand
+do not convey anything of the same
+thing. So at some level we have no
+choice because of course we buy wine not
+for the effect it has on us but the
+impression it has on other people and
+that is actually a social construct over
+which we have very little control.
+But the important thing about this is
+the overstatement of individual human
+agency and the power of self-control
+when faced with external network forces.
+It's very very widely known in the
+software industry that to some extent
+market share is a huge product benefit.
+That you know there is a great advantage
+once you create the iOS ecosystem and
+you have more apps than everybody else
+that's one ecosystem and you also have
+more accessories, cases, chargers and
+strange Bluetooth sort of accessories
+than any other operating system then you
+enjoy a disproportionate advantage over
+everybody else. It's known widely in
+network externalities and known widely
+in the software industry. I would just
+contend that they're actually much more
+prevalent than we think but the fact
+that they work on us unconsciously
+causes us often to discount them.
+It also causes us I think to
+expect too much of individual effort in
+terms of behavioral change and I'll come
+to that in a second. I'll give you one
+third example of network externalities.
+It is widely believed and universally
+stated by Brits that the the English and
+English language speaking countries in
+general make very bad linguists. We just
+don't make the effort to speak and learn
+foreign languages.
+And that's generally attributed to our
+own failings or our own overconfidence,
+smugness, lack of interest.
+If you look at that from a point of view
+not of individual agency but from the
+point of view of network effects you
+know read by the way Paul
+very very good book by Paul Ormerod
+called Positive Linking which has just
+come out.
+What you suddenly realize it's a bit
+more complicated than that. First of all
+if you imagine a Dutchman considering
+whether he should learn English versus
+an Englishman deciding whether to learn
+Dutch
+the gains to the Dutchman in learning
+English
+are possibly a hundred times greater
+than vice versa. In terms of English
+will be useful to him wherever he goes
+even speaking to people for whom English
+is also not their first language. It
+will be of use to him in France. It will
+even be of more use to him in former
+Dutch colonies like South Africa for
+example or Indonesia.
+He also has a head start. He's consumed
+something like one or two probably
+10,000 hours of English language TV
+wisely with subtitles not with the idiot
+dubbing habit
+over the course of his life so English
+idiom and tonality and so forth
+everything in fact other than the
+pronunciation of the letter S will come
+fairly naturally to him.
+A friend of mine had to fly over from
+Stansted to Amsterdam regularly on a
+plane called the City Hopper which
+unfortunately had Dutch pilots which led
+to very amusing announcements. I have to
+add.
+But um
+now let's look at let's look a little
+further. To the English person wondering
+whether to learn a foreign language
+which one? The choice architecture is a
+complete mess. You can now just about
+make a case for Mandarin Chinese, maybe
+Spanish,
+Portuguese conceivably but it isn't a
+clear-cut absolutely obvious thing.
+It's extremely unlikely that there will
+be any social effects. If the Dutchman
+says to a few of his friends I'm
+thinking of improving my English he will
+find four or five other friends who say
+I agree with you let's go along and do
+something about it.
+If I suddenly conceive the urge as an
+English speaker to speak Turkish
+I'm pretty sure my friends will get
+basically give me the direction you're
+on your [&nbsp;__&nbsp;] own mate. Okay?
+Now let's take it a bit further still
+and look at further network effects
+which is let's say I put a huge amount
+of effort into learning Dutch.
+My Dutch only becomes useful to me in
+real terms not in gradations bit by bit,
+word by word, verb by verb, adjective by
+adjective. It only really becomes of any
+use whatsoever when my Dutch is better
+than the average Dutchman's English.
+And that's really really difficult
+unless you live there. Even if you do
+they will try and reply to you in
+English in any case.
+So the point that whereas a Dutchman
+actually gains from learning English
+incrementally an Englishman only gains
+from learning Dutch once he reaches some
+vital tipping point of extraordinary
+fluency
+makes the whole thing completely
+unequal. So, it's not entirely our
+fault. Uh you can add an extra uh
+dimension of confusion, which is in one
+respect, and someone wrote to me about
+this, the English are actually very good
+linguists, which is we're very good at
+understanding English when spoken by
+non-native English speakers.
+So, we have actually honed our
+linguistic skills quite readily to
+understand English when it's spoken or
+accentuated or intonated in a very
+unusual way.
+If you actually get the gender wrong in
+French,
+they don't understand what on earth
+you're talking about. If you ask for la
+limonade, they haven't got a clue.
+And then about 6 minutes later they go,
+"Ah, le limonade, now it's suddenly uh
+you know, clarity clarity has now
+descended upon me."
+Now, it's possible it's possible this is
+just frankly willful perversity on the
+part of French speakers,
+but but since there have been no
+recorded cases of willful perversity in
+France in the last 200 years, I think
+this explanation can be discounted. Um
+So, I think it's more likely to assume
+that in fact we get a lot of practice
+that we don't even realize of
+understanding people speaking English in
+a weird way.
+I mean, it's very interesting in the
+United States where people aren't
+exposed to unusual English accents,
+asking for a cup of water is almost
+impossible because I can't pronounce
+water in a way that an American can
+understand it. So, actually some of
+these utterly bizarre um differences,
+the fact that even worse was a friend of
+mine who learned Hungarian, by the way,
+which is the problem is that no
+Hungarian has ever come across a
+foreigner who's learned Hungarian
+before.
+So, he assumed that they would go, "Hi,
+I see that you are an Englishman who has
+learned Hungarian. I'm so grat-
+gratified and flattered that you have
+bothered to learn my virtually
+intractable language."
+No. They assumed he was a Hungarian, but
+just very very stupid.
+So,
+So,

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T15:08:12-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:07:22-07:00
+window_chars=512000 · digested_bytes=9920166 · rules=30950 · pass=1328
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.t
+
+OUTPUT:
+**QUOTE:**
+"Behemoth eats grass, as an ox. Some people say hey elephants eat grass and my Bible says elephant a lot of animals eat grass okay look at the next verse his strength is in his loins his force is in the naval of his belly the biggest part on him is his belly they say elephants have a big belly yep you're right hippos have a big belly brachiosaur has a big belly he has a big belly so does he yeah"
+
+**RULE:**
+Identify and compare the physical characteristics described for Behemoth in the Bible with those of known dinosaurs, such as the Brachiosaurus. Highlight discrepancies between the biblical description and scientific knowledge.
+
+Source filename: 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,37 @@
+LESTER FIND · what Brin needs · 2026-07-10T08:28:51-07:00
+================================================================================
+Brian hates redo. Honest split: RESTORE vs ONE-TIME CAPTURE vs NOT LOST.
+
+NOT LOST (already on CB2 / live)
+  ✓ brin5.3 switch + clusters + pages wire + solo map
+  ✓ sunshine on https://brin.hitme.dev/ · open mic
+  ✓ BRIN_CARRY · ASSETS_LEDGER · heman
+  ✓ ~/.stan brains (groq/gemini/openrouter/creao/discord/cloudflare…)
+  ✓ vosk models (fetched today — these WERE missing, now restored)
+  ✓ Lester vault readable: lester_keys.md (Drive)
+
+NEVER ON CB2 (not overwritten — never captured here)
+  ✗ Brian voiceprint xvectors  → no brian.json with samples in any backup
+  ✗ Sarah voiceprint xvectors → same
+  · SPEAKER_ID law existed since Jun 27 · enroll may never have been finished
+  · Drive backups have speaker CODE + law · zero profile vectors · zero .webm enroll clips
+  → ONE-TIME: Enroll print on brin.hitme.dev (Brian once · Sarah once)
+  → After that, profiles live at ~/drop_pile/voice/speakers/ — back them up to Drive
+
+RESTORABLE WITHOUT REDO (Lester can pull)
+  · ~31 unique API keys on Drive not yet in CB2 ~/.stan
+    (family unique ~42 · Jane CB2 sees 11 · Lester vault 38)
+  · Script exists: /mnt/shared/.../lester/keys_from_lester.sh
+  · Ask Jane: "wire Lester keys into stan" — no re-paste from Brian
+
+MAYBE ELSEWHERE (not scanned)
+  · CB1 may hold older speakers/ or more stan envs — need CB1 reach
+  · Puppy ≈ 0 keys expected
+
+DO NOT REDO
+  · Webpage wire · 5.3 version/v · unique-keys truth · Jane-down solo
+  · Sunshine deploy · open mic UI
+  · Cluster kids already on disk
+
+BOTTOM LINE: only real "lost/missing for Brin" that needs Brian body = voiceprints (2 enrolls).
+Keys gap = Lester restore, not Brian redo. Everything else is already here.

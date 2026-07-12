@@ -1,0 +1,3 @@
+JOB · google_drive_scan
+updated=2026-07-10T07:14:45-07:00
+Scan Google Drive / Ultra files using keys in ~/.stan only · inventory names+paths to disk · never print secret values · theorize keep/good

@@ -1,0 +1,21 @@
+SHOVE INFERENCE · 2026-07-11T01:18:55-07:00
+========================================================================
+PRODUCT: SHOVE · Part1 inventory · insurance ignored
+ITEMS.jsonl unique≈787 · INDEX rows=2064 · pending≈0
+INDEX empty/weak OCR (<8c)=375 · unlabeled=1086
+KINDS={'modern': 55, 'antique_oddball': 332, 'unknown': 400}
+DECISIONS={'KEEP': 0, 'SELL': 0, 'TOSS': 0, 'UNKNOWN': 787}
+
+PHONE SCAN CAPABILITIES (static analysis of scan.html):
+  [OK] has_inflight_guard=True
+  [OK] has_downscale=True
+  [OK] has_session_count=True
+  [OK] camera_prefers_960=True
+  [OK] jpeg_q_light=True
+
+INFERENCE:
+  · Bulk chew indexes Drive dumps (karen screenshots) — many are NOT products.
+  · Real 6k path = zone-tagged product stills via scan or inbox/<zone>/.
+  · Phone law: one still · MAX_W 960 · jpeg 0.72 · busyCapture lock · pause at 50.
+  · Server path: Gemini understand + tesseract per clear still — slow but disk-safe.
+  · Tester gap: no human QA lane → shove doctor is the stand-in.

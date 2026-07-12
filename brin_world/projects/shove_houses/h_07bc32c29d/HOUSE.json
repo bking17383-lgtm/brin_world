@@ -1,0 +1,18 @@
+{
+  "house_id": "h_07bc32c29d",
+  "label": "away house",
+  "lat": 35.1070368,
+  "lon": -120.6124103,
+  "radius_m": 175.0,
+  "created": "2026-07-11T14:46:28-07:00",
+  "updated": "2026-07-11T14:46:28-07:00",
+  "last_lat": 35.1070368,
+  "last_lon": -120.6124103,
+  "last_accuracy_m": 6.568999767303467,
+  "note": "auto-mint \u00b7 far from known houses",
+  "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_07bc32c29d/ITEMS.jsonl",
+  "label_mapped": "Grover Beach, California",
+  "display_name": "South 16th Street, Grover Beach, San Luis Obispo County, California, 93445, United States",
+  "geocode_source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence",
+  "geocode_as_of": "2026-07-12T16:26:50-07:00"
+}

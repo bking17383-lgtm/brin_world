@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T09:59:22-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T09:56:40-07:00
+window_chars=512000 · digested_bytes=6510932 · rules=20050 · pass=878
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"1500s they decided to put the Bible into English and so Erasmus and Luther and Tindale and you know the Geneva Bible and all this was made in the 14 late early 1500s and throughout the 1500s they're making copies of the Bible. They gathered around and gathered up old Scrolls that they could find and copies of the Bible and they found about 5,000 copies of scripture from countries all over the world."
+
+**RULE:**
+Create a script to list and compare the versions of the Bible that were influenced by the Alexandrian text versus those based on the Majority Text. Highlight key differences in their translations and historical contexts.
+
+Source filenames: `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

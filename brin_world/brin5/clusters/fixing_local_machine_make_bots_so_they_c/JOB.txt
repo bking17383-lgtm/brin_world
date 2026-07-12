@@ -1,0 +1,4 @@
+JOB · fixing_local_machine_make_bots_so_they_c
+updated=2026-07-10T22:43:18-07:00
+KIND=REAL
+fixing local machine. make bots so they can fix things i plug into this machine like usb to phone. go 

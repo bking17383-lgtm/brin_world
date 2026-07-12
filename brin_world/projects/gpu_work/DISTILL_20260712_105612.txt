@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T10:56:09-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:52:18-07:00
+window_chars=512000 · digested_bytes=7184956 · rules=22247 · pass=968
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"Roy Mackle believes in evolution after going over to the swamp he came back and said folks there are some dinosaurs still alive and then he said it's amazing they survive for 70 million years."
+
+**RULE:**
+Verify claims of living dinosaurs by cross-referencing with scientific databases and peer-reviewed journals. Document all sightings, including dates, locations, and descriptions, to establish a timeline of reported encounters.
+
+*Source: 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=72000*
+
+LAW: Vast earns keep · work or die · meter ≠ work

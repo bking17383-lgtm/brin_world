@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T10:26:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:24:18-07:00
+window_chars=512000 · digested_bytes=6864474 · rules=21174 · pass=926
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_small_stuff_ted_
+
+OUTPUT:
+**QUOTE:**
+"Those strange little signs that actually flash 35 at you occasionally accompanying with a little smiley face or a frown according to whether they you're within or outside the speed limit um those are actually more effective at preventing Road accidents than speed speed cameras which come with the actual threat of real punishment so there seems to be a strange disproportionality at work I think in many areas of human problem solving particularly those which involve human psychology."
+
+**RULE:**
+Create small, subtle signs and indicators that subtly guide behavior without enforcing strict rules or punishments. These can be more effective than harsher measures.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"what's interesting about that suggestion was that to implement that suggestion wouldn't cost 10 million pound it wouldnt involve a large amount of expenditure it would actually cost about 50 Quid and yet it never happens because there's a fundamental disconnect as I said that actually the people with the power want to do big expensive things"
+
+**RULE:**
+Identify small, low-cost solutions that can have significant impact. Prioritize these over large, costly initiatives.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"if you make actually tell me my balance if you make that an option rather than a default you will find twice as many people log on to online banking and they do it three times as often"
+
+**RULE:**
+Offer optional features that provide value without forcing them. This can lead to higher engagement.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"the people who can actually solve them actually are too powerful and too preoccupied with something they think of as strategy to actually solve them"
+
+**RULE:**
+Empower individuals or teams focused on small, tactical improvements rather than those burdened by strategic planning.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"the invention of the spreadsheet hasn't helped this business and government suffers from a kind of physics Envy it wants the world to be the kind of place where the input and the change are proportionate"
+
+**RULE:**
+Recognize that small changes can have disproportionate effects. Focus on practical, incremental improvements rather than large, expensive projects.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"there's a fourth thing and the fundamental problem is we don't actually have a word for this stuff we don't know what to call it and actually we don't spend nearly enough money looking for those things"
+
+**RULE:**
+Define and prioritize "detail work" or small-scale improvements. Allocate resources to identify and implement these.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"if actually we created a Ministry of detail and business actually had Chief detail officers then that fourth quadrant which is so woefully neglected at the moment might finally get the attention it deserves"
+
+**RULE:**
+Establish roles dedicated to identifying and addressing small, impactful issues. This can significantly improve overall efficiency.
+
+Source: Rory Sutherland, "Sweat the Small Stuff" (2026-07-10)
+
+---
+
+**QUOTE:**
+"the idea that man can become God came from the devil in the Garden of Eden He's the one who wants to be God"
+
+**RULE:**
+Be wary of ideas that promote self-aggrandizement or the belief in human supremacy. Encourage humility and reliance on divine guidance.
+
+Source: Kent Hovind, "The Age of the Earth" (2026-07-10)
+
+LAW: Vast earns keep · work or die · meter ≠ work

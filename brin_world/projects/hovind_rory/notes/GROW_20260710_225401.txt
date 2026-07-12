@@ -1,0 +1,8 @@
+HOVIND/RORY GROW TICK · 2026-07-10T22:54:01-07:00
+event={'cluster': 'hovind_rory', 'ts': '2026-07-10T22:54:01-07:00'}
+artifacts={'cluster_corpus': 8, 'cluster_transcripts': 7, 'cluster_index': 1, 'cluster_notes': 1, 'project_corpus': 16, 'project_transcripts': 7, 'project_index': 1, 'project_notes': 1}
+hovind_corp=7 hovind_tx=7 rory_n=0
+total_artifacts=42
+pct_honest=80
+NEXT: drop Rory YouTube URL → corpus/rory/
+BECAUSE: important aspect · grow grow grow · no theater

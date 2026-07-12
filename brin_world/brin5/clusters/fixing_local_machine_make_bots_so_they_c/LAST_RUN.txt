@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "cluster": "fixing_local_machine_make_bots_so_they_c",
+  "event": {
+    "cluster": "fixing_local_machine_make_bots_so_they_c",
+    "ts": "2026-07-12T16:24:15-07:00"
+  },
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/fixing_local_machine_make_bots_so_they_c/PROOF.txt",
+  "bl": "PASS \u00b7 local_machine_probe \u00b7 /home/bking17383/drop_pile/brin_world/brin5/clusters/fixing_local_machine_make_bots_so_they_c/PROOF.txt"
+}

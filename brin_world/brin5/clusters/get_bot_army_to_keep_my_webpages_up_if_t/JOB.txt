@@ -1,0 +1,4 @@
+JOB · get_bot_army_to_keep_my_webpages_up_if_t
+updated=2026-07-12T16:27:01-07:00
+KIND=REAL
+Probe public hitme doors · stamp DOWN alerts · basics uptime.

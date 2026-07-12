@@ -1,0 +1,52 @@
+SHOVE DOCTOR · 2026-07-11T01:18:56-07:00
+========================================================================
+STAND-IN TESTER · no good human QA lane
+
+── INFERENCE ──
+SHOVE INFERENCE · 2026-07-11T01:18:55-07:00
+========================================================================
+PRODUCT: SHOVE · Part1 inventory · insurance ignored
+ITEMS.jsonl unique≈787 · INDEX rows=2064 · pending≈0
+INDEX empty/weak OCR (<8c)=375 · unlabeled=1086
+KINDS={'modern': 55, 'antique_oddball': 332, 'unknown': 400}
+DECISIONS={'KEEP': 0, 'SELL': 0, 'TOSS': 0, 'UNKNOWN': 787}
+
+PHONE SCAN CAPABILITIES (static analysis of scan.html):
+  [OK] has_inflight_guard=True
+  [OK] has_downscale=True
+  [OK] has_session_count=True
+  [OK] camera_prefers_960=True
+  [OK] jpeg_q_light=True
+
+INFERENCE:
+  · Bulk chew indexes Drive dumps (karen screenshots) — many are NOT products.
+  · Real 6k path = zone-tagged product stills via scan or inbox/<zone>/.
+  · Phone law: one still · MAX_W 960 · jpeg 0.72 · busyCapture lock · pause at 50.
+  · Server path: Gemini understand + tesseract per clear still — slow but disk-safe.
+  · Tester gap: no human QA lane → shove doctor is the stand-in.
+
+
+── BUGS ──
+SHOVE BUG DETECTORS · 2026-07-11T01:18:55-07:00
+========================================================================
+count=0 · HIGH=0 MED=0 LOW=0 INFO=0
+
+(no detectors fired)
+
+── SELF-TEST ──
+{
+  "ok": true,
+  "file": "/home/bking17383/drop_pile/drawer_index/inbox/workshop/shove_selftest_1783757935.jpg",
+  "ocr_chars": 35,
+  "ocr_ms": 1014,
+  "uid": "upc_012345678905_0b2c27",
+  "kind": "modern",
+  "where": "workshop",
+  "name": "SHOVE TEST UPC 012345678905 MODEL A",
+  "font_err": "",
+  "img_ok": true
+}
+
+VERDICT: OK ENOUGH TO SCAN · HIGH=0
+PHONE LAW: never keep 50 full-res frames · one still · downscale · upload · drop
+LOG: /home/bking17383/drop_pile/brin_world/projects/attic_track/dev/SHOVE_DEV.jsonl

@@ -1,0 +1,20 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_045732_082357_eat_1783857451611_0.jpg",
+  "name": "20260712_045732_082357_eat_1783857451611_0.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 762,
+  "area": 457200,
+  "chroma": 31.9,
+  "bw": true,
+  "chars": 108,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Keer Sey",
+    "Sess"
+  ],
+  "raw_preview": "Keer Sey: | gek s eae est | ie tay (atte Sess @<\u00a2 SB eae | Ee ie oe ee eae We cp ee ee Se 5 Pi. ot aa ae :"
+}

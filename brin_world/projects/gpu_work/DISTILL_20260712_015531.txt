@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T01:55:29-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Scam urgency · 'wire now' · fake authority
+KNOWN FIX: STOP · hang up · call the org on a number you already own · never root/wire from a cold ask.
+BASIC: Official API / own desk only. Refuse Schwab-root fantasies.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Ignore Scam Calls Urgently
+
+**WHY_IT_WORKS:** Recognizes common scam tactics and provides a clear, actionable response.
+
+**DO_NOW:**  
+1. Hang up immediately.  
+2. Verify with known contact info.  
+3. Never wire money without confirming.
+
+**DO_NOT:** Root or provide financial details over the phone.
+
+LAW: Vast earns keep · work or die · meter ≠ work

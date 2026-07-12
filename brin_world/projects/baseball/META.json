@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "t": "2026-07-12T04:27:48-07:00",
+  "source": "/mnt/shared/GoogleDrive/MyDrive/lester/baseball_cards/collx_export.csv",
+  "count": 500,
+  "priced": 489,
+  "over_2_usd": 224,
+  "beep_threshold_usd": 2.0,
+  "law": "baseball SEPARATE \u00b7 not SHOVE count \u00b7 CollX prices only"
+}

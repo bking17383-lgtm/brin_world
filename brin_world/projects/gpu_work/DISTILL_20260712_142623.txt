@@ -1,0 +1,62 @@
+GPU WORK · 2026-07-12T14:26:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:24:25-07:00
+window_chars=512000 · digested_bytes=9468751 · rules=29489 · pass=1268
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_financin_market
+
+OUTPUT:
+**QUOTE:** "And he tried to institute laws requiring people to grow potatoes. And the rebellion and resistance to this was spectacular."
+
+**RULE:** Implementing mandatory policies can lead to significant backlash, as seen with Frederick the Great's potato order in Prussia. Instead, creating perceived scarcity or exclusivity might be more effective.
+
+----- SOURCE 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt @off=24000 -----
+
+**QUOTE:** "The question was given to a bunch of engineers about 15 years ago. How do we make the journey to Paris better? And they came up with a very good engineering solution which was to spend6 billion pounds building completely new tracks from London to the coast and knocking about 40 minutes off a 3 and 1 half hour journey time."
+
+**RULE:** Over-investing in minor improvements can be costly and ineffective. Instead, consider creative marketing or user experience enhancements that might resonate more with consumers.
+
+----- SOURCE 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt @off=24000 -----
+
+**QUOTE:** "Red Bull, which was launched in 1987. So at the time the logic around soft drinks was about price plus scale plus taste and Red Bull broke all three."
+
+**RULE:** Disruptive marketing can succeed by challenging conventional wisdom. Red Bull’s unconventional approach—small cans, high price, weird taste—created a unique brand identity that resonated with its target audience.
+
+----- SOURCE 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt @off=24000 -----
+
+**QUOTE:** "Now, Red Bull, which was launched in 1987. So at the time the logic around soft drinks was about price plus scale plus taste and Red Bull broke all three."
+
+**RULE:** Disruptive marketing can succeed by challenging conventional wisdom. Red Bull’s unconventional approach—small cans, high price, weird taste—created a unique brand identity that resonated with its target audience.
+
+----- SOURCE 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt @off=0 -----
+
+**QUOTE:** "And the extent to which we outsource our decision-making processes to other people and actually default to norms or default to past habit tend to be downplayed because this economic model still predominates in the understanding of how a business how capitalism is efficient, why competition is good and so on and so forth."
+
+**RULE:** Businesses often overlook the influence of social norms and habits. To innovate effectively, consider how existing behaviors can be leveraged or altered through marketing and product design.
+
+----- SOURCE 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt @off=0 -----
+
+**QUOTE:** "The interesting is if you wanted to serve spirits that would require you to buy five different bottles of spirits, four or five different mixers and three different kinds of fruit."
+
+**RULE:** Simplifying choices can enhance customer satisfaction. Offering a limited selection in drinks, like red or white wine, can make the decision process easier for customers while still providing variety.
+
+----- SOURCE 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt @off=0 -----
+
+**QUOTE:** "It's also if you notice very easy to buy because you get to the end of the supermarket and you go oh look there's wine. I'll have red and white and I'll remember to put the white in the fridge and you usually don't."
+
+**RULE:** Path dependency can significantly influence consumer behavior. Placing frequently purchased items at the end of a store can increase sales by leveraging customers' natural decision-making processes.
+
+----- SOURCE 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt @off=0 -----
+
+**QUOTE:** "It's an extraordinary effect simply the product of path dependency."
+
+**RULE:** Path dependency can
+
+LAW: Vast earns keep · work or die · meter ≠ work

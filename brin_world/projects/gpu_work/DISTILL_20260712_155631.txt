@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T15:56:16-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:54:04-07:00
+window_chars=512000 · digested_bytes=10475367 · rules=32623 · pass=1400
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.
+
+OUTPUT:
+**QUOTE:**
+"Mount St Helens taught us some amazing lessons, such as the mud that flowed down sorted things into layers automatically. Mud flows carved out canyons in just a few hours."
+
+**RULE:** 
+Analyze natural disasters like Mount St Helens to understand rapid geological processes and sedimentary layer formation, challenging long-age interpretations.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Mount St Helens blew a lot of trees down about 150 square miles was flattened. Trees floated down the rivers here you can see some semi trucks you know buried in these massive logs out there."
+
+**RULE:** 
+Use examples from Mount St Helens to illustrate rapid deposition and sediment sorting, supporting the idea of a global flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Scientists estimate there are 20,000 trees stuck in the bottom of the mud at Spirit Lake right now none of them grew there and they're already over 15 feet deep in sediments."
+
+**RULE:** 
+Highlight the rapid burial of organic material as evidence for a catastrophic event like Noah's flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Mount St Helens also blew a lot of trees down. Many of the trees were blown into Spirit Lake which is just on the north side of the volcano."
+
+**RULE:** 
+Demonstrate rapid tree burial and sorting in lakes, supporting the idea of a global flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Mount St Helens also taught us that mud flows can carve out miniature Grand Canyons in just a few hours."
+
+**RULE:** 
+Use Mount St Helens examples to argue for rapid geological processes, challenging uniformitarianism.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Mount St Helens also blew a lot of trees down. Many of the trees were blown into Spirit Lake which is just on the north side of the volcano."
+
+**RULE:** 
+Highlight rapid tree burial and sorting in lakes as evidence for a global flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Mount St Helens also taught us that mud flows can carve out miniature Grand Canyons in just a few hours."
+
+**RULE:** 
+Use Mount St Helens examples to argue for rapid geological processes, challenging uniformitarianism.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Mount St Helens also taught us that mud flows can carve out miniature Grand Canyons in just a few hours."
+
+**RULE:** 
+Use Mount St Helens examples to argue for rapid geological processes, challenging uniformitarianism.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

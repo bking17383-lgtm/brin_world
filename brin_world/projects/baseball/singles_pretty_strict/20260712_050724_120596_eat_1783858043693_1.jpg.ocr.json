@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_050724_120596_eat_1783858043693_1.jpg",
+  "name": "20260712_050724_120596_eat_1783858043693_1.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 1001,
+  "area": 600600,
+  "chroma": 22.2,
+  "bw": true,
+  "chars": 48,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "| the . wat AG) so -. od sae a xy . : SN eee 2"
+}

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T03:05:14-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:04:07-07:00
+window_chars=512000 · digested_bytes=1940398 · rules=5431 · pass=278
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+OUTPUT:
+**QUOTE:**
+"Evolution taught in science classes the exclusionism you promote is painfully self-serving and SM smacks of elitism. Why are you afraid of confronting the supernatural creationism believed by the majority of persons in the US and perhaps the worldwide good question why are they so afraid of this topic I speak in public schools all the time they I'm telling you some schools though I can't get into they are just absolutely afraid of having a creationist come in there's no reason to fear."
+
+**RULE:**
+Engage with educators and school boards by providing resources like "Textbook Reviews.org" and "Bible in Schools.net" to support the inclusion of creation science. Advocate for the teaching of scientific weaknesses in evolution while respecting legal boundaries. Encourage parents to become involved, requesting exemptions or initiating discussions about religious views in the classroom. Use practical steps such as distributing brainwashed books or contacting local ministry leaders like Joe Baker to organize events and seminars.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,72 @@
+GPU WORK · 2026-07-12T10:26:21-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:24:18-07:00
+window_chars=512000 · digested_bytes=6864474 · rules=21174 · pass=926
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_small_stuff_ted_
+
+OUTPUT:
+**QUOTE:**
+"Those strange little signs that actually flash 35 at you occasionally accompanying with a little smiley face or a frown according to whether they you're within or outside the speed limit um those are actually more effective at preventing Road accidents than speed cameras which come with the actual threat of real punishment so there seems to be a strange disproportionality at work."
+
+**RULE:**
+Implement feedback mechanisms like traffic signs with emoticons in critical areas, such as school zones or construction sites, to subtly influence behavior without heavy penalties.
+
+**SOURCE FILENAME:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+
+---
+
+**QUOTE:**
+"what's really really sweet is every single person looking at these things has exactly the same mischievous thought which is I reckon I could Heist these however you pick them up and underneath actually engraved in the metal are the words stolen from Virgin Atlantic Airways upper class."
+
+**RULE:**
+Incorporate hidden messages or humorous content into everyday objects, such as airline seatback pockets or hotel amenities, to create memorable experiences for customers.
+
+**SOURCE FILENAME:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+
+---
+
+**QUOTE:**
+"if you actually want people to remember you and to appreciate what you do the most potent things are actually very very small uh this is from Virgin Atlantic upper class it's the Cru salt and pepper set quite nice in itself their little sort of airplane things"
+
+**RULE:**
+Enhance customer satisfaction by adding thoughtful, low-cost extras like personalized salt and pepper shakers or unique amenity kits to create lasting positive impressions.
+
+**SOURCE FILENAME:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+
+---
+
+**QUOTE:**
+"now these are trivial marketing examples I accept but I was at a Ted event recently and Esther defo probably one of the leading experts in effectively the eradication of poverty in the developing World actually spoke and she came across a similar example of something that fascinated me as being something which in a business context or a government context would simply be so trivial a solution as to seem embarrassing it was simply to encourage inoculation of children by not only making it a social event I think good use of Behavioral economics in that if you turn up with several other mothers to have your child inoculated your sense of confidence is much greater than if you turn up alone but secondly to incentivize that inoculation by giving a kilo of lentils to everybody who participated"
+
+**RULE:**
+Use social events and incentives, such as community health drives or vaccination days, to increase participation rates in public health initiatives.
+
+**SOURCE FILENAME:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+
+---
+
+**QUOTE:**
+"what is happening in the world is the big stuff actually is done magnificently well but the small stuff what you might call the user interface is done spectacularly badly"
+
+**RULE:**
+Ensure that all aspects of a product or service, from high-level strategy to minute details like signage and user interfaces, are given equal attention to create a seamless experience.
+
+**SOURCE FILENAME:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+
+---
+
+**QUOTE:**
+"if you make actually tell me my balance if you make that an option rather than a default you will find twice as many people log on to online banking and they do it three times as often"
+
+**RULE:**
+Offer users
+
+LAW: Vast earns keep · work or die · meter ≠ work

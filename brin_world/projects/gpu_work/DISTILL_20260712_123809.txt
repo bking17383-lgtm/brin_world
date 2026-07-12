@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T12:38:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:34:11-07:00
+window_chars=512000 · digested_bytes=8325630 · rules=25840 · pass=1118
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.t
+
+OUTPUT:
+**QUOTE:**
+"Comets are flying around through space but they're always losing material. That's what makes the tail on a comet. You know the stuff is blowing off, and they only last about 10,000 years because you can't just keep losing and losing."
+
+**RULE:**
+Determine the age of celestial objects based on observable phenomena such as the loss of mass in comets rather than assuming them to be billions of years old.
+
+*Source:* `20260710_hovind_seminar_01_uDV46q8LkAo.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

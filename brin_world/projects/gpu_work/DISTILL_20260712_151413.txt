@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T15:14:10-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:10:37-07:00
+window_chars=512000 · digested_bytes=9968166 · rules=31068 · pass=1334
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.t
+
+OUTPUT:
+**QUOTE:**
+"Steve said Mr Hovind I'm from Kenya and I want you to know we have those creatures in my Village he said they're only about a four-foot wingspan he said they've got a bump on the back of their head."
+
+**RULE (RUNnable):**
+Create a field guide for local sightings, including descriptions and photos if available. Encourage community members to document and report any unusual animal encounters.
+
+Source: 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=104000
+
+LAW: Vast earns keep · work or die · meter ≠ work

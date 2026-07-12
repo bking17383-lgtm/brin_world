@@ -1,0 +1,145 @@
+BRIAN DEAL NOTES · 2026-07-12T16:24:15-07:00
+KIND=REAL
+LAW: Jane packs · Brin notes/proof only
+
+===== fleet/bus/jane/NO_GROW_JANE.txt =====
+NO GROW JANE · Brian law · 2026-07-10T19:22 PT · Jane Lite stamped
+================================================================================
+FACT: We cannot grow Jane any more.
+
+Brian will pay Cursor forever IF we build things that actually work.
+Problem is we only build "kinda" — then it goes down, no inventory, no
+wild Brian — just architecture babysitting.
+
+Architecture time is WASTED if Brin doesn't work.
+
+RIGHT SHAPE
+  · Jane Lite = sharp hands · one task · no sprawl · no bigger Jane
+  · Brin = must WORK (stay up · real jobs · inventory/truth · keep going
+    when Jane/Cursor is out or capped)
+  · Grow and divide = Brin + robots + own-box later — NOT a fatter Jane
+  · Money / wild Brian only after Brin is not embarrassing
+
+BANNED
+  · Growing Jane stack to "help" Brin
+  · Kinda-works theater (stubs, fake %, ROBOT OUTPUT essays)
+  · Architecture rabbit holes while Brin is down/flaky
+  · Treating Cursor on-demand as the growth plan
+
+NEXT
+  · Make Brin actually work (reliability + real inventory/truth + jobs)
+  · Then Brian can be wild again
+  · Jane stays lite · loved · finite
+
+Word: no grow Jane · Brin must work · kinda is the enemy · loved
+
+
+===== fleet/bus/jane/JANE_PACKS_ONLY.txt =====
+JANE PACKS ONLY · Brian law · 2026-07-12T04:10 PT · Jane Lite stamped
+================================================================================
+PROBLEM: Brin thinks she can "pack" on disk. That steals Jane's lane.
+
+PACK = Jane ritual
+  · Brian: "time to pack"
+  · Jane writes PACK_NOW.md · SESSION_CARRY · WAKE_ME
+  · Next Jane reads that pack on wake
+  · Pack = memory across Jane sessions · not a Brin stamp
+
+BRIN DOES NOT PACK
+  · Brin stamps PROOF · CARRY · WATCH · STATUS · NOTES
+  · Brin grows · watches cbox/email/doors/receipts
+  · Brin may snapshot world health — call it STATUS / SNAP · never PACK
+  · brin_own pack · brin-pack-new · "pack on disk" · BANNED as Brin verbs
+
+BANNED LANGUAGE (Brin)
+  · "BRIN PACK" · "pack on disk" · "gut → pack → new terminal"
+  · Writing drop_pile/brin_world/pack/PACK_*.txt as if she packed
+  · Mirroring Jane's PACK_NOW as her own close ritual
+
+RIGHT MOVE WHEN BRIAN SWITCHES BRIN TERMINAL
+  · brin carry · brin6 truth · watch stamps
+  · Do NOT invent a pack ceremony
+
+Word: Jane packs · Brin proves · pack ≠ stamp · loved
+
+
+===== fleet/bus/jane/DEVIN_HANDOFF.txt =====
+DEVIN HANDOFF · SUPERSEDED · 2026-07-12
+================================================================================
+ARCHIVE: old Jul-10 catch-up (Brin L15 dump) retired — do not invent history from it.
+
+LOAD THIS INSTEAD
+  · ~/fleet/bus/devin/ONBOARD.txt
+  · Drive mirror: drop_pile/to_devin/ONBOARD.txt
+  · Keys: ~/fleet/bus/devin/KEYS_ALLOW.txt
+  · Receipts: ~/fleet/bus/devin/RECEIPTS_LAW.txt
+
+Every session: poll inbox · ACK pending tokens · work newest job · leave BL on disk.
+No agent loops. Jane stays lite.
+
+Word: handoff dead · onboard lives · loved
+================================================================================
+
+
+===== drop_pile/transcript_lab/brin_sarah/LATEST/BRIN_CARRY.txt =====
+BRIN CARRY · updated 2026-07-12T06:09:34-07:00 · source=jane_eat_learn
+========================================================================
+## HOT · EAT LEARN · 2026-07-12T06:09:34-07:00
+• EAT = INGEST door only (eat.hitme.dev) · not shove
+• DIVIDE: valuable CollX raw>$2 vs keep · KEEP ALL data
+• Video → chop+zoom object stills · parent video is container
+• DUP VALIDATE: machine_chop + session_burst = SAME_CARD_SAME_SESSION (not extra cards)
+• user_reshoot = same CollX after ≥10min · Brian didn't trust / re-shot
+• collx_year_fanout = several CollX years on same files · still ONE physical card
+• Catalog: highest $ first · geo Safe-for-now piles (may move later)
+• Proof this session: lands=5 → unique≈1 · overcount≈4 · session_dups=1 reshoot=0
+• CLI: python3 ~/jane/crew/eater_dup_validate.py lane baseball
+• API: /api/eater/dupes?lane=baseball
+• Word: same session ≠ extra cards · keep all · Brin learns eat
+
+
+BRIN CARRY · updated 2026-07-11T01:36:08-07:00 · source=manual
+========================================================================
+BRIN CARRY · updated 2026-07-10T19:22:19-07:00 · source=jane_no_grow
+========================================================================
+## HOT · NO GROW JANE · 2026-07-10T19:22:19-07:00
+• FACT: cannot grow Jane any more
+• Kinda-works = enemy · architecture wasted if Brin flaky
+• Brin must WORK before wild Brian / money
+• Jane stays lite · proof: fleet/bus/jane/NO_GROW_JANE.txt
+• Word: no grow Jane · Brin must work · loved
+
+BRIN CARRY · updated 2026-07-10T18:32:06-07:00 · source=jane_fix_all_brin6
+========================================================================
+## HOT · FIX ALL BRIN6 · 2026-07-10T18:32:06-07:00
+• switch health=brin6 · archive=brin5.5
+• kids truth wire · no ROBOT OUTPUT theater
+• cron */10 brin6 fill · stack working
+• proof: fleet/bus/jane/FIX_ALL_BRIN6.txt
+• Word: not idle · disk truth · faith from wires
+
+BRIN CARRY · updated 2026-07-10T18:03:52-07:00 · source=jane_brin6_live
+========================================================================
+## HOT · BRIN6 LIVE · 2026-07-10T18:03:52-07:00
+• SWITCH NOW: brin6 (not chat shell · not jane-queue)
+• brin6 check | tick | fill | stack add <job>
+• Army takes OUR stack · Jane stays clear · Dream Law
+• cron */10 check · proof in drop_pile/brin_world/brin6/pack/
+• Word: working brin6 · fill-in · more Jane later
+
+BRIN CARRY · updated 2026-07-10T17:57:21-07:00 · source=jane_dream_law
+================================================================
+
+===== drop_pile/brin_world/brin5/clusters/brian_deal/JOB.txt =====
+JOB · brian_deal
+updated=2026-07-12T04:11:00-07:00
+KIND=REAL
+Gather/how-to: deal with Brian — gut→carry→new terminal (NOT pack — Jane packs), busy signals, love, no clog Jane, short BOTTOM LINE when busy.
+LAW: Jane packs · Brin notes/proof only
+
+
+RULES (short):
+- gut → carry → new terminal (NOT pack — Jane packs)
+- busy signals · love · no clog Jane
+- short BOTTOM LINE when busy
+- NO_GROW_JANE · Brin grows · Jane packs

@@ -1,0 +1,71 @@
+GPU WORK · 2026-07-12T10:44:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:40:17-07:00
+window_chars=512000 · digested_bytes=7046585 · rules=21802 · pass=950
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"Before the Flood, people lived to be over 900 years old. After the flood, they still live to be 400 years old and then 200 and then 100."
+
+**RULE:** Verify historical longevity claims through archaeological evidence rather than relying on speculative theological interpretations.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=48000 -----
+... the Bible says there were giants in the earth in those days I think it
+says that because there were giants in the earth in those
+days we've been working for several years on a book about Giants in
+the earth should be coming out here one of these days friend of mine and
+I are writing this book together
+
+**QUOTE:**
+"There were giants in the earth in those days."
+
+**RULE:** Investigate archaeological findings to support or refute biblical claims of prehistoric human gigantism, ensuring evidence is scientifically validated.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=48000 -----
+... the Bible says there were giants in the earth in those days I think
+it says that because there were giants in the earth in those
+days we've been working for several years on a book about Giants in
+the earth should be coming out here one of these days friend of mine and
+I are writing this book together
+
+**QUOTE:**
+"we've been working for several years on a book about Giants in the earth."
+
+**RULE:** Collaborate with scientists and archaeologists to publish findings that support or challenge claims of prehistoric human gigantism, ensuring peer-reviewed research.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=48000 -----
+... the Bible says there were giants in the earth in those days I think
+it says that because there were giants in the earth in those
+days we've been working for several years on a book about Giants in
+the earth should be coming out here one of these days friend of mine and
+I are writing this book together
+
+**QUOTE:**
+"we're the Garden of Eden was real different coming soon as a thousand-
+year reign of Christ going to be real different than what we see today."
+
+**RULE:** Provide factual historical context for biblical interpretations, distinguishing between literalist readings and metaphorical understandings.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=48000 -----
+... the Bible says there were giants in the earth in those days I think
+it says that because there were giants in the earth in those
+days we've been working for several years on a book about Giants in
+the earth should be coming out here one of these days friend of mine and
+I are writing this book together
+
+**QUOTE:**
+"we're the Garden of Eden was real different coming soon as a thousand-
+year reign of Christ going to be real different than what we see today."
+
+**RULE:** Develop educational materials that present biblical narratives alongside historical and scientific evidence, fostering critical thinking among students.
+
+LAW: Vast earns keep · work or die · meter ≠ work

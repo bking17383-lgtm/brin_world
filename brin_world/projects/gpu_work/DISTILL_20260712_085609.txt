@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T08:56:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:55:23-07:00
+window_chars=512000 · digested_bytes=5769351 · rules=17739 · pass=782
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"Probably the peak of the English language was about 400 years ago when Shakespeare and God chose to use it make the King James and all that stuff."
+
+**RULE:**
+Identify key historical periods in linguistic development, focusing on significant works and translations. Analyze how cultural and religious texts shape language evolution.
+
+*Source:* `20260710_hovind_seminar_03_LCavM96A2p0.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

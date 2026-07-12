@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_strict/20260712_050724_120596_eat_1783858043693_1.jpg",
+  "name": "20260712_050724_120596_eat_1783858043693_1.jpg",
+  "tag": "strict",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 39.2,
+  "bw": false,
+  "chars": 42,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Sait"
+  ],
+  "raw_preview": "sa aie salle ; Bi. a / 1 \u2014 Sait i +I q ~ a"
+}

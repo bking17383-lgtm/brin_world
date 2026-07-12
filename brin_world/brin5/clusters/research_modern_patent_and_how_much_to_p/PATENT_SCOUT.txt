@@ -1,0 +1,214 @@
+PATENT PROCESS SCOUT · REAL · 2026-07-11T03:32:20-07:00
+KIND=REAL · NOT LEGAL ADVICE · methodology/process focus
+event_keys=['who', 'why']
+
+SOURCES_ON_DISK:
+  · SHOVE_PATENT_NOTE.txt · /home/bking17383/fleet/bus/jane/SHOVE_PATENT_NOTE.txt
+  · SHOVE_ECON_PACKAGES.txt · /home/bking17383/fleet/bus/jane/SHOVE_ECON_PACKAGES.txt
+  · SHOVE_MARKETING.txt · /home/bking17383/fleet/bus/jane/SHOVE_MARKETING.txt
+  · LESSONS.md · /home/bking17383/drop_pile/brin_world/projects/failure_corpus/lessons/LESSONS.md
+
+CANDIDATE PROCESS STEPS (claim cluster map · from disk):
+  1) WHERE-first container claim BEFORE id/price
+  2) click ↔ physical shove same breath (completeness)
+  3) irregular: where-it-CAN-go → volume only as needed
+  4) collections: item/box/cert peer roles · packaging first-class
+  5) happy-broom: taste tips only · no outsider links · drag-banish
+  6) dual surface: thin capture door + cartoon of ACTUAL containers
+  7) live replace$ via subscribed outsiders · we don't host models
+  8) STT enrichment ~15s for uniques
+  9) mass index: ~10 on counter → unique IDs · still WHERE/shove
+
+HOW MUCH TO PROTECT (public fee ballpark · counsel decides real $):
+  · US provisional filing (micro): ~$75–150 USPTO fee alone
+  · US provisional w/ counsel draft: ~$2.5k–8k typical small-firm process claims
+  · US nonprovisional (micro) filing: ~$400–800 USPTO + claim fees
+  · US nonprovisional w/ counsel: ~$8k–25k+ depending on claim count / art unit
+  · PCT international (if later): often $5k–15k+ filing+agent · decide within 12mo of provisional
+  · Maintenance (issued US): 3.5 / 7.5 / 11.5 yr · micro discounts · budget tens of $k over life
+
+RECOMMENDED PATH (scout · not counsel):
+  1) Keep public disclosure thin until counsel OK
+  2) US provisional METHOD/PROCESS claims · start 12-month clock
+  3) Inventorship: Brian conception + reducers-to-practice
+  4) Do NOT frame supermarket $200k / OCR-list as the invention
+  5) Differentiate vs Sortly/Encircle/Nest Egg on SEQUENCE + UI constraint
+
+NOT PATENTABLE ALONE:
+  · camera→OCR→list · KEEP/SELL/TOSS · geo folders · freemium · AI price
+
+BOTTOM LINE: kid wired REAL · process map + cost ballpark on disk for Jane
+BECAUSE: Brian said make the kid work · sticky notes ≠ proof · disk is
+
+=== SHOVE_PATENT_NOTE.txt ===
+SHOVE PATENT NOTE · Jane Lite · 2026-07-11 ~02:28 PT · NOT LEGAL ADVICE
+================================================================================
+QUESTION: Is this patent-worthy?
+
+FOCUS (Brian · Brin bots checking options)
+  · Patent METHODOLOGY / PROCESS — not a gadget patent
+  · What we described = a unique PROCESS:
+       where-first container → snap → physical shove same breath →
+       catalog/UID → optional STT for uniques (~15s) → mass index split →
+       thin door + cartoon real-store back · upgrades as packages
+  · Brin may scout prior art / filing paths via bots — Jane stays lite
+  · This stamp = process claim map for bots/counsel
+
+HONEST SHORT
+  · Possibly YES on a narrow METHOD/PROCESS claim cluster — if filed soon
+  · NOT "inventory app with camera" (crowded: Sortly, Encircle, Nest Egg,
+    Collectix, preloss AI walkthroughs)
+  · Value is in the COUPLING of human behavior + system design, not OCR alone
+
+WHAT LOOKS MOST DISTINCT (candidate inventive PROCESS steps)
+  1) Mandatory WHERE-first container claim BEFORE identification/pricing
+  2) "Click ↔ physical shove same breath" as completeness condition
+  3) Irregular-object: where it CAN go → volume only as needed
+  4) Collections with peer roles (item/box/cert) — packaging first-class
+  5) Happy-broom: micro-advice · taste only · no outsider links · drag-banish
+  6) Dual surface: thin capture door + cartoon storefront of ACTUAL containers
+  7) Live replace$ via subscribed outsiders · we don't host valuation models
+  8) STT enrichment for unique objects (~15s · elder-paced)
+  9) Mass index: counter ~10 → break into unique IDs · still WHERE/shove
+
+NOT PATENTABLE ALONE
+  · Camera → OCR → list · KEEP/SELL/TOSS · geo folders · freemium · "AI price"
+
+PRIOR ART RISK (high) — differentiate on METHOD SEQUENCE + UI constraint
+
+IF SERIOUS
+  1) Quiet on public detailed disclosure until counsel OK
+  2) US provisional (process/method claims) · 12-month clock
+  3) Inventorship: Brian conception + reducers-to-practice
+  4) Do NOT frame supermarket $200k as the invention
+
+Word: methodology/process · unique process · Brin bots scout · counsel decides
+================================================================================
+
+
+=== SHOVE_ECON_PACKAGES.txt ===
+SHOVE ECON · packages · Brian · 2026-07-11 ~02:22 PT
+================================================================================
+METAPHOR: McDonald's — combo meals, not a blank invoice.
+Most people CAP around ~$154/mo like Netflix — to "own their stuff."
+Hardcore buyers exist — separate lane. Supermarket $200k/store = NOT NOW.
+
+------------------------------------------------------------------------------
+CURRENT (working model · still learning)
+------------------------------------------------------------------------------
+  START (onboard)
+    $100   · open the facility · catalog habit begins
+             (was: 10 free samples to feel the win — keep as taste/trial)
+
+  MAINTENANCE (unknown exact mix · park at)
+    $10    · geo fencing + some voice  (numbers TBD · "we don't know")
+
+  MOST PEOPLE CAP
+    ~$154/mo  · Netflix-shaped · own their stuff · stop there
+               = start amortized/habit + maintenance + 1 light upgrade max
+
+------------------------------------------------------------------------------
+CORE INCLUDED (in start / facility feel)
+------------------------------------------------------------------------------
+  · Simple front: where + snap + shove for real
+  · Click it and own it / click to forget
+  · Happy broom (taste tips · drag off if annoying)
+  · Cartoon storefront of YOUR real drawers/attic
+  · WHERE-first containers · UID · OCR catalog
+  · Divide kits/bags · collections + roles (plate/box)
+  · Expert SWITCH (flag only · insurance/PSA) — not full expert work
+
+------------------------------------------------------------------------------
+UPGRADE PACKAGES (find as we go · sell like McD combos)
+------------------------------------------------------------------------------
+PKG A · REMEMBER MORE          (capacity)
+  · More photos / items / collections beyond free/base cap
+  · Longer retention · off-box backup taste later
+
+PKG B · FIND IT                 (geo + voice)  ← $10 maint may fold here
+  · Geo fencing refinements · "where did I put it"
+  · Some voice recall (Brian: we don't know the line yet)
+
+PKG C · LIVE REPLACE $          (outside brain · we don't host)
+  · Subscribed partner AI/data → replacement_usd on back
+  · Quote refresh · stale handling · insurance-ready fields
+
+PKG D · EXPERT LANE             (harder than a switch)
+  · Insurance packet / PSA grading path · human or partner
+  · Second-shot enforcement · claim-grade export
+
+PKG E · IRREGULAR FIT           (volume / can-it-go)
+  · Container capacity · object volume · fit notes
+  · Suggest homes when corpus is dense
+
+PKG F · FAMILY / MULTI-USER
+  · Sarah + Brian lanes · shared storefront · permissions
+
+PKG G · HARDCORE ACCESS         (not the Netflix cap people)
+  · API · bulk · exports · partner hooks · high volume
+  · Priority OCR · custom collections · power tools
+  · Price: TBD · clearly ABOVE ~$154 · separate menu
+
+PKG H · STORE / COMMERCIAL      (FUTURE · trust Brian · NOT READY)
+  · Supermarket-class · ~$200k/store family of tech
+  · Do not sell · do not promise · house scale first
+
+PKG I · TELL ME ABOUT IT        (STT for unique objects)
+  · ~15s talk after snap · older-friendly transcript time
+  · Enriches oddball/antique UID when OCR is weak
+  · Stamp: SHOVE_STT_UNIQUE.txt
+
+PKG N · OWN CONTAINERS (Phase II)  (RFID · not "smart")
+  · OwnBin / OwnChest / OwnTag — change ledger · cloud watch
+  · Heirloom duty · memory triggers · possession cling
+  · Only if Phase I unmuddled · Stamp: SHOVE_PHASE2.txt
+
+PKG M · STORAGE HANDOFF        (not hosting · middle man)
+  · Compress after object ID · user picks store|delete|cloud
+  · We keep UID/WHERE/metadata/pointers — not forever full-res
+  · Stamp: SHOVE_STORAGE.txt
+
+PKG L · PROTECT                 (humidity / sunlight / env sensors)
+  · Fear: dirt · grime · property going to waste
+  · Sensors from Amazon · we watch why · not on snap door
+  · Stamp: SHOVE_CLEAN.txt
+
+PKG K · SHOVE/LIGHT            (junk-drawer counter · tip of spear)
+  · Only: count drawer · tell what you have · fear → corpus
+  · Watch: cam / thin scales · Dev loops to hive
+  · Feeds secondary market · appraisals · object history
+  · Stamp: SHOVE_LIGHT.txt
+
+PKG J · MASS INDEX              (counter → unique ids)
+  · Spread ~10 on a counter · program breaks into unique UIDs
+  · Batch/segment · each still needs WHERE / shove home
+  · Stamp: SHOVE_MASS_INDEX.txt
+
+------------------------------------------------------------------------------
+MENU SKETCH (McD style · numbers soft)
+------------------------------------------------------------------------------
+  Happy Meal (trial)     10 free snaps · broom taste · no outsider links
+  Facility Start         $100 once (or first month)
+  Keep the lights on     ~$10/mo  geo+voice maint (TBD)
+  Own-my-stuff Cap       ~$154/mo ceiling for normal humans
+  Combo: Remember+Find   base + A + B
+  Combo: Claim-ready     + C and/or D
+  Combo: Oddballs        + I (15s talk)
+  Combo: Clear the pile  + J (mass index ~10)
+  Hardcore               G · à la carte · not on the simple door
+
+------------------------------------------------------------------------------
+LAW
+------------------------------------------------------------------------------
+  · Front stays SO clean (fear dirt/grime/waste) · broom taste only · no outsider GUI links
+  · Packages sell upgrades · never fatten the snap
+  · Most stop at Netflix-own-stuff · hardcore is opt-in
+  · Unknowns OK — stamp as we learn · don't invent ARPU theater
+
+Word: 100 start · 10 maint · ~154 cap · packages · hardcore separate
+================================================================================
+
+
+=== SHOVE_MARKETING.txt ===
+SHOVE MARKETING · copy bank · keep all · 2026-07-11 ~02:41 PT
+=================================

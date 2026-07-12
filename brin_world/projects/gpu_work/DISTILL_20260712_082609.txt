@@ -1,0 +1,22 @@
+GPU WORK · 2026-07-12T08:26:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:23:28-07:00
+window_chars=512000 · digested_bytes=5413282 · rules=16532 · pass=734
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_
+
+OUTPUT:
+**QUOTE:** "If you work for an organization of 100 people and you pull a sick day, you don't really feel terrible about it okay but if pulling a sick day means the other nine or eight people have to work quite a lot harder because you're not there, natural human instincts of reciprocation and obligation don't really scale up."
+
+**RULE:** In teams larger than 150, individual absences can disproportionately affect others, diminishing the sense of mutual responsibility. Design systems that consider the impact on team dynamics and encourage accountability.
+
+*Source: HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:23:28-07:00*
+
+LAW: Vast earns keep · work or die · meter ≠ work

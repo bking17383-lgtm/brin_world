@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_045805_547837_eat_1783857485027_6.jpg",
+  "name": "20260712_045805_547837_eat_1783857485027_6.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 741,
+  "area": 444600,
+  "chroma": 26.5,
+  "bw": true,
+  "chars": 38,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "a. hase Na PR { > oe he, + \u00a5 f | RR AS"
+}

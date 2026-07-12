@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T05:20:07-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T05:16:18-07:00
+window_chars=512000 · digested_bytes=3452003 · rules=10378 · pass=476
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.tx
+
+OUTPUT:
+**QUOTE:**
+"we got all this government bureaucracy over us the Bible says for the transgressions of the land many are the princes thereof"
+
+**RULE:**
+Identify and address societal issues rooted in personal and collective sin, encouraging repentance and spiritual revival as outlined in scripture.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"if my people shall call by my name shall humble themselves"
+
+**RULE:**
+Promote personal humility and communal repentance as prerequisites for divine intervention and national revival.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"God gave us the solution and we're not doing it"
+
+**RULE:**
+Highlight and emphasize biblical solutions to societal problems, urging active participation in spiritual revival.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"the Lord him himself shall descend from heaven with a shout the voice of God"
+
+**RULE:**
+Preach the imminent return of Christ, encouraging believers to prepare and remain vigilant.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"the Bible says seek those things which are above set your affection on things above"
+
+**RULE:**
+Encourage believers to prioritize spiritual pursuits over materialistic and worldly concerns.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"the Lord shall bruise Satan under your feet shortly the grace of the Lord Jesus Christ be with you"
+
+**RULE:**
+Teach about the ultimate victory over evil through faith in Christ, emphasizing personal and communal spiritual warfare.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"the Bible says the Earth is only six thousand years old"
+
+**RULE:**
+Defend a young Earth creationist view, citing specific biblical and scientific arguments to support this belief.
+
+Source: 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"Genesis was written by 10 different people all of them first-hand eyewitness accounts"
+
+**RULE:**
+Support the view that Genesis is a composite of multiple eyewitness accounts, enhancing its credibility as divine revelation.
+
+Source: 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

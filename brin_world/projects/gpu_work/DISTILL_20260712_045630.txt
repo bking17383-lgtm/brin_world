@@ -1,0 +1,54 @@
+GPU WORK · 2026-07-12T04:56:10-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:52:19-07:00
+window_chars=512000 · digested_bytes=3219600 · rules=9587 · pass=446
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+OUTPUT:
+**QUOTE:**
+"ret Sanger get our videotape uh college class CLC 103 I believe where we cover this um planed parent had published a document 1952 where they said what is an abortion is it an operation no it's not an operation is it what is plan what is child planning they called it how to plan your children birth control is it an abortion they said definitely not an abortion requires an operation it kills the life of a baby after it has begun boy Planned Parenthood changed their tune in the last 40 years haven't they"
+
+**RULE:**
+Review and update educational materials regularly to ensure accuracy and reflect current medical consensus on topics like abortion. Ensure that information is based on reliable sources and reflects the latest scientific understanding.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=80000 -----
+**QUOTE:**
+"Bible says these six things do the Lord hate hands that shed innocent blood cursed be he that taketh reward shed innocent blood and all the people shall say Amen your kids are going to be told in school that your appendix is vestigal you don't need it anymore oh that's a lie your appendix is part of your immune system you you do need your appendix okay it's true you can live without your appendix but you're going to have a greater chance of quite a few diseases just because you can live without something doesn't mean you don't need it"
+
+**RULE:**
+Educate students about the functions and importance of human organs, including the appendix. Use accurate scientific information to dispel misconceptions and ensure that educational content is based on current medical knowledge.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=80000 -----
+**QUOTE:**
+"this textbook says the whale has a vestigial pelvis says many organisms retain traces of their evolutionary history for example the whale retains pelvic and leg bones as useless vestiges what's this talking about"
+
+**RULE:**
+Correctly present scientific information on whale anatomy, emphasizing that structures like pelvic bones are not necessarily vestigial but can serve functional purposes in modern whales. Encourage critical thinking by discussing the potential functions of these structures.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=80000 -----
+**QUOTE:**
+"this one says humans have a tailbone that is of no apparent use that was in a debate with the president of the north Alabama atheist Association he got up in front of God and everybody he said folks we got proof for evolution humans have a tailbone they no longer need I said Mr Patterson I taught biology and Anatomy I happen to know there are little muscles that attach to the tailbone without which you cannot perform some valuable functions"
+
+**RULE:**
+Educate students about the functional importance of structures like the coccyx (tailbone), explaining its role in supporting ligaments, providing attachment points for muscles, and contributing to overall spinal stability. Encourage discussions on the design features of human anatomy that are not vestigial but serve important purposes.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=80000 -----
+**QUOTE:**
+"this textbook says the complex structure of the human eye may be the product of millions of years of evolution why doesn't God get the glory for what he made huh"
+
+**RULE:**
+Present both evolutionary and creationist perspectives on the development of the human eye, encouraging students to critically evaluate evidence from various sources. Emphasize that scientific explanations should be based on empirical data and observable processes.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=80000 -----
+**QUOTE:**
+"this textbook says the first self-replicating or first living cells emerged between 4 billion and 3.8 billion years ago there is no record of the event we know what happened kids and you're going to be tested on this but uh there's
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,20 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_045812_204843_eat_1783857491732_7.jpg",
+  "name": "20260712_045812_204843_eat_1783857491732_7.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 748,
+  "area": 448800,
+  "chroma": 24.1,
+  "bw": true,
+  "chars": 151,
+  "years": [],
+  "brands": [],
+  "names": [
+    "DING",
+    "Teel"
+  ],
+  "raw_preview": "Vs. Aa oS ah =e ee Te \u2019 5 Ad Re Yih eS i \u2018a fear DING oT) Pee iS | a Teel My) AY ae J\\ jas ya ey Nee 4 SF m_s 7 Cee Ky, oo fies \\ok Ly A. she a X ?) |"
+}

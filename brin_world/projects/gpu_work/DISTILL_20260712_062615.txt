@@ -1,0 +1,33 @@
+GPU WORK · 2026-07-12T06:26:08-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:25:33-07:00
+window_chars=512000 · digested_bytes=4222815 · rules=12794 · pass=578
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.tx
+
+OUTPUT:
+**QUOTE:**
+"Before the Flood came, people lived over 900 years. Adam spoke every language in the world and was married to the prettiest girl in existence."
+
+**RULE:**
+```python
+def analyze_lifespan_and_languages(text):
+    # Extract lifespan information
+    if "lived over 900 years" in text:
+        print("People lived for more than 900 years before the Flood.")
+    
+    # Check language and wife description
+    if "Adam spoke every language in the world" and "married to the prettiest girl in the world":
+        print("Adam had a unique position with all languages and an ideal partner.")
+```
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

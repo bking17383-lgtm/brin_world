@@ -1,0 +1,42 @@
+GPU WORK · 2026-07-12T02:35:27-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:32:36-07:00
+window_chars=512000 · digested_bytes=1352365 · rules=3490 · pass=200
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_perspective_ted_i
+
+OUTPUT:
+**QUOTE:**
+"delay it's proven to reduce the accident rate in experiments why because road range impatience and general irritation are massively reduced when you can actually see the the time you have to wait."
+
+**RULE:** Implement real-time visual countdowns for traffic lights to reduce accidents by managing driver patience.
+
+----- SOURCE 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt @off=8000 ----
+
+**QUOTE:**
+"Google understood that if you're just a search engine people assume you're a very very good search engine all of you know this actually from when you go in to buy a television and in the shaber end of the row of flat screen TVs you can see are these rather despised things called combined TV and DVD players and we have no knowledge whatsoever of the quality of those things but we look at a combined TV and DVD player and we go g it's probably a bit of a crap Telly and a bit rubbish as a DVD player so we walk out of the shops with one of each."
+
+**RULE:** Offer standalone products rather than bundled ones to leverage consumer perception that specialized items are superior, even if they might not be.
+
+----- SOURCE 20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt @off=0 ----
+
+**QUOTE:**
+"you may remember me from Ted Global remember me asking a few questions which still preoccupy me one of them was why is it necessary to spend 6 billion pounds speeding up the Eurostar train when for about 10% of that money you could have top supermodels male and female serving pre-shatow petruse to all the passengers for the entire duration of the journey."
+
+**RULE:** Invest in small, memorable customer experiences rather than large, expensive infrastructure projects.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=0 ----
+
+**QUOTE:**
+"Plain and simple you know what I believe and where I'm coming from now So that ought to make it easy I won't sneak up on anybody That's what I believe."
+
+**RULE:** Clearly state your beliefs upfront to avoid misunderstandings, especially in controversial topics like creationism versus evolution.
+
+LAW: Vast earns keep · work or die · meter ≠ work

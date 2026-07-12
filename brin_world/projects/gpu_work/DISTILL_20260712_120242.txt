@@ -1,0 +1,79 @@
+GPU WORK · 2026-07-12T12:02:25-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:58:11-07:00
+window_chars=512000 · digested_bytes=7926537 · rules=24555 · pass=1064
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.t
+
+OUTPUT:
+**QUOTE:**
+"t your degree in many cases there's nothing wrong with that thousands of people who attend classes universities cheat lie or bribe their way to get a degree getting a degree from an accredited University does not guarantee any level of intelligence or accuracy of beliefs science is a long history of teaching things that are wrong if you don't like my degree call me Kent and let's get back to the topic"
+
+**RULE:**
+Evaluate credentials based on merit, not just accreditation. Science has a history of being incorrect; thus, challenging ideas is essential.
+
+**SOURCE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"if you look at the country of Egypt to the right side is the Red Sea it has two branches to it the left branch is the Gulf of Suz the right branch is the Gulf of aaba in between is what is often called the Sinai Peninsula uh Phoenician Pharaoh Phoenician princess choed at a mountain one day and said I think that's Mount Si she had no clue where Mount Si was but she said that's Mount Si everybody calls it Mount Si even today but it's not Mount Si it can't be as well"
+
+**RULE:**
+Verify historical claims with multiple sources. Personal anecdotes or unverified stories should not replace factual evidence.
+
+**SOURCE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the map of the depth of the water there are interesting there's called The elat Deep I went uh swimming in U and went down to visit uh elat U Israel where it comes down and touches the the Red Sea here um it's about 5,000 ft deep in here in the Gulf of aaba except for this one spot where it's only 900 ft deep there's a natural underwater land bridge"
+
+**RULE:**
+Scientific evidence should be based on verifiable data. Claims of natural phenomena must be supported by empirical research.
+
+**SOURCE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the Neanderthals actually use their wisdom teeth they show signs of wear on them the Neanderthals probably were people living to be 200 years old get the book buried alive if you want more on that"
+
+**RULE:**
+Historical and scientific claims should be based on peer-reviewed research. Personal anecdotes or books may not provide accurate historical context.
+
+**SOURCE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"if you look at the way they did in the Bible you'll see in the book of First Kings uh they uh Elijah made fun of the prophets of Baal they were crying oh Baal hear us you know come on Baal light my fire' and Elijah mocked him he said cry aloud he's a god he's talking or he's pursuing or he's in a journey he's sleeping maybe he must be awaken so he mocked the false prophets"
+
+**RULE:**
+Criticism should be constructive and based on evidence. Mocking others without factual support can undermine credibility.
+
+**SOURCE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"here's another naive advertising man's question again and this shows that Engineers medical people scientific people have an obsession with solving the problems of reality when actually most problems once you reach a basic level of wealth in society most problems actually of perception so ask another question what on Earth's wrong with placebos they seem fantastic to me they cost very little to develop they work extraordinarily well um they have no side effects or if they do they're imaginary so you can safely ignore them"
+
+**RULE:**
+Consider the psychological and social impacts of perceived value. Placebos can be effective in improving perception, which may lead to real-world benefits.
+
+**SOURCE:** ad_man_ted (20260710_rory_sutherland_ad_man_ted_audakxABYUc.txt)
+
+---
+
+**QUOTE:**
+"the interesting thing is for 50 years hence the
+
+LAW: Vast earns keep · work or die · meter ≠ work

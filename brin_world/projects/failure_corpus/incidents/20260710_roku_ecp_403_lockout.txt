@@ -1,0 +1,16 @@
+FAILURE INCIDENT · 20260710_roku_ecp_403_lockout
+================================================================================
+WHAT: Roku ECP remote (Garage / Bedroom) via brin.hitme.dev/pages/roku + roku_ecp.py
+SYMPTOM: VolumeUp 200 · Home/nav 403 over and over · "Roku didn't work"
+ROOT: Stick policy — Control by mobile apps ≠ Permissive. Software cannot flip it.
+BASIC_MISS:
+  · No eyes on Settings (no screen share / photo)
+  · Treated 403 as code bug · retried fancy nav instead of basic permission
+  · Declared ONLINE while nav locked = theater
+OWN_FIX:
+  · Human: Network access → Permissive on each stick
+  · Bot: status PARTIAL until nav proves 200 · stop spam Home
+  · Need: screen share + developer/advanced confirm
+STATUS: OPEN · waiting Permissive + eyes
+REF: fleet/bus/jane/ROKU_LOCKOUT_STORY.txt · FIX_ALL_2026-07-10.txt
+CATEGORY: device_permission · loc_without_eyes

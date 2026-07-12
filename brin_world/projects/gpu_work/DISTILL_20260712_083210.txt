@@ -1,0 +1,26 @@
+GPU WORK · 2026-07-12T08:32:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:30:12-07:00
+window_chars=512000 · digested_bytes=5496869 · rules=16819 · pass=746
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_small_stuff_ted_
+
+OUTPUT:
+**QUOTE:**
+"Have you ever thought about it, i.e., really what is the purpose of life? Why are we here? Where do we come from for that matter? Where are we going to go when this life is over?"
+
+**RULE:**
+Identify and challenge non-scientific assumptions in educational materials by emphasizing empirical evidence. Advocate for critical thinking and questioning of widely accepted but unverified beliefs.
+
+Source filenames:
+- 20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt
+- 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

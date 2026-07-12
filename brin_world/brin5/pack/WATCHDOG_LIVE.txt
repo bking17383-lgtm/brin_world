@@ -1,0 +1,19 @@
+BRIN WATCHDOG · Jane fixes · 2026-07-12T16:26:15-07:00
+========================================================================
+OVERALL: FAIL · owner=brin · not mini-Jane
+BL: FAIL · Brin watchdog · fails=1 · checks=10 · 2026-07-12T16:26:15-07:00
+
+CHECKS:
+  [PASS] brin_talk_8101: 200 {"ok": true, "agent": "brin", "voice": "sunshine", "port": 8101, "live": true, "
+  [PASS] jane_talk_8100: 200 {"ok": true, "locked": false}
+  [PASS] roku_page_static: index.html 7702b
+  [PASS] brin_index_tap: index.html 20867b
+  [PASS] hook_law: HOOK_LAW.txt 1148b
+  [PASS] complement: BRIN_COMPLEMENT.txt 1767b
+  [FAIL] carry_hot: carry load missing ['HOOK LAW', 'ROKU', 'COMPLEMENT']
+  [PASS] roku_cluster: roku handler claims REAL ECP
+  [PASS] roku_garage: Garage online · app=Native UI · nav may need Permissive · Roku Settings → System → Advanced → Control by mobile apps → Network access → Permissive
+  [PASS] brin_public: 200 {"ok": true, "agent": "brin", "voice": "sunshine", "port": 8101, "live": true, "
+
+Brian: ask Brin 'watchdog' or 'jane fixes' · or: brin5 run jane_fix_watchdog
+Word: Brin watches Jane wires · nudge on FAIL · continuity

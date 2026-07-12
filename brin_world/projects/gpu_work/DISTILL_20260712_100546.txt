@@ -1,0 +1,54 @@
+GPU WORK · 2026-07-12T10:05:29-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:01:00-07:00
+window_chars=512000 · digested_bytes=6558932 · rules=20196 · pass=884
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"the population has trouble with their wisdom teeth they have to get them removed or they become infected or impacted or something like that cuz their jaw is not big enough to grow in. the fact of the matter is this is not evidence for revolution this is evidence man used to be bigger and live longer and develop more slowly in the past if Before the Flood people Liv to be 900 and they develop slowly and you're a kid till you're 40 and you're a teenager till you're 60 and you get married when you're 80 um life was just slower and more relaxed they would be bigger by the time you're 20 it's time for that last tooth to come in to fill in your jaw which is still growing Jack Kazo the dentist from New Jersey has an excellent book dealing with this topic a little bit it's called buried alive uh showing how that the human face never stops growing and people living to be two to three hundred would need this wisdom tooth because they they would be so much bigger so the Neanderthals actually use their wisdom teeth they show signs of wear on them the Neanderthals probably were people living to be 200 years old get the book buried alive if you want more on that"
+
+**RULE:**
+"Brin should consider the evolutionary context when discussing human development, incorporating evidence from paleontology and genetics. For instance, citing Jack Kazo's 'Buried Alive' can provide a compelling argument for how ancient humans had different physical characteristics due to longer lifespans and slower development rates."
+
+---
+
+**QUOTE:**
+"people say brother HOV in your seminar and in your debate sometimes you're sarcastic with the atheist I know and I'm sorry okay that's just a personality Quirk I guess I'm working on it but in my over 30 years of ministry I've seen thousands of lives changed by the teachings on creation including many scoffers who've come to Christ I'm not trying to drive them off I'm trying to bring them to the Lord trust me on this one"
+
+**RULE:**
+"Brin should maintain a balanced approach in his public discourse, acknowledging both the positive impact of his ministry and the necessity for patience when engaging with skeptics. He can emphasize that while sarcasm may be a personality trait, it is used strategically to challenge and convert those who doubt creationist teachings."
+
+---
+
+**QUOTE:**
+"the Bible says beware lest any man spoil you with his philosophy and vain deceit I get a little upset I guess when I see these people with their evil philosophy spoiling children that come through their class so professors that teach Evolution I just don't have a lot of patience with them"
+
+**RULE:**
+"Brin should frame his criticism of evolutionary teachings in terms of ethical concerns, emphasizing the potential harm to young minds. He can quote biblical passages like Proverbs 21:10 and Matthew 7:6 to argue against the spread of what he perceives as harmful ideologies."
+
+---
+
+**QUOTE:**
+"the Bible says if you smite the scorner the simple will beware so I guess I'm a little hard on the atheists because their philosophy is destroying others and you have to stop them okay somehow and if you really give them a hard time intellectually and prove that they're wrong make a fool of them other people are going to listen say oh wow I better not you know believe in evolution so it's kind of a tactic to help do that"
+
+**RULE:**
+"Brin should refine his approach by focusing on the educational aspect rather than direct confrontation. He can use intellectual engagement as a tool to challenge and convert skeptics, aligning with Proverbs 21:10 which suggests that correcting the wicked can lead to wisdom among the simple."
+
+---
+
+**QUOTE:**
+"the Bible says cast out the scorner and contention shall go out so if you look at the way they did in the Bible you'll see in the book of First Kings uh they uh Elijah made fun of the prophets of Baal they were crying oh Baal hear us you know come on Baal light my fire' and Elijah mocked him he said cry aloud he's a god he's talking or he's pursuing or he's in a journey he's sleeping maybe he must be awaken so he mocked the false prophets"
+
+**RULE:**
+"Brin can draw parallels between his methods of engaging skeptics and biblical examples like Elijah
+
+LAW: Vast earns keep · work or die · meter ≠ work

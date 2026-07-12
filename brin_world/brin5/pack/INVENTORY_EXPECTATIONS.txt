@@ -1,0 +1,21 @@
+INVENTORY EXPECTATIONS · Brian · 2026-07-10
+================================================================================
+USER
+  Moves the phone camera around to grab inventory (steady scan).
+
+COMPUTER MUST
+  1) First understand USEFUL DATA of an object — not just a label.
+     Example: cord → what is the USE of this cord? (charger? HDMI? unknown?)
+  2) If it cannot clarify objects (pile / overlap / mush) → say:
+       "spread them out"
+     Do NOT pretend it inventoried them.
+  3) Click sound only when frame is steady; useful-data pass after click.
+  4) Remember WHERE (drawer/place) + useful fields when clear.
+
+NOT
+  · OCR-only theater ("text on label" without use)
+  · Indexing a jumbled pile as success
+  · Video firehose counting
+
+URL: https://grayskull.hitme.dev/scan.html
+Word: useful data first · spread them out · then keep

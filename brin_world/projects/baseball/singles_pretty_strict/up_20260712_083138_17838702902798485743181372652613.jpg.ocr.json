@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/up_20260712_083138_17838702902798485743181372652613.jpg",
+  "name": "up_20260712_083138_17838702902798485743181372652613.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 844,
+  "area": 506400,
+  "chroma": 61.6,
+  "bw": false,
+  "chars": 34,
+  "years": [],
+  "brands": [],
+  "names": [
+    "ATHLETICS"
+  ],
+  "raw_preview": "ATHLETICS vida blue e pitcher np a"
+}

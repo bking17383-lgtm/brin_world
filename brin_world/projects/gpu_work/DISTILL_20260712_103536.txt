@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T10:35:32-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:30:05-07:00
+window_chars=512000 · digested_bytes=6958025 · rules=21493 · pass=938
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.tx
+
+OUTPUT:
+**QUOTE:**
+"Did you know absolutely everything about the evolution theory is backwards. I have Christians all the time say, 'Don't you think God could have used evolution?' I said 'Well first that's not what the Bible says Second you got a God who can't do it right first time He's got to practice Thirdly your God's cruel and ruthless Uses suffering misfits and you got a different God than I do I'm sorry Okay No God did not use evolution to get us here."
+
+**RULE:**
+Identify and challenge the evolutionary theory by referencing specific biblical accounts and creationist arguments. Highlight contradictions between the Bible and evolution, emphasizing that the Earth is young according to creationist beliefs.
+
+Source Filename: 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

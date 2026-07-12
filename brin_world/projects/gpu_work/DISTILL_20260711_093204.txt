@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-11T09:32:02-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Can't reach family · phone dies · no answer
+KNOWN FIX: Write 2 backup numbers on paper · one shared check-in time · voicemail that says when you'll call back.
+BASIC: Paper survives dead phones. Ritual beats panic refresh.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Emergency Contact Plan
+
+**WHY_IT_WORKS:** Written backup numbers and check-in times ensure communication even when phones die.
+
+**DO_NOW:**  
+1. Write 2 backup contact numbers.  
+2. Set a shared check-in time daily.  
+3. Record voicemail with call-back info.
+
+**DO_NOT:** Don't rely solely on phone calls in emergencies.
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T05:44:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T05:40:16-07:00
+window_chars=512000 · digested_bytes=3727722 · rules=11194 · pass=512
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"Doctrine the standard of scriptures was the standard of Faith any opinion that is repugnant to do to its doctrines is heresy according to scripture. Someone who teaches a heresy is a person who teaches a heresy, and so those people teaching this in my humble unbiased opinion are Heretics."
+
+**RULE:** 
+Evaluate teachings against scriptural standards; identify and address heresies by referencing specific biblical passages.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"Genesis 27 is a good chapter to see how he was tricked by the feeling instead of going by the word."
+
+**RULE:** 
+Avoid making decisions based on feelings; rely on scriptural guidance for truth.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"the Bible's a good book I'm glad you like it but it has contradictions."
+
+**RULE:** 
+Address apparent contradictions by carefully examining the context and meaning of passages.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"First Kings says Solomon had 40,000 stalls for horses and chariots when you read the same parallel passage in 2 Chronicles it says Solomon had 4,000 stalls."
+
+**RULE:** 
+Identify and resolve supposed contradictions by considering historical context and potential errors.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"Numbers chapter 25 says those that died in the plague were 24,000 I did a debate just a few months ago and one of the professors that I was debating said see there's a contradiction here."
+
+**RULE:** 
+Carefully read and compare passages to resolve supposed contradictions.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"Easter is a pagan holiday no question about it."
+
+**RULE:** 
+Avoid conflating Christian traditions with pagan practices; maintain scriptural integrity.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"the Bible says it does well the chew the cud phrase means to reat that which was eaten they chew it swallow it cough it up again and chew it again many animals do that."
+
+**RULE:** 
+Clarify scriptural terms by providing context and explanation.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+---
+
+**QUOTE:**
+"the King James is the only version of the Bible that calls it Easter in Acts 12 and verse number four."
+
+**RULE:** 
+Use multiple versions to resolve apparent discrepancies; rely on careful interpretation.
+
+*Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=104000*
+
+LAW: Vast earns keep · work or die · meter ≠ work

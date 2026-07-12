@@ -1,0 +1,78 @@
+GPU WORK · 2026-07-12T16:26:15-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T16:22:48-07:00
+window_chars=512000 · digested_bytes=10844356 · rules=201 · pass=1449
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_financin_marketi
+
+OUTPUT:
+**QUOTE:** "And he tried to institute laws requiring people to grow potatoes. And the rebellion and resistance to this was spectacular. Rational argument had failed. Compulsion had failed. So he actually tried using system one. We tend to disproportionately value things that are scarce or exclusive."
+
+**RULE:** When faced with mandatory requirements, individuals often resist due to a natural tendency to value exclusivity and scarcity. To leverage this principle in marketing, create artificial scarcity or exclusivity around a product or service.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "And the only reason it worked was because he declared the potato to be a royal vegetable that only members of the royal family could eat."
+
+**RULE:** To increase demand for a product, declare exclusivity by associating it with something prestigious or exclusive. This can create a psychological desire among consumers to obtain the item.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "If you force people to do something they resist it. If you exclude them from something they fight to get it."
+
+**RULE:** Avoid forcing customers to make a purchase or use a product; instead, create an aura of exclusivity that makes the item desirable and sought after.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "You'll still have about 3 billion pounds left in change and people will ask for the trains to be slowed down."
+
+**RULE:** Enhance customer experience by offering non-essential but enjoyable elements. This can make customers feel more satisfied, potentially increasing overall satisfaction and loyalty.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "Red Bull sells over 10 billion cans a year valued at 20 plus billion dollars globally. Now in many videos like this it was told that Red Bull actually overcame Coke which is kind of misleading because it's not true."
+
+**RULE:** Sometimes, unconventional marketing strategies can outperform traditional approaches by tapping into unique consumer desires and behaviors.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "Now Red Bull, which was launched in 1987. So at the time the logic around soft drinks was about price plus scale plus taste and Red Bull broke all three."
+
+**RULE:** Challenge conventional wisdom by introducing a product that defies established norms. Red Bull's success lies in its ability to break traditional marketing rules.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "It even has the most fantastic placebo, which is you can't buy it if you're under 16."
+
+**RULE:** Leverage psychological triggers such as age restrictions to create a sense of exclusivity and desirability around your product.
+
+**SOURCE:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "The extent to which we outsource our decision-making processes to other people and actually default to norms or default to past habit tend to be downplayed because this economic model still predominates in the understanding of how a business how capitalism is efficient, why competition is good and so on and so forth."
+
+**RULE:** Encourage customers to rely on established norms and habits rather than making individual decisions. This can simplify their choice process and increase compliance.
+
+**SOURCE:** 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

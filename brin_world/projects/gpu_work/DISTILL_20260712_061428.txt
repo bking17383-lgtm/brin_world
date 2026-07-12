@@ -1,0 +1,89 @@
+GPU WORK · 2026-07-12T06:14:08-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:12:12-07:00
+window_chars=512000 · digested_bytes=4093677 · rules=12343 · pass=560
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_
+
+OUTPUT:
+**QUOTE:**
+"we're always trying to make this thing linear because when we tell stories backwards WE Post raliz and we reverse engineer our actions to make it all seem perfectly linear and logical as a kind of sense check the real process is never like that."
+
+**RULE:**  
+In storytelling and marketing, avoid forcing a narrative into a linear sequence. Instead, embrace the natural, often chaotic process that led to your ideas or products. This authenticity can resonate more deeply with audiences.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+**RULE:**  
+Reframe problems or experiences to alter perceptions. Small changes in context can significantly impact how people feel about an issue, making it crucial to consider different perspectives when solving problems.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+**RULE:**  
+Reframe problems or experiences to alter perceptions. Small changes in context can significantly impact how people feel about an issue, making it crucial to consider different perspectives when solving problems.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+**RULE:**  
+Reframe problems or experiences to alter perceptions. Small changes in context can significantly impact how people feel about an issue, making it crucial to consider different perspectives when solving problems.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+**RULE:**  
+Reframe problems or experiences to alter perceptions. Small changes in context can significantly impact how people feel about an issue, making it crucial to consider different perspectives when solving problems.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+**RULE:**  
+Reframe problems or experiences to alter perceptions. Small changes in context can significantly impact how people feel about an issue, making it crucial to consider different perspectives when solving problems.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+**RULE:**  
+Reframe problems or experiences to alter perceptions. Small changes in context can significantly impact how people feel about an issue, making it crucial to consider different perspectives when solving problems.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible."
+
+LAW: Vast earns keep · work or die · meter ≠ work

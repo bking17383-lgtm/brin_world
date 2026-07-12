@@ -1,0 +1,3 @@
+JOB · normal_check
+KIND=REAL
+brin6 do_check health probe

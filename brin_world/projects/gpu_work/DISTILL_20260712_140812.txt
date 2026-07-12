@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T14:08:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:04:09-07:00
+window_chars=512000 · digested_bytes=9246142 · rules=28750 · pass=1238
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.t
+
+OUTPUT:
+**QUOTE:**
+"First Kings chapter 4 it says Solomon had 40,000 stalls of horses for his chariots and 12,000 Horsemen when you read the same parallel passage in 2 Chronicles 9 it says Solomon had 4,000 stalls for horses and chariots and 12,000 Horsemen. People say see there's a contradiction here was it 40,000 or 4,000? Both verses are perfectly fine. They had 10 horses per Chariot. If he had 40,000 stalls of horses for the Chariots, he would need 4,000 stalls for the Chariots and horses."
+
+**RULE:**
+To resolve the apparent contradiction in the number of horse stalls between First Kings and 2 Chronicles, calculate the number of horses per chariot. If Solomon had 40,000 stalls according to First Kings, and each chariot required 10 horses (as implied by the context), then the number of stalls should be divided by 10 to find the actual number of stalls needed for the horses and chariots combined. This results in 4,000 stalls, aligning with the account in 2 Chronicles.
+
+**SOURCE FILE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,22 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_065005_17837777999886985230138626755362.jpg",
+  "name": "up_20260711_065005_17837777999886985230138626755362.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 25.4,
+  "bw": true,
+  "chars": 207,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Thier",
+    "ELSE",
+    "Glee",
+    "LEAP"
+  ],
+  "raw_preview": "a 3 y/ ire A = a ae ge Thier epee \\ ~ ae at ne ep Meh er ELSE) Glee Fs SEL EL AO: EA LEAP tS ee PII ED fete. iit) an S SEI Es LL LG Fg \u00a2 ot fe Lap G8 if) 7 LLG LS et 26S /5 % (Sag onary 4 fet Lf Crs pi Zfy"
+}

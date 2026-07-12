@@ -1,0 +1,6 @@
+SANDBOX GYM EXP · 2026-07-11T05:34:07-07:00
+KIND=REAL
+idea=baseline tick
+measure_REAL=32
+measure_STUB=0
+pass_rule=wrote_proof_file

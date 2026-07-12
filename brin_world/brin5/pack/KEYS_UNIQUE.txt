@@ -1,0 +1,12 @@
+UNIQUE API KEYS · brin5.5 · 2026-07-12T11:02:47-07:00
+FAMILY (unique values seen): 45
+  · Lester Drive vault: 38
+  · Jane CB2 (~/.stan+jane/keys): 13
+  · Brin brain envs: 4
+  · Jane-only: 7 · Lester-only(not on CB2 stan): 32 · shared: 6
+CB1: more keys likely on CB1 · not fully scanned from CB2
+Puppy: 0 expected on puppy (Brian)
+stan env FILES (not unique values): 21 · providers=['cloudflare', 'groq', 'gemini', 'openrouter']
+BOTS/FINGERS: 34 brin5 clusters · FLEET registry 72 is NOT a key count
+BOTTOM LINE: ~45 unique API keys in vaults we can see · not 72 · not 61.
+BECAUSE: fingerprint distinct secret values · never invent LESTER_N labels.

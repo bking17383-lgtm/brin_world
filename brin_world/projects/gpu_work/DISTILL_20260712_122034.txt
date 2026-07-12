@@ -1,0 +1,50 @@
+GPU WORK · 2026-07-12T12:20:21-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:18:08-07:00
+window_chars=512000 · digested_bytes=8148492 · rules=25250 · pass=1094
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing
+
+OUTPUT:
+**QUOTE:** "There are exceptions to that. Even the iPhone, let's face it okay was preceded by the iPod. It wasn't a complete WTF moment okay and consumers effectively like to migrate their behavior rather than reinventing their behavior."
+
+**RULE:** Identify and leverage consumer behaviors that are already in place; avoid forcing drastic changes unless necessary.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "Rolls-Royce's were the only cars which still had a pedal on the floor where you dipped and undipped your headlamps rather than having a stalk. Those things which I always cite... actually distinctiveness really matters."
+
+**RULE:** Emphasize unique features that add value or appeal to customers, even if they seem odd at first glance.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "The Danish State broadcaster ended up he said there should be a statue of me outside this dsh broadcaster because I ended up making them tens of millions of pounds by both selling the rights to The Killing and also by Netflix buying the rights to the basic storyline."
+
+**RULE:** Leverage unique content or products that can gain significant traction, even if they are niche.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "Understanding the fact that what we're trying to do is we're trying to run the world of business entirely to a reductionist kind of maths and physics model you know where everything's kind of and everything works in straight lines."
+
+**RULE:** Avoid overly simplistic models in decision-making; consider the complexity and non-linear nature of human behavior.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "The second example is Shopify where their customer service teams are in groups of 10. Toby Shannon who was the chief operating officer of Shopify modeled this on sports teams."
+
+**RULE:** Organize teams into smaller, autonomous units to enhance motivation and accountability.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "The call is as long as it needs to be to solve the problem. They had one extraordinary outlier which was something like a customer service call which was seven hours long."
+
+**RULE:** Prioritize quality over speed in customer interactions, ensuring problems are fully resolved.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=8000 -----
+**QUOTE:** "Most of the actual design of procedures that we encounter are designed for effectively information decision-making under certainty and that's a very special case which actually never applies completely I would argue."
+
+**RULE:** Design processes to account for uncertainty and imperfect information, rather than assuming perfect conditions.
+
+LAW: Vast earns keep · work or die · meter ≠ work

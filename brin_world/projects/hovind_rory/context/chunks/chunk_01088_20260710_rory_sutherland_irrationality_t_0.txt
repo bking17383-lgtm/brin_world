@@ -1,0 +1,228 @@
+source=20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+offset=0
+len=8000
+ts=2026-07-12T12:18:07-07:00
+
+TRANSCRIPT · Rory Sutherland · irrationality_tedx
+source: /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+url: https://www.youtube.com/watch?v=4VuYiEbGQ9Q
+title: The Lost Genius of Irrationality: Rory Sutherland at TEDxOxford
+gathered: 2026-07-10T22:56:16-07:00
+method: youtube auto-captions
+================================================================================
+
+There's an Oxford resident called uh
+name of Dawkins who's written an
+influential and worthwhile, I think,
+book called uh The God Delusion.
+And I have no particular beef with it,
+except I think with the Southern English
+edition.
+Because whereas there are parts of the
+world patently where the meme of
+religion and the divisions that it
+generally inculcates in society
+uh can lead to extraordinary dangerous
+and divisive effects,
+I don't really see the problem in
+Britain to the same extent. I mean, when
+I traveled up from Kent this morning, I
+didn't really pause for a second or more
+to consider the possibility that my
+plane my my my train might be hijacked
+by suicidal Methodists. Um
+uh when I walked from the station uh to
+uh the theater here, I didn't actually,
+you know, circumspectly glance around me
+all the time in terror that I might be
+pistol-whipped by Quakers.
+But it struck me as highly unlikely,
+even if Britain and parts of continental
+Europe are actually less adversely
+affected by some of the worst uh
+excesses of religious belief, that there
+are other delusions which we ought to be
+investigating far more. And my great
+criticism of of Dawkins' English edition
+of the book is that it really should
+have been retitled The Football
+Delusion.
+And now, I'm probably I'm from that part
+of the country where there is no
+football. I'm from the Welsh borders.
+And we just don't have the soccer gene
+to the same extent.
+But it does strike me as interesting,
+not so much football, because I have no
+beef with people watching football,
+enjoying football, attending football
+matches at all. Doesn't seem to be a
+problem. If you choose to derive a large
+amount of pleasure from watching a
+series of completely random events play
+out, uh effectively pinball on grass,
+and then choose to construct around
+those events a narrative entirely of
+your own devising,
+well, it's not for me to say you're
+wrong. Um it's not for me really to
+point out that the statistics of
+football make it actually, in terms of
+individual matches, not league play, the
+impurest of all sports. Uh actually the
+second. Baseball is actually uh even
+worse. But if you'll notice, they never
+play individual knockout matches in
+baseball. They will always play the
+World Series is decided on the best of
+seven.
+Now, but I have no problem with this at
+all. It's obviously patently an
+enjoyable sport from which people derive
+a huge amount of pleasure. What I do
+have a problem with is football
+commentary.
+Because it seems to be a case where
+every single thing that happens in
+soccer is attributed to intentional
+human agency and not to luck.
+So, if a team loses a match, there are
+immediately calls, not at you know, for
+the resignation of the manager, despite
+the fact that statistically the single
+result is more or less irrelevant.
+Notice too that it's not like a game
+like tennis,
+where the play takes place in lots of
+individual compartmentalized sections.
+And where actually you can say that each
+each point played in tennis is more or
+less independent of the preceding one.
+Although there's an interesting separate
+debate about tennis, which a friend of
+mine, Richard Thomason, observed, which
+is to say that the interesting thing
+about tennis is that the entire drama
+and exciting narrative of tennis is
+created by the scoring system.
+If you played tennis, but you scored it
+like basketball, it would be
+unwatchable.
+If you imagine, you know, you know,
+effectively Federer leads Murray by 247
+points to 163, you're not going to stick
+around. The fact that you have
+compartmentalized sets, you have
+retaining serve and losing serve, gives
+it a kind of interesting narrative arc,
+which makes it watchable as a sport. A
+very intelligent critic of basketball
+made the point. He said, "I don't
+understand why it takes so long. Why
+don't they just start at 100 points each
+and then play the last 4 minutes?" He
+But now, the other thing about soccer is
+that everything, even though most of the
+events are random, the scoreline is so
+small as to be more or less
+statistically insignificant, probably
+only a small percentage of pay play
+actually contributes to a goal, and
+where it's actually philosophically true
+to say that the entire scoreline would
+be fundamentally different if the coin
+toss at the beginning, before play even
+started, went the other way. And yet
+people will construct extraordinary
+amounts of synthetic happiness or indeed
+synthetic misery around the result. They
+will construct an entire story of how
+the match went, which is designed to
+create a kind of narrative.
+And then the commentators effectively
+make every single result, however
+statistically minor, I don't include
+league results in this. Aggregated
+results seem to have meaning. As though
+it's necessary to construct about 500 or
+1,000 words of description. Everything
+is the product of human agency. Every
+goal was either brilliantly struck in in
+the case that it actually created a
+goal, or of course a complete cock-up in
+the case that it missed. The only
+non-human agency
+is when you get the most peculiar
+sentence of the lot, which is um and the
+crossbar foiled Drogba's efforts.
+See, when you do actually attribute
+agency to something that's non-human,
+it's to a piece of wood.
+Um this is strange. And it did lead me
+to think, watching football commentary,
+which does seem increasingly nonsensical
+in many ways, simply because it
+attributes a kind of simplicity and a
+narrative to events which are actually
+highly complex and have a huge degree of
+randomness within them.
+And it did cause me to ask the question,
+which I suppose is contra Dawkins, which
+is that
+would an ancient Greek football
+commentator actually be more honest than
+a contemporary one? There's a great
+point, I think, of Chesterton's that
+when we cease to believe in God, we
+don't believe in nothing, we believe in
+anything.
+And the extent to which we tend to
+attribute to events which are the um
+process of complex phenomena, many of
+which are completely unpredictable and
+certainly can't be designed in advance.
+The fact that we do that seems to be an
+inaccuracy. An ancient Greek commentator
+would not attempt to make human agency
+the single driver of the scoreline in a
+soccer match. He would use useful
+phrases which acknowledge the
+unknowable, the uncertain, and the role
+of fate. He might say, "Everything was
+going well for United, and then Phoebus
+Apollo decided to thwart their midfield
+efforts."
+Now, there is an argument that that is
+actually a more accurate picture of the
+world than one in which you see human
+intentionality and agency in every
+single outcome.
+Now, why this seems to be important is
+for a very interesting reason,
+which is I went to see a talk by Richard
+Thaler, the author of Nudge, about 6
+months ago. And he said something which
+I thought was perhaps among the most
+important sentences I've heard in two or
+three years.
+And he said that the interesting thing
+about economists is that they are
+generally opposed to monopolies. They
+view monopolies as a very bad thing
+altogether.
+And yet the strange thing about
+economists is they're entirely
+comfortable about the monopoly they
+themselves enjoy.
+And economics has gained, and Thaler
+made this point brilliantly as a
+behavioral economist,
+that economics has almost a monopoly, an
+unconscious monopoly in many cases, over
+business decision-making and over
+government policy-making.
+And it's achieved this through slightly
+surreptitious means, which is
+economics posits a ludicrously
+oversimplified individualistic model of
+human

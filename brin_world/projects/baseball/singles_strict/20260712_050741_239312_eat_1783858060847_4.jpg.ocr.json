@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_strict/20260712_050741_239312_eat_1783858060847_4.jpg",
+  "name": "20260712_050741_239312_eat_1783858060847_4.jpg",
+  "tag": "strict",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 115.5,
+  "bw": false,
+  "chars": 45,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "Ae - = Jr 8 \u2019 re | | gS 4-5 ae H ey A | SS FE"
+}

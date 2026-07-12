@@ -1,0 +1,89 @@
+GPU WORK · 2026-07-12T03:26:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:22:05-07:00
+window_chars=512000 · digested_bytes=2125737 · rules=6073 · pass=302
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+OUTPUT:
+**QUOTE:**
+"God could do that why use a flood anyway? Why make Noah spend who knows how long building a boat? Interesting things to consider about the flood, the flood left evidence. A miracle would not leave such evidence."
+
+**RULE:**
+Investigate geological and paleontological evidence for rapid sedimentation and fossilization processes consistent with a global flood event, rather than gradual evolutionary changes over millions of years.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"Kids go to school for 16 years and they're taught over and over oh this is proof of millions of years no, this is proof there was a judgment of God there was a flood."
+
+**RULE:**
+Promote critical thinking by encouraging students to question the assumptions behind scientific theories and consider alternative explanations supported by biblical accounts.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"Glaciers leave behind piles of rocks when they melt back as if it's on the side it's called a lateral moraine, if it's in front it's called a terminal Moraine but there's no question there is obvious evidence the Earth had an Ice Age."
+
+**RULE:**
+Educate students about the geological and climatological evidence for past ice ages and encourage them to explore both secular and biblical interpretations of these phenomena.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"How do you freeze an elephant in less than five hours? I got curious about this so I called bird's eye frozen food people in New York, I call physics professors, I called meat packers, I recalled everybody I could think of a butcher that might have an answer and I said how on Earth would you freeze an elephant."
+
+**RULE:**
+Challenge students to apply scientific principles to real-world scenarios by posing questions about rapid freezing processes and encouraging them to explore the implications for understanding past events.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"The Earth has cracks all over it, seems like a baseball. The Mid-Atlantic Ridge the San Andreas fault the Hayward fault the New Madrid fault the golden fault the ring of fire none of my fault but there's no question the Earth is all busted up into plates."
+
+**RULE:**
+Discuss plate tectonics and their implications for understanding geological events, emphasizing both scientific theories and biblical interpretations.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"Textbooks say there are magnetic reversals no, there are magnetic reversals. Walt Brown's got a great section in his book about the so-called magnetic reversals if you want to read more on that or go to his website creationscience.com."
+
+**RULE:**
+Encourage students to critically evaluate scientific claims and explore alternative explanations by reviewing evidence from various sources.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"Pre-Flood Earth had a lot of subterranean water about half of what is now in our oceans. This water was contained in interconnected chambers forming a thin spherical shell, about half a mile thick perhaps 10 miles below the earth's surface."
+
+**RULE:**
+Teach students about the hydroplate theory and its implications for understanding geological features and fossil records.
+
+**SOURCE:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=32000
+
+---
+
+**QUOTE:**
+"Textbooks say these reversals in the magnetic field indicate millions
+
+LAW: Vast earns keep · work or die · meter ≠ work

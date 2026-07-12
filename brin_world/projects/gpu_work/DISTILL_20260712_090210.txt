@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T09:02:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:58:07-07:00
+window_chars=512000 · digested_bytes=5817351 · rules=17894 · pass=788
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"Alexander Campbell was the game warden for Loch Ness for 47 years. He said I saw Nessie uh 18 times... people have tried to catch it with cages they've tried everything you can imagine and some things you can't imagine trying to catch Nessie out there."
+
+**RULE (Runnable):**
+Investigate local wildlife reports and historical sightings of large aquatic creatures in nearby lakes or seas. Document credible eyewitness accounts, scientific evidence, and photographic or video records for further analysis.
+
+*Source: 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=80000*
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,15 @@
+HOVIND / RORY · teach digest (honest)
+========================================================================
+STATUS: TEACH_READY · 100%
+Updated: 2026-07-12T16:26:35-07:00 · engine=hovind_context_grow
+
+CONTEXT WINDOW:
+  · active_chars=522515 · target_window=512000
+  · digested=10891702/1375676 (100.0%)
+  · quote_rules=201 (+0 this run)
+  · passes=1455 · tx_files=16
+
+LAW: % = teach digested into working context · NOT file-count theater
+OLD 95% was gather/tx present · Brian rejected · this rail tracks digest
+BOTTOM LINE: grow context · Brin loads CONTEXT_ACTIVE every grow
+PATH: /home/bking17383/drop_pile/brin_world/projects/hovind_rory/context/CONTEXT_ACTIVE.txt

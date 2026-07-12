@@ -1,0 +1,85 @@
+GPU WORK · 2026-07-12T12:50:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:46:18-07:00
+window_chars=512000 · digested_bytes=8462190 · rules=26305 · pass=1136
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.t
+
+OUTPUT:
+**QUOTE:**
+"the names of its discoverers would thunder down the corridors of time as individuals who made one of the most outstanding discoveries of the 20th century."
+
+**RULE:**
+Identify key scientific discoveries that challenge evolutionary timelines and document their historical impact.
+
+---
+
+
+**QUOTE:**
+"this iron pot was found inside a lump of coal it's in a museum in Carl's museum in Texas"
+
+**RULE:**
+Research and compile a list of artifacts or fossils that allegedly predate accepted geological timelines, noting the locations and institutions where they are housed.
+
+---
+
+
+**QUOTE:**
+"the Smithsonian is responsible for hiding all sorts of things that go against the evolution theory in the 1950s"
+
+**RULE:**
+Examine historical records to uncover instances where scientific institutions may have suppressed or ignored evidence that contradicts mainstream evolutionary theories.
+
+---
+
+
+**QUOTE:**
+"if you discover something that goes against our Theory you're fired that's not science that just clearly shows the religious nature of the evolution Theory"
+
+**RULE:**
+Critique and document cases of alleged censorship within academic and scientific communities, highlighting instances where controversial findings were suppressed or dismissed.
+
+---
+
+
+**QUOTE:**
+"the Bible says God gave herb for the service of man and bread to strengthen man's heart"
+
+**RULE:**
+Analyze biblical passages related to health and nutrition, comparing their teachings with modern nutritional science and discussing potential implications for dietary practices.
+
+---
+
+
+**QUOTE:**
+"Love of Money root of all evil drug companies don't make money when you're well think about it our body's designed to give us a deficiency sign"
+
+**RULE:**
+Evaluate the relationship between pharmaceutical companies and public health, examining how marketing practices may influence perceptions of health and disease.
+
+---
+
+
+**QUOTE:**
+"the fear of you and the dread of you shall be upon every beast of the earth you know the first change after the flood animals became afraid of man they weren't afraid before because nobody was going to shoot them and eat them"
+
+**RULE:**
+Research changes in animal behavior post-Flood, comparing historical accounts with modern observations, and discuss potential implications for understanding human-animal interactions.
+
+---
+
+
+**QUOTE:**
+"the only question is are you going to heaven or not if you've never trusted Christ as your savior uh let me explain quickly what you need to do"
+
+**RULE:**
+Develop a series of presentations on Christian salvation, emphasizing key biblical teachings and offering guidance for individuals seeking spiritual direction.
+
+LAW: Vast earns keep · work or die · meter ≠ work

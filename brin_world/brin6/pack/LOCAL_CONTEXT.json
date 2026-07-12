@@ -1,0 +1,39 @@
+{
+  "timestamp": "Sun, 12 Jul 2026 16:28:11 -0700",
+  "directories": {
+    "brin6": [
+      "brin6.py",
+      "LAW.txt",
+      "NEW_TERMINAL.txt"
+    ],
+    "brin5": [
+      "LAW.txt",
+      "README.txt",
+      "NEW_TERMINAL.txt",
+      "NAMING.txt",
+      "MAKE_MODEL.txt",
+      "fleet_scanner.py",
+      "scanner_loop.sh",
+      "SCREEN_READER_LAW.txt",
+      "KEYS_LAW_52.txt",
+      "SOLO_WHEN_JANE_DOWN.txt",
+      "CURSOR_WORLD_BRIN_US.txt",
+      "LESTER_FIND_BRIN_NEEDS.txt",
+      "LAW_54.txt",
+      "LAW_54_AFTERNOON.txt",
+      "LAW_55.txt",
+      "brin5.py"
+    ],
+    "fleet": [],
+    "fleet_schemas": [
+      "fleet_config.json"
+    ],
+    "sandbox": [
+      "test_pulse.py",
+      "history_vault.db",
+      "KNOWLEDGE_DIGEST.txt",
+      "status_pulse.wav",
+      "milestone_groove.wav"
+    ]
+  }
+}

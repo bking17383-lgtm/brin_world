@@ -1,0 +1,26 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_064846_17837777194804884340736987277674.jpg",
+  "name": "up_20260711_064846_17837777194804884340736987277674.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 41.5,
+  "bw": false,
+  "chars": 691,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Ath Yih",
+    "Kees",
+    "ESCA Rai",
+    "Pete See",
+    "Ges\nGER ARE SIRS",
+    "RiGSeeS",
+    "Poe\nDer",
+    "Peoge Cock Bie"
+  ],
+  "raw_preview": "AX, Ath Yih eee eee Ye Y Ss Le a = ere. ee Kees Pi, i= S\u00a26\\s \u201cSir mar ; ESCA Rai ae at ia earn gs ee ian Pete See es aoa See A A eee Ce ee ee : : | : fie, roe ee Ss Ges GER ARE SIRS SLR \u00a7 Sie ete peat 2 RiGSeeS ee Pi ee aN De) : eee O eee ; ah a ae Tia ae capa PES ik Soa bee ere "
+}

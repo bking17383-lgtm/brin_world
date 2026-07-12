@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "bl": "BRIN VIDEO SCHOOL \u00b7 2026-07-12T16:27:01-07:00\nLAW: video edit school \u00b7 NOT OCR burnout\nCHRONOLOGY newest=eat (1).mp4 n=12\nENCODE ok=True dest=/home/bking17383/drop_pile/brin_world/video_school/school_eatFix_web.mp4\nPROOF: /home/bking17383/drop_pile/brin_world/brin5/clusters/video_edit_school/pack/PROOF_LAST.txt\n",
+  "chrono": {
+    "ok": true,
+    "n": 12,
+    "newest": "eat (1).mp4"
+  },
+  "encode": {
+    "t": "2026-07-12T16:27:01-07:00",
+    "lesson": "web_encode",
+    "src": "/mnt/shared/GoogleDrive/MyDrive/convert_inbox/eatFix.mp4",
+    "dest": "/home/bking17383/drop_pile/brin_world/video_school/school_eatFix_web.mp4",
+    "ok": true,
+    "note": "p: 73% 21%  4%  2%\n[libx264 @ 0x556f71ecdc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 22% 25%  4%  4%  6%  3%  4%  8%\n[libx264 @ 0x556f71ecdc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 22% 17%  4%  5%  8%  4%  "
+  },
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/video_edit_school/PROOF.txt"
+}

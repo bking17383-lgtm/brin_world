@@ -1,0 +1,350 @@
+FLEET SCAN · 2026-07-12T16:28:05-07:00
+============================================================
+clusters=39 · live_robots_ls=5 · stan_env_files=22
+providers_present=['cloudflare', 'gemini', 'groq', 'openrouter']
+junk_names=[]
+
+KEYS ≠ BOTS. Keys=API in ~/.stan. Bots/fingers=clusters that run.
+Official fleet count remains 72 registry (not key count).
+
+THEORIZE (no change yet):
+Keep: make→disk wire, live brin.hitme.dev, brin5 switch, scrub, heman. Do not change yet: official 72 count lanes. Retire junk clusters (army/armuy/and_do) after Brian ok. Next: handlers that DO work on run, not empty SPAWN.
+
+clusters:
+  - always_check_mail_this_will_nag_anything
+  - assets_inventory
+  - attic_track
+  - baseball_teach
+  - brian_deal
+  - cbox_watch
+  - check_cursor_tokens_on_tpg_and_bking_acc
+  - check_jane_mail_make_sure_he_gets_it
+  - devin_receipts
+  - discord_companion
+  - drive_key_hunt
+  - eater_scan
+  - failure_learn
+  - fear_fix
+  - fingers
+  - fixing_local_machine_make_bots_so_they_c
+  - floater_tester
+  - get_bot_army_to_keep_my_webpages_up_if_t
+  - google_drive_scan
+  - gpu_work
+  - hovind_rory
+  - hovind_tighten
+  - jane_email_poll_jane_hitme_dev_write_mai
+  - jane_fix_watchdog
+  - maintenance
+  - memorabilia
+  - ocr_backend
+  - orphan_hunt
+  - research_modern_patent_and_how_much_to_p
+  - robot_army_many_specialists_with_real_jo
+  - roku_home
+  - sandbox_gym
+  - scan_orphans_on_disk
+  - shove_google_map
+  - specialist_clusters
+  - team_check
+  - video_edit_school
+  - we_need_you_to_make_robots_to_control_ou
+  - wisdom_test
+
+{
+  "ts": "2026-07-12T16:28:05-07:00",
+  "robot": "assets_inventory / fleet_scanner",
+  "official_fleet": "72 registry \u00b7 61/72 disk subset",
+  "brin5_clusters": 39,
+  "cluster_names": [
+    "always_check_mail_this_will_nag_anything",
+    "assets_inventory",
+    "attic_track",
+    "baseball_teach",
+    "brian_deal",
+    "cbox_watch",
+    "check_cursor_tokens_on_tpg_and_bking_acc",
+    "check_jane_mail_make_sure_he_gets_it",
+    "devin_receipts",
+    "discord_companion",
+    "drive_key_hunt",
+    "eater_scan",
+    "failure_learn",
+    "fear_fix",
+    "fingers",
+    "fixing_local_machine_make_bots_so_they_c",
+    "floater_tester",
+    "get_bot_army_to_keep_my_webpages_up_if_t",
+    "google_drive_scan",
+    "gpu_work",
+    "hovind_rory",
+    "hovind_tighten",
+    "jane_email_poll_jane_hitme_dev_write_mai",
+    "jane_fix_watchdog",
+    "maintenance",
+    "memorabilia",
+    "ocr_backend",
+    "orphan_hunt",
+    "research_modern_patent_and_how_much_to_p",
+    "robot_army_many_specialists_with_real_jo",
+    "roku_home",
+    "sandbox_gym",
+    "scan_orphans_on_disk",
+    "shove_google_map",
+    "specialist_clusters",
+    "team_check",
+    "video_edit_school",
+    "we_need_you_to_make_robots_to_control_ou",
+    "wisdom_test"
+  ],
+  "junk_cluster_names": [],
+  "live_robots_ls": 5,
+  "robot_files": [
+    "carry_2026-07-09.txt",
+    "carry_2026-07-10.txt",
+    "carry_2026-07-11.txt",
+    "carry_2026-07-12.txt",
+    "preload_2026-07-09T234124.json"
+  ],
+  "keys": {
+    "env_files": [
+      "brin.env",
+      "brin_tune.env",
+      "cerebras.env",
+      "cloudflare.env",
+      "cloudflare_api.env",
+      "creao.env",
+      "cursor.env",
+      "discord.env",
+      "epidemic.env",
+      "fleet_hands.env",
+      "gemini.env",
+      "google_api.env",
+      "groq.env",
+      "kobold.env",
+      "linkedin.env",
+      "loc_congress.env",
+      "max_backup.env",
+      "openrouter.env",
+      "origin.env",
+      "stripe.env",
+      "vast_tfa_state.env",
+      "vllm.env"
+    ],
+    "providers_present": [
+      "cloudflare",
+      "gemini",
+      "groq",
+      "openrouter"
+    ],
+    "env_file_count": 22
+  },
+  "roots_sample": {
+    "brin5_clusters": [
+      "always_check_mail_this_will_nag_anything",
+      "assets_inventory",
+      "attic_track",
+      "baseball_teach",
+      "brian_deal",
+      "cbox_watch",
+      "check_cursor_tokens_on_tpg_and_bking_acc",
+      "check_jane_mail_make_sure_he_gets_it",
+      "devin_receipts",
+      "discord_companion",
+      "drive_key_hunt",
+      "eater_scan",
+      "failure_learn",
+      "fear_fix",
+      "fingers",
+      "fixing_local_machine_make_bots_so_they_c",
+      "floater_tester",
+      "get_bot_army_to_keep_my_webpages_up_if_t",
+      "google_drive_scan",
+      "gpu_work",
+      "hovind_rory",
+      "hovind_tighten",
+      "jane_email_poll_jane_hitme_dev_write_mai",
+      "jane_fix_watchdog",
+      "maintenance",
+      "memorabilia",
+      "ocr_backend",
+      "orphan_hunt",
+      "research_modern_patent_and_how_much_to_p",
+      "robot_army_many_specialists_with_real_jo",
+      "roku_home",
+      "sandbox_gym",
+      "scan_orphans_on_disk",
+      "shove_google_map",
+      "specialist_clusters",
+      "team_check",
+      "video_edit_school",
+      "we_need_you_to_make_robots_to_control_ou",
+      "wisdom_test"
+    ],
+    "brin_world": [
+      "LAW.txt",
+      "NAMING.txt",
+      "OUT_OF_SANDBOX.txt",
+      "README.txt",
+      "brin4",
+      "brin5",
+      "brin6",
+      "inbox",
+      "lab",
+      "notes",
+      "outbox",
+      "pack",
+      "projects",
+      "sandbox",
+      "sarah_design",
+      "video_school"
+    ],
+    "jane": [
+      "WELCOME_JANE_REPORT.md",
+      "__pycache__",
+      "bot_army",
+      "bot_keeper.sh",
+      "bots",
+      "brin4",
+      "brin5",
+      "brin6",
+      "brin_talk",
+      "chrome_eyes",
+      "convert_inbox_listen_bot.sh",
+      "crew",
+      "cursor_lane.sh",
+      "cursor_lane_loop.sh",
+      "cursor_lane_tick.sh",
+      "cursor_lock.sh",
+      "cursor_sync_authinfo.sh",
+      "cursor_tpg.sh",
+      "cursor_tpg_install.sh",
+      "cursor_tpg_login.sh",
+      "fleet_schemas",
+      "forge",
+      "forge_admin.sh",
+      "forge_assets_bot.sh",
+      "forge_blueprint_gather_bot.sh",
+      "forge_bot_data_bot.sh",
+      "forge_bot_keeper_bot.py",
+      "forge_bot_keeper_bot.sh",
+      "forge_brain_wire_bot.sh",
+      "forge_brev_worker_bot.sh",
+      "forge_check.sh",
+      "forge_codify_advisor_bot.sh",
+      "forge_dev_watch_bot.sh",
+      "forge_discord_money_bot.sh",
+      "forge_discord_prep_bot.sh",
+      "forge_dispatch.sh",
+      "forge_fix_bot.sh",
+      "forge_gem_layout_pipeline_bot.sh",
+      "forge_gem_layout_sandbox_bot.sh",
+      "forge_github_jailbreak_bot.sh",
+      "forge_groq_off_bot.sh",
+      "forge_historic_analyze_bot.sh",
+      "forge_historic_feed_bot.sh",
+      "forge_historic_learn_bot.sh",
+      "forge_historic_pipeline_bot.sh",
+      "forge_historic_scan_bot.sh",
+      "forge_jobs_analyze_bot.sh",
+      "forge_jobs_feed_bot.sh",
+      "forge_jobs_find_bot.py",
+      "forge_jobs_find_bot.sh",
+      "forge_jobs_index_bot.sh",
+      "forge_jobs_pipeline_bot.sh",
+      "forge_jobs_warehouse_bot.sh",
+      "forge_layout_a11y_bot.sh",
+      "forge_layout_judge_bot.sh",
+      "forge_orchestrator_bot.sh",
+      "forge_phrases_bot.sh",
+      "forge_probe_bot.sh",
+      "forge_response_fix_bot.sh",
+      "forge_teach_wire_bot.sh",
+      "forge_terminal_sandbox_ingest_bot.sh",
+      "forge_tpg_army_bot.sh",
+      "forge_tpg_jobs_bot.sh",
+      "forge_windows_babysit_bot.sh",
+      "go_loc.sh",
+      "hitme_sites",
+      "jane_tpg_pack_mail.sh",
+      "keys",
+      "lib",
+      "loc_codex.json",
+      "loc_fetch.sh",
+      "loc_harvest_tick.sh",
+      "loc_keys_validate.sh",
+      "loc_library.json",
+      "loc_library.py",
+      "loc_query.sh",
+      "loc_search.sh",
+      "mail",
+      "talk",
+      "tommy_mail.sh"
+    ],
+    "stan_env_names": [
+      "BRIN_RESTART.txt",
+      "brin.env",
+      "brin2_last_brain",
+      "brin2_session.json",
+      "brin_cb2.log",
+      "brin_gpu_live.parked",
+      "brin_hands.log",
+      "brin_hands.state",
+      "brin_heman.json",
+      "brin_hired.json",
+      "brin_installed",
+      "brin_keepalive.log",
+      "brin_level_announced.json",
+      "brin_level_chime.wav",
+      "brin_meter.json",
+      "brin_reverse_ssh.pid",
+      "brin_tpg_auto.lock",
+      "brin_tune.env",
+      "brin_watch.json",
+      "brin_watcher.json",
+      "cbox_watch_state.json",
+      "cerebras.env",
+      "cloudflare.env",
+      "cloudflare_api.env",
+      "creao.env",
+      "crew_mode",
+      "cursor.env",
+      "devin",
+      "discord.env",
+      "epidemic.env",
+      "fix_forge_500.py",
+      "fleet_crew_hands.log",
+      "fleet_crew_hands.state",
+      "fleet_crew_river.log",
+      "fleet_hands.env",
+      "gemini.env",
+      "gemini.env.bak.20260712013446",
+      "google_api.env",
+      "groq.env",
+      "jane_brin_chat_watch.json",
+      "jane_brin_monitor.json",
+      "jane_origin_key",
+      "jane_reverse_ssh.pid",
+      "kobold.env",
+      "linkedin.env",
+      "loc_congress.env",
+      "local_inbox",
+      "logs",
+      "max_backup.env",
+      "ngrok.env.example",
+      "openrouter.env",
+      "origin.env",
+      "stripe.env",
+      "stripe.env.EXAMPLE",
+      "vast_brin_instance.json",
+      "vast_session.key",
+      "vast_tfa_state.env",
+      "vllm.env",
+      "vllm.env.bak.1783741362",
+      "vosk-model-small-en-us-0.15",
+      "vosk-model-spk-0.4"
+    ]
+  },
+  "note": "KEYS = API credentials in ~/.stan \u00b7 BOTS/FINGERS = clusters + fleet robots \u00b7 never equal 72 keys",
+  "theorize": "Keep: make\u2192disk wire, live brin.hitme.dev, brin5 switch, scrub, heman. Do not change yet: official 72 count lanes. Retire junk clusters (army/armuy/and_do) after Brian ok. Next: handlers that DO work on run, not empty SPAWN."
+}

@@ -1,0 +1,32 @@
+GPU WORK · 2026-07-12T02:11:34-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+Distill 5 bullet lessons from this logic note for Brian's house agents. No sermon dump. Practical only.
+
+# Hovind/Rory LOGIC (draft) · 2026-07-10T22:52:00-07:00
+
+Source: 7-part CSE Creation Seminar auto-captions on disk.
+Law: rules Brin can run · not raw sermon paste · refine as Rory sources arrive.
+
+## Pipeline status
+- GATHER: Hovind seminar 1–7 corpus cards + YouTube IDs ✅
+- TRANSCRIBE: auto-caption plain text ✅ (noisy; good enough to start)
+- INDEX: topic + scripture cue index ✅
+- CODIFY: th
+
+OUTPUT:
+Sure, here are five practical lessons for Brian's house agents based on the logic note:
+
+- **Challenge Deep-Time Assumptions**: Always question the use of "millions of years" in claims. Ask about the dating methods and assumptions used to arrive at these estimates.
+  
+- **Use Dinosaurs as Evidence for Young Earth**: When discussing dinosaurs, tie them back to the biblical framework of a young earth. Highlight that they coexisted with humans according to the seminar’s claims, using examples like Job/behemoth.
+
+- **Address Evolution Claims Cautiously**: Be prepared to distinguish between observable adaptation within kinds and the idea of molecules-to-man evolution. Use this as an opportunity to reinforce the biblical perspective on creation.
+
+- **Return to Genesis 1–11**: Whenever discussing any topic related to creation, always anchor your arguments in the historical framework provided by Genesis 1–11. This will help maintain consistency with the seminar’s core message.
+
+- **Handle Q&A Efficiently**: For rapid-fire objections during Q&A sessions, keep answers tied directly to scripture and the claims made in the seminar. Use this as an opportunity to reinforce key points without getting sidetracked.
+
+LAW: Vast earns keep · work or die · meter ≠ work

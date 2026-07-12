@@ -1,0 +1,7 @@
+HOVIND/RORY GROW TICK · 2026-07-10T22:52:00-07:00
+event={'cluster': 'hovind_rory', 'job': 'gather_done'}
+artifacts={'cluster_corpus': 8, 'cluster_transcripts': 7, 'cluster_index': 1, 'cluster_notes': 1, 'project_corpus': 16, 'project_transcripts': 7, 'project_index': 1, 'project_notes': 1}
+total_artifacts=42
+pct_honest=99
+NEXT: Brian drop sources into corpus/ OR stack: brin6 stack add hovind_rory gather
+BECAUSE: important aspect · grow grow grow · no theater

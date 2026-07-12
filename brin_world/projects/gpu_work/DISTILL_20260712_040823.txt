@@ -1,0 +1,86 @@
+GPU WORK · 2026-07-12T04:08:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:07:46-07:00
+window_chars=512000 · digested_bytes=2719970 · rules=7975 · pass=380
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_perspective_ted_i
+
+OUTPUT:
+**QUOTE:**
+"what you have here uh is an electronic cigarette um it's something that since it was invented a year or two ago has given me untold happiness"
+
+**RULE:** Identify and leverage small, cost-effective solutions to enhance user experience. For instance, Brin can implement subtle changes like adding motivational quotes on the login screen of Google services to boost user engagement without significant financial investment.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power of reframing things cannot be overstated what we have is exactly the same thing the same activity but one of them makes you feel great and the other one with just a small change of posture makes you feel terrible"
+
+**RULE:** Frame Google's privacy settings in a more positive light to enhance user trust. For example, instead of highlighting the complexity of permissions, Brin can emphasize how these settings help users control their data better.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the circumstances of Our Lives May actually matter less to our happiness than the sense of control we feel over our lives"
+
+**RULE:** Enhance user control in Google services by providing more granular settings and feedback mechanisms. For instance, allow users to easily track how their data is being used and give them clear options to adjust privacy controls.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power to Rebrand things to understand that actually our experiences costs things don't actually much depend on what they really are but on how we view them"
+
+**RULE:** Reframe Google's ad personalization as a benefit rather than an invasion of privacy. For example, highlight how personalized ads can help users find relevant content more easily.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power to Rebrand things to understand that actually our experiences costs things don't actually much depend on what they really are but on how we view them"
+
+**RULE:** Use positive framing in Google's user interface. For example, instead of using technical terms like "cookies," use more user-friendly language such as "preferences" or "settings."
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the circumstances of Our Lives May actually matter less to our happiness than the sense of control we feel over our lives"
+
+**RULE:** Provide more transparency and feedback in Google's data usage policies. For example, give users clear, actionable steps on how they can manage their data better.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power to Rebrand things to understand that actually our experiences costs things don't actually much depend on what they really are but on how we view them"
+
+**RULE:** Frame Google's security features in a more positive light. For example, highlight how these features protect users from online threats rather than just emphasizing the technical aspects.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+---
+
+**QUOTE:**
+"the power to Rebrand things to understand that actually our experiences costs things don't actually much depend on what they really are but on how we view them"
+
+**RULE:** Use positive framing in Google's privacy settings. For example, instead of using technical terms like "permissions," use more user-friendly language such as "choices" or "preferences."
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

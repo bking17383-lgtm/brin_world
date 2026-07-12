@@ -1,0 +1,1 @@
+Need DISCORD_BOT_TOKEN in ~/.stan/discord.env — see start message.

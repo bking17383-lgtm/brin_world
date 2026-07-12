@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T06:44:06-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:40:20-07:00
+window_chars=512000 · digested_bytes=4401746 · rules=13394 · pass=602
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"Scientists went into the Congo swamp and reported that there are dinosaurs still alive. This article appeared in the Saturday Evening Post in 1948."
+
+**RULE (Runnable):**
+Verify historical reports of dinosaur sightings by cross-referencing articles from reputable sources such as the *Saturday Evening Post* with archaeological findings and eyewitness accounts to determine their authenticity.
+
+Source: `20260710_hovind_seminar_03_LCavM96A2p0.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

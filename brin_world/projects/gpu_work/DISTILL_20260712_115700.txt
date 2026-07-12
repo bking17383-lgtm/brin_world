@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T11:56:52-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:54:23-07:00
+window_chars=512000 · digested_bytes=7878537 · rules=24400 · pass=1058
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.t
+
+OUTPUT:
+**QUOTE:**
+"there was Jonah swallowed by a fish or a whale well Jonah chapter 1 says the great fish swallowed up Jonah Jonah chapter 2 says he was in the fish's belly Matthew 12 says Jonah was three days and three nights in the whales' belly people say oh see there's a contradiction was it a fish or a whale not a contradiction at all a whale is a fish in biblical classification system if it swims in the water it's a fish just because modern man has decided that whales and dolphins are mammals and therefore are not classified as fish that doesn't mean it's the same as the biblical classification it's not a problem at all"
+
+**RULE:**
+Identify and reconcile apparent contradictions within biblical texts by considering historical and cultural contexts. Recognize that modern classifications may differ from ancient ones, and such differences do not necessarily indicate errors in scripture.
+
+*Source:* `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

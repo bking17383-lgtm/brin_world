@@ -1,0 +1,52 @@
+GPU WORK · 2026-07-12T03:38:16-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:38:16-07:00
+window_chars=512000 · digested_bytes=2408117 · rules=6991 · pass=338
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+OUTPUT:
+**QUOTE:** "I brought the Jewish authorities I told them what I found they haven't touched it they're afraid to touch it they learned from a guy named Aza years ago in 1 Chronicles when Aza touched the ark and God killed him so they haven't touched it but they do know it's there."
+
+**RULE:** Verify historical claims by cross-referencing with reliable sources. Documented cases of divine retribution should be approached with caution, especially without corroborating evidence.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=35000 -----
+**QUOTE:** "some people say they're all hoaxes or misidentified that certainly could be true I don't know there are many stories that simply can't be explained I don't think as hoaxes or misidentified there seem to be pretty reliable sightings with hard to explain things like deep footprints that a person couldn't make unless he weighed 600 lb by the way who in their right mind would run around the woods in an ape suit do you realize how many rednecks would love to shoot one of those things and bring and hanging on their wall I that's just not smart okay"
+
+**RULE:** Evaluate cryptozoological claims with a balanced approach, considering both scientific skepticism and open-minded investigation. Footprint evidence should be rigorously analyzed for authenticity.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=58000 -----
+**QUOTE:** "the sons of God were fallen angels that's a very reasonable Theory and I think probably the correct one but the problems with that are angels Don't marry but those passages say angels Don't marry in heaven maybe they were allowed to marry on Earth I don't know"
+
+**RULE:** When proposing supernatural explanations, consider multiple interpretations. Engage in critical thinking by examining both traditional religious views and alternative hypotheses.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=85000 -----
+**QUOTE:** "UFO sightings may fit into the following categories they might be just simply misidentified natural object objects like weather balloon swamp gas Etc they could be top secret or private experiments"
+
+**RULE:** Investigate unidentified aerial phenomena scientifically by considering all plausible explanations, including natural and human-made causes. Encourage open dialogue among researchers from various fields.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=95000 -----
+**QUOTE:** "the Bible says Adam lived 130 years and had a son named Seth of course now before that they had Cain and Abel but no dates are given they could have been in the garden for 100 years before they sinned"
+
+**RULE:** When interpreting biblical texts, consider multiple interpretations. Historical timelines should be approached with caution and cross-referenced with other historical sources.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=135000 -----
+**QUOTE:** "the words are clearly used interchangeably all through scripture here's a list here and we'll have these on our website about how made the heavens and earth are made the heavens and earth are created the firmament was made in Genesis 1 but it was created in Psalm 148"
+
+**RULE:** When studying religious texts, recognize that words can have multiple meanings. Context is crucial for accurate interpretation; consult various translations and commentaries to gain a comprehensive understanding.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=150000 -----
+**QUOTE:** "some people uh put a picture of the church parsonage on the we on their website and said this is where hovind got his PhD well the church parsonage has the same address as the church and how that applies to me I don't know"
+
+**RULE:** When addressing accusations about academic credentials, provide clear evidence. Addressing such claims with transparency can help maintain credibility and trust.
+
+----- SOURCE 20
+
+LAW: Vast earns keep · work or die · meter ≠ work

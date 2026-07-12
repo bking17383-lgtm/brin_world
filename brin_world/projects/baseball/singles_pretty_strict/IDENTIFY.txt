@@ -1,0 +1,76 @@
+IDENTIFY ALL · HUMAN+VISION · 2026-07-12T15:49:09-07:00
+LAW: identify all · especially large B&W pictures · ignore piles-as-singles
+ENGINE: Jane vision eyes · local tesseract soft · Vast paddle BROKEN (onednn)
+
+=== LARGE B&W PICTURES (the ones you meant) ===
+· BW01  Play at base · runner #30 sliding · fielder with C-cap (Cubs/Reds) · ball in air
+    conf=med  kind=BW 8x10 action
+    file=20260712_045732_082357_eat_1783857451611_0.jpg
+· BW02  LIKELY Hank Aaron · Braves #44 mid-swing · home plate · BRAVES scoreboard · ump #23
+    conf=high  kind=BW 8x10 action
+    file=20260712_045735_661760_eat_1783857455293_1.jpg
+· BW03  Braves home-plate swing · ump #23 · scoreboard BRAVES + Union 76 · R/H/E 3-5-0 / 1-2-1
+    conf=med  kind=BW 8x10 action
+    file=20260712_045743_984526_eat_1783857463638_2.jpg
+· BW04  LIKELY Hank Aaron · #44 follow-through swing (side/rear)
+    conf=high  kind=BW 8x10 action
+    file=20260712_045746_797022_eat_1783857466450_3.jpg
+· BW05  Graig Nettles · Yankees #9 · name GRAIG on back · wall 395 · tag play
+    conf=high  kind=BW 8x10 action
+    file=20260712_045751_912757_eat_1783857471431_4.jpg
+· BW06  Jim Gilliam / James Gilliam · LA Dodgers #19 · signed
+    conf=high  kind=BW 8x10 portrait signed
+    file=20260712_045759_468787_eat_1783857479101_5.jpg
+· BW07  Dodgers dugout duo · #40 + #1 · signed (poss. Rick Sutcliffe era #40)
+    conf=med  kind=BW 8x10 dugout signed
+    file=20260712_045805_547837_eat_1783857485027_6.jpg
+· BW08  Reggie Jackson signed · home-plate swing · ump #23 · INN 3 / AT BAT 20
+    conf=high  kind=BW 8x10 signed
+    file=20260712_045812_204843_eat_1783857491732_7.jpg
+· BW09  Steve Garvey · Dodgers #6 · stretch at 1B · wall 395
+    conf=high  kind=BW 8x10 action
+    file=20260712_050719_037200_eat_1783858038252_0.jpg
+· BW10  Ken McMullen · LA Dodgers · ink: To Dave / Best Wishes / Ken McMullen
+    conf=high  kind=BW promo portrait signed
+    file=20260712_050724_120596_eat_1783858043693_1.jpg
+· BW11  Jim Gilliam / James Gilliam · LA #19 · (same subject as BW06, re-shot)
+    conf=high  kind=BW 8x10 portrait signed
+    file=20260712_050731_096655_eat_1783858050703_2.jpg
+· BW12  Reggie Jackson signed · home plate · ump #23 · INN 3 (near-dup of BW08)
+    conf=high  kind=BW 8x10 signed
+    file=20260712_050737_434509_eat_1783858056952_3.jpg
+
+=== COLOR CARDS / PILES ===
+· CL01  1975 Topps John Morlan Pirates pitcher (x2) · also Joe Ferguson · Dodgers frag · Giants NL frag
+    file=20260712_050741_239312_eat_1783858060847_4.jpg
+· CL02  Don Sutton 1971 Topps #160 (black border) + 1970 Topps · Pete Richert 1971 · Dodgers stack
+    file=20260712_050747_811979_eat_1783858067293_5.jpg
+· CL03  Vida Blue · Athletics · pitcher · 1971 Topps black-border (peace sign)
+    file=up_20260712_083138_17838702902798485743181372652613.jpg
+
+=== FALSE 'LARGE BW' (chroma traps · NOT baseball photos) ===
+· JX01  Metal plate + brass QC fitting · patio (false BW)
+    file=up_20260711_064958_17837777860408214477032258631946.jpg
+· JX02  Propane patio-heater reflector dish (false BW)
+    file=up_20260711_065005_17837777999886985230138626755362.jpg
+· JX03  Camcorder + bag (false BW)
+    file=up_20260711_060018_17837748082974713786337448464343.jpg
+· JX04  Dusty plastic appliance part + Super Start battery edge
+    file=up_20260711_015615_17837601615997428805599434672433.jpg
+· JX05  Super Start car battery + metal toolbox
+    file=up_20260711_015600_17837601523524982023667741167582.jpg
+· JX06  Super Start battery + toolbox (near-dup JX05)
+    file=up_20260711_062958_17837765926411327040298157222042.jpg
+· JX07  Philips espresso machine + Psalm 23 mug
+    file=up_20260711_063953_17837771832688257437224425537152.jpg
+· JX08  Samsung tablet SM-T550 · tape '2015 Rckst'
+    file=up_20260712_041916_17838550906524711601980274016302.jpg
+· JX09  Porsche keychain + phone-activation sheet (OCR 'Nomar' was false)
+    file=up_20260711_045514_1783770900075413732931475434296.jpg
+· ART1  Edmund Dulac illustration · signed EDMUND DULAC '11 · nymphs/stream · sleeved
+    file=up_20260711_110037_17837928169858640517627058879320.jpg
+
+=== NEXT SHOTS ===
+Drop new photos → ~/drop_pile/ocr_backend/inbox/  OR  eater/baseball/
+Then: order ocr watch  (Brin ticks) · Jane does not grind OCR
+Tip: shoot singles flat · rotate landscape BW 8x10s upright · less glare

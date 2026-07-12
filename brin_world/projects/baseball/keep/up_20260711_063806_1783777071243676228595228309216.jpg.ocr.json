@@ -1,0 +1,26 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_063806_1783777071243676228595228309216.jpg",
+  "name": "up_20260711_063806_1783777071243676228595228309216.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 38.5,
+  "bw": false,
+  "chars": 367,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Meal",
+    "Aisi",
+    "ALAIN Mil",
+    "ALARA",
+    "Meee",
+    "Muni AKO",
+    "LPP NIL",
+    "WLAN"
+  ],
+  "raw_preview": "1 \u2018 us \u2018 4 \"| J Yo ) 4 a | \u2018its \" ae | 7 1 [ \\ ok ss j im Ae | t ; / pe \\ { PL | or - \\ \u201ceak\u2019 | \u2014 \u2122 Meal \u2014i i eo a a a - oul] 3 k P| Me * \u201cae i 2 \u2018 Ay FE A Aisi . a a da Ss US On CoN hy, MM PA ALAIN Mil de ALARA sh Meee } ba ie baal Ce nA MA i } WY AOR lif \u00a7! Muni AKO Od Ley 2 | "
+}

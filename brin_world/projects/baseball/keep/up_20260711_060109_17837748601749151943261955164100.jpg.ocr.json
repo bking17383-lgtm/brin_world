@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_060109_17837748601749151943261955164100.jpg",
+  "name": "up_20260711_060109_17837748601749151943261955164100.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 42.8,
+  "bw": false,
+  "chars": 182,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "~ . cine ERA . Pe ee \u2018 = an WW (RS SER : . 3 ea Wie S ) OD 4a Be bhAnHnnunh nb Ih \\ \u201c | ot . ~~ Cae A ta ay PR Bia } \\ a > isla : fi . \" \\ 2 . 3 . - \\ a \\\\ \\ - sp 4 \u2018a \u00b0 \u00a2 ae \u00a5 \u2014_\u2014 S"
+}

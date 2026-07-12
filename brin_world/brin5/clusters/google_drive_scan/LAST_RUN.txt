@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "cluster": "google_drive_scan",
+  "roots": [
+    {
+      "path": "/mnt/shared/GoogleDrive",
+      "exists": true,
+      "sample": [
+        "MyDrive"
+      ]
+    },
+    {
+      "path": "/home/bking17383/GoogleDrive",
+      "exists": false,
+      "sample": []
+    },
+    {
+      "path": "/home/bking17383/google-drive",
+      "exists": false,
+      "sample": []
+    }
+  ],
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/google_drive_scan/LAST_RUN.txt"
+}

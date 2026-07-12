@@ -1,0 +1,40 @@
+GPU WORK · 2026-07-12T15:26:09-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:22:16-07:00
+window_chars=512000 · digested_bytes=10105625 · rules=31496 · pass=1352
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.
+
+OUTPUT:
+**QUOTE:**
+"Darwin thought a cell in your body was a little simple sack of jelly now we know cells are incredibly complex and life could not have started by chance."
+
+**RULE:** 
+Examine the complexity of natural structures, such as the human eye or bacterial motors, which cannot be explained by random processes. Advocate for intelligent design based on observable evidence.
+
+Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+**QUOTE:**
+"they tell the kids to think critically boys and girls there are 20 kinds of amino acids that's true they make up proteins explain how this fact supports the idea that all life shares a common ancestor no that fact supports the idea that all life has a common designer"
+
+**RULE:** 
+Challenge the assumption that shared characteristics prove common descent. Instead, argue that these similarities point to an intelligent designer.
+
+Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+**QUOTE:**
+"the genetic difference between human and his nearest relative the Chimpanzee is at least 1.6% that doesn't sound like much but calculated out that's a gap of 48 million nucleotides"
+
+**RULE:** 
+Highlight the vast genetic differences between humans and primates to argue against common ancestry, emphasizing the improbability of such changes occurring by chance.
+
+Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

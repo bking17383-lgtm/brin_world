@@ -1,0 +1,44 @@
+JANE-DOWN / TOKEN-WALL · Brin solo map · 2026-07-12T02:23:16-07:00
+================================================================================
+LAW: When Jane (Cursor) is clogged or token-walled, Brin keeps helping on disk wires.
+Do NOT wait for Auntie for these. Queue jane: only for Cursor-surgery leftovers.
+
+BRIN CAN DO NOW (no Jane / no Cursor tokens)
+  1) WEBPAGES
+       make a webpage called "title"
+       show me
+       → https://brin.hitme.dev/pages/<slug>/
+       pages on disk: 10
+  last page: https://brin.hitme.dev/pages/that-showws-the-highlightes-of-each-brin-version/
+  2) ROBOTS / CLUSTERS
+       make me a robot to <job>
+       brin5 make / status / keys / scan / run
+       clusters on disk: 31
+  3) TRUTH (no LLM invent)
+       keys · how many keys are unique?
+       count the robots · status · version · live
+  4) WRITE / OWN
+       write: sandbox/note.txt · text
+       remember: … · instruct: … · world · carry
+       NOT pack — Jane packs (PACK_NOW). Brin stamps proof/status only.
+  5) QUEUE FOR LATER (does NOT ping Jane / does NOT clog river)
+       jane: <note for t2 when Auntie free>
+  6) MUSCLE (separate lane · costs Creao)
+       brin2 mrc: <order>   ← Mr. C · not brin solo chat
+  7) LIVE CHAT
+       https://brin.hitme.dev/  · sunshine · cloud brains (Groq/OR/Gemini)
+
+ROLES (Brian): Cursor serves the WORLD. Brin is just for US. No one replaces Cursor.
+
+BRIN CANNOT REPLACE CURSOR/JANE FOR
+  · deep Cursor refactors / multi-file surgery inside this IDE
+  · fixing Jane herself when the river is the broken thing
+  · native App Store mobile ship (honest not-yet)
+
+HOW BRIAN USES THIS
+  · Auntie clogged → stay in brin> · use wires above
+  · Need Auntie later → jane: short note · keep moving
+  · Crisis eyes on terminal → brin2 mrc: screen reader (GL) · not day-to-day
+
+BOTTOM LINE: Brin helps without Jane for pages · robots · truth · write · queue.
+BECAUSE: disk wires · not Cursor tokens · Jane-down is a mode not a stop.

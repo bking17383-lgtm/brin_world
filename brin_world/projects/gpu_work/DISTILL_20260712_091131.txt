@@ -1,0 +1,22 @@
+GPU WORK · 2026-07-12T09:11:28-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T09:06:08-07:00
+window_chars=512000 · digested_bytes=5906810 · rules=18126 · pass=800
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.tx
+
+OUTPUT:
+**QUOTE:** "The geologic column is actually the Bible for the evolutionist. It can only be found one place on planet Earth—the textbooks."
+
+**RULE:** Verify geological layers through independent, empirical evidence rather than relying solely on fossil records and stratigraphic correlation.
+
+Source: 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

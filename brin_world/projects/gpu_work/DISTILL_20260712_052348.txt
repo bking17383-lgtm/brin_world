@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T05:23:42-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T05:22:10-07:00
+window_chars=512000 · digested_bytes=3541342 · rules=10572 · pass=488
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.tx
+
+OUTPUT:
+**QUOTE:**
+"t froze the mammoths standing up / eight points to the Hoven Theory very simple I think Noah and the Animals got safely into the ark"
+
+**RULE:**
+Implement a scenario where Noah's Ark is depicted as a safe haven, with animals entering in an orderly fashion. Ensure the narrative includes the survival of various species, including mammoths, emphasizing their safety within the ark.
+
+Source: 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=72000
+
+LAW: Vast earns keep · work or die · meter ≠ work

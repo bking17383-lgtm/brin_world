@@ -1,0 +1,26 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_065043_17837778363704168188946107273467.jpg",
+  "name": "up_20260711_065043_17837778363704168188946107273467.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 36.1,
+  "bw": false,
+  "chars": 496,
+  "years": [],
+  "brands": [],
+  "names": [
+    "OAR ERS",
+    "ELL ILD",
+    "OBEN\nLEIA GLE",
+    "OGRE",
+    "Feats SESE",
+    "Cot REE",
+    "Danes",
+    "Gang"
+  ],
+  "raw_preview": "P| AY 4 % MW // FP a RE OD aera SS Sea Eg Fe PER? Fy En ri ge BV aay aaa SSS, at Ry oa OAR ERS LE age ELL ILD TT GS Hh gh ESE LE GS RS aie. aa Lg TEU eo OBEN LEIA GLE ES ee eet piss Ss Ae pee OGRE pack Spe tA BE RRS ee, BS pee Fe Feats SESE AP ate Ne on SO BCS Ph BP Cot REE Fo Be"
+}

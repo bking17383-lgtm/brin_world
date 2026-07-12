@@ -1,0 +1,30 @@
+GPU WORK · 2026-07-12T10:47:32-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:44:35-07:00
+window_chars=512000 · digested_bytes=7094585 · rules=21950 · pass=956
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:** "rs many sailors died of a horrible disease called scurvy, the British Navy lost a million Sailors to it. Citrus limes fruit they called them the limes didn't they? A simple vitamin cured a horrible disease for many years people died of berry or pgra or rickets, they're all vitamin deficiency diseases."
+
+**RULE:** Identify and address vitamin deficiencies through diet and supplementation rather than relying on pharmaceuticals.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=96000 -----
+**QUOTE:** "somebody discovered years ago the thing that makes the bread go bad are the oils in the bread vitamin E leathan and omega-3 fatty acids so they learned they figured out a way to take out the oils in the flour and made white flour. This was done about 200 years ago."
+
+**RULE:** Reduce processed foods with added oils and opt for whole grains to maintain natural nutritional content.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=0 -----
+**QUOTE:** "Noah was 600 years old when he built that boat I just bet he was smart enough to figure out you don't have to bring the biggest ones you can find bring two babies."
+
+**RULE:** Noah's Ark included baby animals, which are smaller and easier to care for, ensuring a more manageable population.
+
+LAW: Vast earns keep · work or die · meter ≠ work

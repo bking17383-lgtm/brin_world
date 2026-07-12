@@ -1,0 +1,12 @@
+FINGERS REAL · 2026-07-12T16:28:02-07:00
+tools_on_disk=52
+verbs:
+  - write: / remember: / instruct: / world · NOT pack (Jane packs)
+  - brin6 check|tick|fill|grow|hire|stack|truth|make
+  - brin5 make|run|learn --brain --spawn|scan|keys
+  - brin go|log|hot|fix|watchdog|carry
+  - make me a robot to <job>
+  - make a webpage called <title>
+crew_brin_mods=47
+BOTTOM LINE: fingers = agency paths on disk · not Cursor
+BECAUSE: Brian wants exponential logic+fingers · robots/swarms

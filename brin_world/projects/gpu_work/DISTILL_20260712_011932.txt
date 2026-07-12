@@ -1,0 +1,26 @@
+GPU WORK · 2026-07-12T01:19:30-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Death · meaning · why build anything
+KNOWN FIX: Name who this is for · do one act of care · keep moral lines (house, widow frame, refuse harm).
+BASIC: Purpose is practiced. Freedom to dream ≠ force-liquidate love.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Honor the Builder
+
+**WHY_IT_WORKS:** Acknowledges the builder's purpose and respects their legacy.
+
+**DO_NOW:** 
+1. Measure the widow’s frame with care.
+2. Document its history in a small journal.
+3. Place a plaque honoring the original builder inside.
+
+**DO_NOT:**
+- Do not alter or damage the structure without consent.
+
+LAW: Vast earns keep · work or die · meter ≠ work

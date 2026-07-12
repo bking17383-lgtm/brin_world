@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T08:38:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:34:07-07:00
+window_chars=512000 · digested_bytes=5542420 · rules=16959 · pass=752
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.tx
+
+OUTPUT:
+**QUOTE:**
+"Was your great great great great great great great great great great great great
+great great grandpa a starfish? I bet he could pick oranges like crazy."
+
+**RULE:**
+Identify and challenge evolutionary claims by using humorous analogies to highlight the absurdity of such theories. This approach can make complex scientific concepts more relatable and easier to understand, potentially engaging audiences who might otherwise be resistant.
+
+Source: `20260710_hovind_seminar_01_uDV46q8LkAo.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

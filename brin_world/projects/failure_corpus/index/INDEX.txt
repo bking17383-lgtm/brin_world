@@ -1,0 +1,9 @@
+FAILURE CORPUS INDEX · 2026-07-12T16:24:16-07:00
+incidents=7 openish=2 fixed=4
+OPEN · corpus bootst 20260710_bluetooth_usb_unowned.txt · Bluetooth / USB / plug-in devices ("fixing local machine" lane)
+PARTIAL · carry live 20260710_cursor_locked_voice_split.txt · Voice Jane vs Cursor Jane · quota lock
+FIXED · deploy_linod 20260710_pages_no_security_chmod.txt · brin.hitme.dev static deploy (UX redesign /pages/design)
+OPEN · waiting Permi 20260710_roku_ecp_403_lockout.txt · Roku ECP remote (Garage / Bedroom) via brin.hitme.dev/pages/roku + roku_ecp.py
+FIXED · 2026-07-12 · 20260712_eat_sutton_collx_spam.txt · eater_scan / eater_name stamped Don Sutton CollX raw>$2 on every tester chop
+FIXED · 2026-07-12 · 20260712_hovind_rule_spam.txt · hovind_context_grow appended 33k quote→rule rows with only 2 unique rules
+FIXED · 2026-07-12 · 20260712_identify_old_keep_mix.txt · OCR IDENTIFY_ALL mixed Jul11 keep/up_ junk (battery, heater dish, Dulac) into ca

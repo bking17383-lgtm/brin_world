@@ -1,0 +1,4 @@
+JOB · gpu_work
+updated=2026-07-12T16:28:02-07:00
+KIND=REAL
+Vast Ollama distill · earns $0.08/hr · work or die.

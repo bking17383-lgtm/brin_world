@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "cluster": "attic_track",
+  "event": {
+    "cluster": "attic_track",
+    "ts": "2026-07-11T12:26:12-07:00"
+  },
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/attic_track/PROOF.txt",
+  "items": 918,
+  "bl": "PASS \u00b7 SHOVE \u00b7 items=918 \u00b7 BL: PASS \u00b7 inventory-ocr build \u00b7 items=918 added=10"
+}

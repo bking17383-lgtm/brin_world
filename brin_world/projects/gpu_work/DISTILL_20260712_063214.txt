@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T06:32:06-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:28:20-07:00
+window_chars=512000 · digested_bytes=4263375 · rules=12941 · pass=584
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"Exodus 20 we know Satan was created according to Ezekiel 28, and everything was very good at the end of day six. I don't see any way Satan could have fallen from Heaven tell a long time after the creation."
+
+**RULE (RUNNABLE):**
+Based on the biblical account in Exodus 20 and Genesis 1, where God created everything "very good" by the end of the sixth day, it is illogical to suggest that Satan fell much later. The creation narrative clearly indicates that all was perfect at the conclusion of the six days, leaving no room for a significant period before the fall of Satan.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

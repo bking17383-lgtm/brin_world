@@ -1,0 +1,6 @@
+DIGEST TICK · 2026-07-12T06:40:21-07:00
+event={'cluster': 'hovind_rory', 'ts': '2026-07-12T06:40:20-07:00'}
+grow=PASS · hovind_context · teach=100% · digest=100.0% · window=512000 · rules=13394
+teach_pct=100
+active=/home/bking17383/drop_pile/brin_world/projects/hovind_rory/context/CONTEXT_ACTIVE.txt
+ledger=/home/bking17383/drop_pile/brin_world/projects/hovind_rory/context/CONTEXT_LEDGER.json

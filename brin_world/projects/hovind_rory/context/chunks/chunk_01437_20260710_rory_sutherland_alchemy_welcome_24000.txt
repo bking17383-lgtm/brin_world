@@ -1,0 +1,225 @@
+source=20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt
+offset=24000
+len=8000
+ts=2026-07-12T16:18:19-07:00
+
+ow level of compliance with
+the waggle dance? Why haven't we evolved
+be compliance officers who come in and
+say we must all obey the waggle dance so
+that we uh meet our pollen collection
+target for quarter three or whatever.
+And then they modeled as a complex
+system. They realized that if you didn't
+have the random bees, the hive gets
+trapped in a local maximum and it
+starves to death. Three things happen.
+It can't grow because it's entirely
+reliant on its existing sources of
+pollen and nectar. Can't grow. Can only
+just be more efficient at what it
+already is. Secondly, it gets
+overoptimized on the past. So when the
+environment changes, if some cows eat
+their favorite flowers, they don't know
+where to go next. So they lose the
+capacity for adaptation. And finally,
+they can't get lucky
+because there's no upside. there's
+simply efficient exploitation of the
+current thing. And this same thing, by
+the way, occurs in algorithm design.
+It's known as the explore exploit
+tradeoff.
+It's not really a trade-off. I think
+it's two beneficial benign parts of the
+same process. I think if you had an
+eastern mindset, not a western mindset,
+you'd be more likely to see it as a yin
+and yang thing and as two complimentary
+parts of the same system. we tend to go
+well if it's not one thing you know I've
+got a Hindu friend who criticizes me for
+monotheorism
+he says that all westerners just as
+you've got to have one god you've got to
+have one theory to explain everything
+whereas in reality life often consists
+of the pursuit of two apparently
+contradictory things and so the explore
+exploite trade-off this is it
+demonstrated in a wonderful squiggle uh
+explore is high uncertainty but high
+payoff because most of Those bee
+journeys are a waste of time, but every
+now and then a bee comes back with
+something much more valuable than
+pollen, it's information about a new
+discovery of pollen. And provided the
+bee shares that information, that's like
+one of Jeff Bezos's thousand run
+payoffs. It's disproportionately
+valuable. So the explore bit is much
+closer to pharmaceutical research, you
+know, that's like west coast capital.
+The exploit bit is kind of east coast
+capital you know it's we want really
+predictable returns over a long period
+of time with no downside risk and
+similarly if you look at the maths the
+whole approach to those two activities
+is completely different. Uh so you know
+search and breakthrough many small bets
+a few outsized winners that's kind of
+poker iterative experimentation
+um explorers who excel in uncertainty
+fundamentally the people you need the
+mindset you need are very very different
+when you're doing explorer when you're
+doing exploit the problem is I think
+that every organization needs to be a
+balance of both and generally at the
+moment I would argue the exploit side in
+business is too dominant
+I I mean, how many people here, by the
+way, can make any decision about
+anything at all without getting someone
+in finance to approve it? Okay, I don't
+think there's anybody in the room,
+unless you own your own business. Okay,
+now here's one of my complaints about
+asymmetry.
+Okay, creative people always have to
+present their ideas to rational people
+for approval.
+That never happens the other way around,
+does it? You don't get accountants
+coming to your office going, "I think
+the answer's 4.7, but maybe you've got a
+wacky idea that might be better."
+So, there's a complete asymmetry in
+corporate decision-m because the
+rational people have the power of veto
+whereas the creative people only have
+the power of suggestion. It's not fair
+genuinely. Anyway, basically, you know,
+you can look at it. Um, explore is a
+facttale distribution. In other words,
+the the exceptional events, the freak
+events disproportionately
+affect your overall payoff. It's high
+varian stuff. It's poker. It's back
+gammon. It's got a doubling cube. It's
+not kind of chess where you think about
+it. Chess is a bit stupid really, isn't
+it? Because you can play the best play
+game of chess in your whole life and you
+get one point for a win. Okay. That's
+why you tend to find entrepreneurs at
+casinos, not at chess clubs. I think
+anyway marketing I would argue marketing
+is and R&amp;D are explore. They're very fat
+tailed. You shouldn't expect everything
+to succeed. In fact, if all your
+marketing works, you're probably not
+doing it right. And the reason for this,
+by the way, is partly because real life
+is fat tailed. Most of the things that
+have happened to you in your life that
+are really important, you who you're
+married to, where you live, are actually
+the product of freak circumstances. If
+you delve back into it, it wasn't really
+planned. it was someone you met a party
+you nearly didn't go to. You know, it's
+sliding doors. The other reason is, and
+this is of huge relevance, I think, to
+the hospitality industry, human
+perception is hugely non-proportionate.
+So, what we notice is a very very small
+subset of what we see.
+And if you want to get interested in the
+neuroscience of this, there's a guy
+called Andy Clark, uh, British guy, keen
+surfer. So I think he's at the
+University of Brighton in the summer and
+the University of Queensland in the
+winter or something. Um but he wrote
+this fantastic book called The
+Experience Machine where he builds on an
+idea that William James, your guy had in
+the 19th century, which is most of what
+we have in our brains is actually a
+prediction
+and we reserve the limited bandwidth in
+our eyes and ears for the things that
+surprise us, the things we weren't
+expecting.
+So that if you think about it, that's
+how an MPEG works. I don't know if there
+are any camera nerds here, but you some
+people shoot on RAW. That's where every
+single pixel is described with its own
+color value. JPEG works because
+basically every pixel has an expectation
+value based on the pixel next door and
+you only use data to describe the pixel
+to the extent that it differs from the
+expectation. So you can paint the same
+basic picture with vastly less data.
+Now, we don't have that much bandwidth.
+Uh, you know, if we actually wanted to
+watch TV in raw mode, our satellite
+dishes would have to be eight feet
+across and you'd need, you know, some
+gigabit connection. We compress data by
+getting rid of the things we expect and
+only transmitting data to the extent
+that a value is unexpected. And so, it
+looks like the human brain has evolved
+exactly the same data architecture as
+your Samsung TV, albeit rather more
+slowly. It's effectively a form of data
+compression. And the point there is that
+actually
+effectively things you don't expect
+carry a lot more freight than things you
+do. Now, funny enough, I was going to
+use as an example of this the example
+that Cole used earlier, which is the
+popsicle hotline. It carries an insane
+amount of freight in terms of people
+being impressed by it precisely because
+it's not expected. The double tree
+cookie. Now you could say, well, as
+apparently the Double Tree finance
+director says all the time, you know,
+providing cookies is not within our
+service level agreement. No one in
+market research says they want a hot
+cookie when they check in. Okay, that's
+precisely why I last stayed at a Double
+Tree 15 years ago. I can remember two
+things. It was in Chicago and I got a
+cookie. I cannot [clears throat]
+remember anything else.
+I've been coming to the Americas long
+enough not to go, it's called a biscuit,
+by the way. you know I I have
+assimilated quite well. Um so one of my
+points is um also optimize for surprise.
+Don't just look at what people are
+expecting.
+And this is where I learned this huge
+lesson reading Will's book because he
+did something I call reverse
+benchmarking. He wanted to get 11
+Madison Park from number 50 in the world
+in 2011 I think it was and he got it to
+number one in the world in the San
+Pelgro restaurant awards.
+He's a bigger man than me. I would have
+got to number 50 and thought, "Yeah,
+good enough." You know, frankly, you
+know, you know, you know, if anything,
+you know,

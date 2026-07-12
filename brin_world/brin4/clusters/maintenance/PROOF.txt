@@ -1,0 +1,4 @@
+PROOF · cluster=maintenance
+written=2026-07-10T05:53:46-07:00
+source=ensure_seed
+files=README.txt,JOB.txt,handler.py,PROOF.txt

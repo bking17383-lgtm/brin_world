@@ -1,0 +1,28 @@
+BRIN5.5 PROOF AUDIT · 2026-07-12T16:28:02-07:00
+routes=25 · fail=0 · extra_dirs=['floater_tester', 'failure_learn', 'wisdom_test', 'fear_fix', 'gpu_work', 'attic_track', 'shove_google_map', 'video_edit_school', 'cbox_watch', 'devin_receipts', 'eater_scan', 'drive_key_hunt', 'ocr_backend', 'hovind_tighten', 'baseball_teach']
+============================================================
+PASS · maintenance → maintenance · /home/bking17383/drop_pile/brin_world/brin5/clusters/maintenance
+PASS · catalog → memorabilia · /home/bking17383/drop_pile/brin_world/brin5/clusters/memorabilia
+PASS · memorabilia → memorabilia · /home/bking17383/drop_pile/brin_world/brin5/clusters/memorabilia
+PASS · hovind_rory → hovind_rory · /home/bking17383/drop_pile/brin_world/brin5/clusters/hovind_rory
+PASS · brian_deal → brian_deal · /home/bking17383/drop_pile/brin_world/brin5/clusters/brian_deal
+PASS · fingers → fingers · /home/bking17383/drop_pile/brin_world/brin5/clusters/fingers
+PASS · assets_inventory → assets_inventory · /home/bking17383/drop_pile/brin_world/brin5/clusters/assets_inventory
+PASS · orphan_hunt → orphan_hunt · /home/bking17383/drop_pile/brin_world/brin5/clusters/orphan_hunt
+PASS · sandbox_gym → sandbox_gym · /home/bking17383/drop_pile/brin_world/brin5/clusters/sandbox_gym
+PASS · scan_orphans_on_disk → scan_orphans_on_disk · /home/bking17383/drop_pile/brin_world/brin5/clusters/scan_orphans_on_disk
+PASS · discord_companion → discord_companion · /home/bking17383/drop_pile/brin_world/brin5/clusters/discord_companion
+PASS · google_drive_scan → google_drive_scan · /home/bking17383/drop_pile/brin_world/brin5/clusters/google_drive_scan
+PASS · fixing_local_machine_make_bots_so_they_c → fixing_local_machine_make_bots_so_they_c · /home/bking17383/drop_pile/brin_world/brin5/clusters/fixing_local_machine_make_bots_so_they_c
+PASS · we_need_you_to_make_robots_to_control_ou → we_need_you_to_make_robots_to_control_ou · /home/bking17383/drop_pile/brin_world/brin5/clusters/we_need_you_to_make_robots_to_control_ou
+PASS · jane_fix_watchdog → jane_fix_watchdog · /home/bking17383/drop_pile/brin_world/brin5/clusters/jane_fix_watchdog
+PASS · roku_home → roku_home · /home/bking17383/drop_pile/brin_world/brin5/clusters/roku_home
+PASS · robot_army_many_specialists_with_real_jo → robot_army_many_specialists_with_real_jo · /home/bking17383/drop_pile/brin_world/brin5/clusters/robot_army_many_specialists_with_real_jo
+PASS · always_check_mail_this_will_nag_anything → always_check_mail_this_will_nag_anything · /home/bking17383/drop_pile/brin_world/brin5/clusters/always_check_mail_this_will_nag_anything
+PASS · specialist_clusters → specialist_clusters · /home/bking17383/drop_pile/brin_world/brin5/clusters/specialist_clusters
+PASS · research_modern_patent_and_how_much_to_p → research_modern_patent_and_how_much_to_p · /home/bking17383/drop_pile/brin_world/brin5/clusters/research_modern_patent_and_how_much_to_p
+PASS · team_check → team_check · /home/bking17383/drop_pile/brin_world/brin5/clusters/team_check
+PASS · jane_email_poll_jane_hitme_dev_write_mai → jane_email_poll_jane_hitme_dev_write_mai · /home/bking17383/drop_pile/brin_world/brin5/clusters/jane_email_poll_jane_hitme_dev_write_mai
+PASS · check_jane_mail_make_sure_he_gets_it → check_jane_mail_make_sure_he_gets_it · /home/bking17383/drop_pile/brin_world/brin5/clusters/check_jane_mail_make_sure_he_gets_it
+PASS · get_bot_army_to_keep_my_webpages_up_if_t → get_bot_army_to_keep_my_webpages_up_if_t · /home/bking17383/drop_pile/brin_world/brin5/clusters/get_bot_army_to_keep_my_webpages_up_if_t
+PASS · check_cursor_tokens_on_tpg_and_bking_acc → check_cursor_tokens_on_tpg_and_bking_acc · /home/bking17383/drop_pile/brin_world/brin5/clusters/check_cursor_tokens_on_tpg_and_bking_acc

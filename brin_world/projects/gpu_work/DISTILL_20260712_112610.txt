@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T11:26:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:25:40-07:00
+window_chars=512000 · digested_bytes=7506818 · rules=23288 · pass=1010
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.t
+
+OUTPUT:
+**QUOTE:**
+"Karl Marx said we need a central bank. He knew full well a central bank could destroy the country, and in 1913, some rich guys got together on Jackal Island, Georgia, and tricked everybody with the Federal Reserve nothing federal about it and there are no reserves."
+
+**RULE:**
+Investigate the historical context of the Federal Reserve's establishment to understand its true nature and potential impacts. Verify claims that suggest governmental or financial conspiracies by cross-referencing multiple reputable sources.
+
+Source: `20260710_hovind_seminar_05_n0tmYLEkdM8.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

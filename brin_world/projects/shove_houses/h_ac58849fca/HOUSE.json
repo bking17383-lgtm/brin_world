@@ -1,0 +1,14 @@
+{
+  "house_id": "h_ac58849fca",
+  "label": "sarah_weekend_city",
+  "lat": 41.8781,
+  "lon": -87.6298,
+  "radius_m": 175.0,
+  "created": "2026-07-11T04:35:25-07:00",
+  "updated": "2026-07-11T04:35:25-07:00",
+  "last_lat": 41.8781,
+  "last_lon": -87.6298,
+  "last_accuracy_m": null,
+  "note": "auto-mint \u00b7 far from known houses",
+  "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_ac58849fca/ITEMS.jsonl"
+}

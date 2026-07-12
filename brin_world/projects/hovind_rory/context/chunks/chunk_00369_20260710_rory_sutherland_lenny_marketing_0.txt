@@ -1,0 +1,215 @@
+source=20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+offset=0
+len=8000
+ts=2026-07-12T04:02:35-07:00
+
+TRANSCRIPT · Rory Sutherland · lenny_marketing
+source: /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+url: https://www.youtube.com/watch?v=YErOtGMgTNg
+title: What most people miss about marketing | Rory Sutherland (Vice Chairman of Ogilvy UK, author)
+gathered: 2026-07-10T22:56:16-07:00
+method: youtube auto-captions
+================================================================================
+
+Steve Jobs was not a technologist he was
+a pitch man he was a brilliant salesman
+he was a fantastic marketer when
+products succeed we forget the extent to
+which marketing was actually
+instrumental or decisive in their
+success you once said if you can imagine
+a stand-up comedian doing a routine
+about your product then you're on to
+something you need to preserve slightly
+odd things rolls-royces were the only
+cars which still had a pedal on the
+floor famously Verve Cleo it's the one
+with a yellow L idiosyncrasies kind of
+count double you need device for early
+stage Founders to help build their brand
+be consistent be distinctive and be
+famous when you are not famous you have
+to find all your customers suddenly you
+reach this magical sort of escape
+velocity of Fame where people start
+coming to
+you today my guest is Rory southernland
+Rory is vice chairman of ogl UK author
+of the book Alchemy the Dark Art and
+curious science of creating magic in
+Brands business and life and the founder
+of nudge stock the world's biggest
+Festival of Behavioral Science and
+creativity Rory is both an example and a
+huge proponent of thinking from first
+principles through his speaking and his
+books he encourages people to not think
+logically when solving problems but to
+think psychologically using human
+psychology to inform how you design and
+build and Market your products Rory is
+full of Amazing Stories and ideas and
+examples and inspiration which you'll
+get a sense of as soon as we start
+talking I don't even ask him a question
+and he's already off to the races this
+this episode is for anyone who wants to
+think more creatively help their team be
+more Innovative and learn how to create
+more magic in your world Rory has been
+one of the most requested guest on this
+podcast and I can now see why if you
+enjoy this podcast don't forget to
+subscribe and followed in your favorite
+podcasting app or YouTube it's the best
+way to avoid missing future episodes and
+helps the podcast tremendously with that
+I bring you Rory
+southernland Rory thank you so much for
+being here and welcome to the podcast
+that's pleasure it's a an audience I
+don't normally speak to and it's an
+audience which I think is particularly
+valuable particularly important but also
+um actually probably could benefit quite
+a bit from just a little bit of extra
+psychology not least not least by the
+way a very simple observation which is
+that do not think that good products
+automatically succeed or that bad ones
+necessarily fail the other thing I'd say
+is that timing is so important that
+don't necessarily reject things simply
+because they failed in the past one of
+the best products I've ever worked on in
+a professional capacity was Facebook
+meta TV the TV Portal sorry Facebook the
+Met TV by Facebook and I I I bought it
+for about $120 it plugs into your TV it
+allows you to do obviously WhatsApp or
+um Facebook or indeed zoom on your
+television with a fantastic you know
+face tracking camera I mean it really is
+sort of $500 worth of equipment which
+they were selling for about 120 one of
+the best things I've ever owned I own
+about four of them when I heard it was
+being discontinued I bought another one
+because I think they're so good and yet
+for reasons I fully don't you know I
+don't really understand apart from the
+fact that every single review said this
+is brilliant effectively as a product
+but the first seven paragraphs of the AR
+weren't saying this is brilliant they
+were saying who would allow Facebook to
+put a camera in their home and so there
+were basically you know it was nine
+paragraphs of privacy paranoia because
+you can turn the thing off after all you
+don't have to leave it switched on okay
+you know there were but there were nine
+paragraphs of privacy paranoia basically
+followed by one paragraph saying as this
+these kind of products go it's brilliant
+and yet we still don't have video
+calling on TV unless you're willing to
+plug your laptop in or do something you
+know pretty fancy and complex that seems
+really weird to me let me actually read
+a quote from you around what good
+marketing often looks like so you once
+said if you can imagine a stand-up
+comedian doing a routine about your
+product then you're on to something the
+urge to appear serious is in many ways a
+disaster in marketing I'd love to hear
+your thoughts on
+that this episode is brought to you by
+pendo the only all-in-one product
+experience platform for any type of
+application tired of bouncing around
+multiple tools to uncover what's really
+happening inside your product with all
+the tools you need in one simpl to use
+platform pendo makes it easy to answer
+critical questions about how users are
+engaging with your product and then turn
+those insights into action also so you
+can get your user to do what you
+actually want them to do first pendo is
+built around product analytics seeing
+what your users are actually doing in
+your apps so that you can optimize their
+experience next pendo lets you deploy
+inapp guides that lead users through the
+actions that matter most then pendo
+integrates user feedback so that you can
+capture and analyze what people actually
+want and the new thing in pendo session
+replays a very cool way to visualize
+user sessions I not surprised at all
+that over 10,000 companies use it today
+visit pendo.io Lenny to create your free
+pendo account today and start building
+better experiences across every corner
+of your product PS you want to take your
+product led noow a step further check
+out peno's lineup of free certification
+courses led by top product experts and
+designed to help you grow in advance in
+your career learn more and experience
+the power of the pendo platform today at
+pendo.io
+Lenny today's episode is brought to you
+by cycle the AI powered feedback
+platform for product teams is your
+customer feedback a tangled mess of
+slack threads survey responses and
+overflowing inbox boxes wish that you
+could know what your customers really
+need cycle unifies all of your customer
+interactions from support chats to user
+research gong calls and App Store
+reviews into one neat collaborative
+space Cycles AI then extracts actionable
+insights on autopilot cycle will learn
+what you're building so that it can
+label incoming feedback automatically
+that means you'll get a full voice of
+customer report without manually
+triaging feedback then simply you cycle
+ask to dig deeper into any topic and
+generate custom AI generated summaries
+across your entire feedback repository
+what makes cycle different is the way
+that it lets you close feedback loops in
+each release feedback is not used just
+as a way to prioritize what to build but
+also as a tool that creates trust with
+all stakeholders sign up for a free
+cycle trial today at cycle.app
+Lenny and put your feedback on autopilot
+that's
+cycle.app
+Lenny fun enough I had a conversation
+earlier to day with someone who's in
+the hotel industry and is in a
+particular without giving away where he
+works he's looking to reinvent the hotel
+arguing I think with some reason that
+it's one of those areas which is
+actually ripe for you know a good degree
+of
+disruption there a complicated thing
+don't be too weird okay don't you know
+don't don't be too strange because if
+the consumer there's a wonderful concept
+from Raymond ly of course the French
+designer called maximumly advanced yet
+acceptable in other words you know there
+is a pace of change which consumers will
+accept and generally they're more
+comfortable with Evolution than they are
+with complete
+reinvention the

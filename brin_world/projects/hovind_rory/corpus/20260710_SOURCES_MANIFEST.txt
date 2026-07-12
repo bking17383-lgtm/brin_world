@@ -1,0 +1,66 @@
+HOVIND GATHER MANIFEST · 2026-07-10T22:51:43-07:00
+[
+  {
+    "part": 1,
+    "title": "The Age of the Earth",
+    "id": "uDV46q8LkAo",
+    "url": "https://www.youtube.com/watch?v=uDV46q8LkAo",
+    "chars": 120175,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_01_uDV46q8LkAo.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_01_uDV46q8LkAo.txt"
+  },
+  {
+    "part": 2,
+    "title": "The Garden of Eden",
+    "id": "OZrmWqg5zqQ",
+    "url": "https://www.youtube.com/watch?v=OZrmWqg5zqQ",
+    "chars": 113988,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_02_OZrmWqg5zqQ.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_02_OZrmWqg5zqQ.txt"
+  },
+  {
+    "part": 3,
+    "title": "Dinosaurs and the Bible",
+    "id": "LCavM96A2p0",
+    "url": "https://www.youtube.com/watch?v=LCavM96A2p0",
+    "chars": 153071,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_03_LCavM96A2p0.txt"
+  },
+  {
+    "part": 4,
+    "title": "Lies in the Textbooks",
+    "id": "8OLavV3Z9oU",
+    "url": "https://www.youtube.com/watch?v=8OLavV3Z9oU",
+    "chars": 144017,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_04_8OLavV3Z9oU.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_04_8OLavV3Z9oU.txt"
+  },
+  {
+    "part": 5,
+    "title": "The Dangers of Evolution",
+    "id": "n0tmYLEkdM8",
+    "url": "https://www.youtube.com/watch?v=n0tmYLEkdM8",
+    "chars": 184950,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_05_n0tmYLEkdM8.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_05_n0tmYLEkdM8.txt"
+  },
+  {
+    "part": 6,
+    "title": "The Hovind Theory",
+    "id": "wZka7Yd2-o4",
+    "url": "https://www.youtube.com/watch?v=wZka7Yd2-o4",
+    "chars": 153998,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_06_wZka7Yd2-o4.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_06_wZka7Yd2-o4.txt"
+  },
+  {
+    "part": 7,
+    "title": "Questions and Answers",
+    "id": "QpDSGVImMVQ",
+    "url": "https://www.youtube.com/watch?v=QpDSGVImMVQ",
+    "chars": 191009,
+    "corpus": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_07_QpDSGVImMVQ.txt",
+    "transcript": "/home/bking17383/drop_pile/brin_world/projects/hovind_rory/transcripts/20260710_hovind_seminar_07_QpDSGVImMVQ.txt"
+  }
+]

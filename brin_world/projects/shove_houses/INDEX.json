@@ -1,0 +1,94 @@
+{
+  "houses": [
+    {
+      "house_id": "home",
+      "label": "home",
+      "lat": null,
+      "lon": null,
+      "radius_m": 175.0,
+      "items_path": "/home/bking17383/drop_pile/brin_world/projects/attic_track/ITEMS.jsonl",
+      "created": "2026-07-11T04:35:25-07:00",
+      "updated": "2026-07-11T04:35:25-07:00",
+      "note": "legacy attic_track \u00b7 bind GPS on first real locate at home"
+    },
+    {
+      "house_id": "h_ac58849fca",
+      "label": "sarah_weekend_city",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "radius_m": 175.0,
+      "created": "2026-07-11T04:35:25-07:00",
+      "updated": "2026-07-11T04:35:25-07:00",
+      "last_lat": 41.8781,
+      "last_lon": -87.6298,
+      "last_accuracy_m": null,
+      "note": "auto-mint \u00b7 far from known houses"
+    },
+    {
+      "house_id": "h_cdae61fd4c",
+      "label": "nyc_probe",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "radius_m": 175.0,
+      "created": "2026-07-11T04:35:36-07:00",
+      "updated": "2026-07-11T04:35:36-07:00",
+      "last_lat": 40.7128,
+      "last_lon": -74.006,
+      "last_accuracy_m": null,
+      "note": "auto-mint \u00b7 far from known houses"
+    },
+    {
+      "house_id": "h_0f4156c9ae",
+      "label": "la_probe",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "radius_m": 175.0,
+      "created": "2026-07-11T04:35:55-07:00",
+      "updated": "2026-07-11T04:35:55-07:00",
+      "last_lat": 34.0522,
+      "last_lon": -118.2437,
+      "last_accuracy_m": null,
+      "note": "auto-mint \u00b7 far from known houses"
+    },
+    {
+      "house_id": "h_375fe0393a",
+      "label": "away house",
+      "lat": 34.373517,
+      "lon": -119.0658251,
+      "radius_m": 175.0,
+      "created": "2026-07-11T04:52:31-07:00",
+      "updated": "2026-07-12T15:46:27-07:00",
+      "last_lat": 34.3735061,
+      "last_lon": -119.0657757,
+      "last_accuracy_m": 14.713000297546387,
+      "note": "auto-mint \u00b7 far from known houses"
+    },
+    {
+      "house_id": "h_07bc32c29d",
+      "label": "away house",
+      "lat": 35.1070368,
+      "lon": -120.6124103,
+      "radius_m": 175.0,
+      "created": "2026-07-11T14:46:28-07:00",
+      "updated": "2026-07-11T14:46:28-07:00",
+      "last_lat": 35.1070368,
+      "last_lon": -120.6124103,
+      "last_accuracy_m": 6.568999767303467,
+      "note": "auto-mint \u00b7 far from known houses"
+    },
+    {
+      "house_id": "h_642c73b5bf",
+      "label": "away house",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "radius_m": 175.0,
+      "created": "2026-07-12T06:02:43-07:00",
+      "updated": "2026-07-12T06:02:43-07:00",
+      "last_lat": 37.7749,
+      "last_lon": -122.4194,
+      "last_accuracy_m": null,
+      "note": "auto-mint \u00b7 far from known houses"
+    }
+  ],
+  "updated": "2026-07-12T15:46:27-07:00"
+}

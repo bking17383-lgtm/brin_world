@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T07:14:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T07:12:12-07:00
+window_chars=512000 · digested_bytes=4723608 · rules=14434 · pass=644
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.tx
+
+OUTPUT:
+**QUOTE:**
+"e teach the kids they're an animal we teach them there's no moral standard, no absolute. What do you expect this theory has led directly to the rise of Communism, humanism, Marxism, Nazism, socialism and the coming new world order. Amen."
+
+**RULE:**
+Identify and challenge any absolutist or relativistic claims in educational materials by promoting a balanced view that includes moral standards based on ethical principles rather than evolutionary theories.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt @off=64000
+
+LAW: Vast earns keep · work or die · meter ≠ work

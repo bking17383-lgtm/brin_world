@@ -1,0 +1,56 @@
+GPU WORK · 2026-07-12T04:26:07-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:22:19-07:00
+window_chars=512000 · digested_bytes=2895770 · rules=8596 · pass=404
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+OUTPUT:
+**QUOTE:**
+"if the pre-flood world was mostly land and loads of plants, the flood would form all that coal in one year but she's guilty of looking at today's world and trying to interpret the past."
+
+**RULE:** Analyze historical data based on biblical narratives rather than current geological processes.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=39000 -----
+"if you want more on the Gap Theory, get the book 'Unformed and Unfilled' or my little short version of The Gap theory on that topic."
+
+**RULE:** Explore alternative interpretations of biblical texts through specific literature.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=43000 -----
+"the birds fly in the firmament the birds do not fly in the dirt the birds fly in the air so the first heaven in the Bible is where the birds fly the atmosphere we're breathing it"
+
+**RULE:** Interpret biblical descriptions of heavens and earth based on literal readings.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=48000 -----
+"Genesis 1:1 if it's properly translated will say in the beginning God created the Heaven singular the Heaven and the Earth then he apparently divided it into three sections over the next few days"
+
+**RULE:** Translate and interpret Genesis passages to support specific theological views.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=53000 -----
+"the firmament showeth his handiwork Genesis 1:7 and God made the firmament and divided the waters which were under the firmament from the waters which were above the firmament"
+
+**RULE:** Use specific biblical verses to argue for a canopy theory of pre-flood Earth.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=58000 -----
+"the Bible says the heavens declare the glory of God the firmament showeth his handiwork"
+
+**RULE:** Interpret celestial phenomena as evidence of divine creation.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=63000 -----
+"Genesis 1:1 should say heaven singular and then it's Heavens from then on in scripture unless it's specifying a particular one like the third heaven"
+
+**RULE:** Distinguish between singular and plural uses of "Heaven" in biblical texts.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=68000 -----
+"the firmament showeth his handiwork Genesis 1:7 and God made the firmament and divided the waters which were under the firmament from the waters which were above the firmament"
+
+**RULE:** Use specific verses to support a canopy theory of pre-flood Earth.
+
+LAW: Vast earns keep · work or die · meter ≠ work

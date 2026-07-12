@@ -1,0 +1,34 @@
+GPU WORK · 2026-07-12T10:08:18-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:05:46-07:00
+window_chars=512000 · digested_bytes=6601652 · rules=20360 · pass=890
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_10_rules
+
+OUTPUT:
+**QUOTE:**
+"If you can design choices so they actually build in the potential for adaptive preference formation, you can make nearly everybody happy with an outcome."
+
+**RULE (RUNNABLE):**
+Design decision-making processes to incorporate options where outcomes are framed as positive trade-offs or compromises. This can create a narrative that minimizes regret and maximizes overall satisfaction among stakeholders.
+
+Source: *20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt*
+
+---
+
+**QUOTE:**
+"Business is dominated by people who think it's a game of chess, whereas in reality business is a game of poker. I don't know how many of you play poker, but what you'll find is that four or five hands determine basically whether you do well or badly in the whole evening."
+
+**RULE (RUNNABLE):**
+Identify and focus on high-impact opportunities within your business strategy, treating them as critical "poker hands" rather than routine decisions. Allocate resources and effort accordingly to maximize potential returns.
+
+Source: *20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt*
+
+LAW: Vast earns keep · work or die · meter ≠ work

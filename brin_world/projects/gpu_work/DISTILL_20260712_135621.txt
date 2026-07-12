@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T13:56:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:52:09-07:00
+window_chars=512000 · digested_bytes=9107762 · rules=28264 · pass=1220
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.t
+
+OUTPUT:
+**QUOTE:**
+"well yet if you look at the Petrified Forest in Calistoga California or Flora Mississippi or all over Arizona or Central Texas you find these petrified logs broken up as if it petrified standing and then fell over I think the flood's the only way to explain that."
+
+**RULE:** 
+Analyze geological formations like petrified forests with a focus on rapid catastrophic events such as the Flood, rather than slow processes. 
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"this picture shows a floating log mat model from Steven Austin at ICR I recommend his work tremendously."
+
+**RULE:** 
+Support the theory of rapid formation of coal during the Flood by referencing scientific models and experts like Steven Austin.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"this picture shows a floating log mat model from Steven Austin at ICR I recommend his work tremendously."
+
+**RULE:** 
+Utilize visual aids and expert recommendations to illustrate the concept of large-scale geological events like the Flood.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"oftentimes they dig down hit a layer of coal dig down some more hit rock and then dig down some more hit more coal I was just in West Virginia a couple weeks ago and you fly over West Virginia see this the coal mines that they have layer after layer of coal."
+
+**RULE:** 
+Highlight the layered nature of coal deposits as evidence for rapid formation during the Flood.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"the Bible says in Genesis 8 the waters assuage they drop down they sank down and then it says the water was going and returning it returned from off the Earth continually."
+
+**RULE:** 
+Interpret biblical accounts of the Flood to explain geological phenomena like horizontal bedding planes.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"the water was going and returning well if you get sections of the earth that sink down the water is going to rush in and then slosh back and forth probably for weeks."
+
+**RULE:** 
+Use biblical descriptions of the Flood to explain geological processes observed today, such as horizontal sedimentation.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"the Bible says in Genesis 8 the waters assuage they drop down they sank down and then it says the water was going and returning."
+
+**RULE:** 
+Interpret the biblical account of the Flood to explain geological features like unconformities.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+---
+
+**QUOTE:**
+"the water was going and returning well if you get sections of the earth that sink down the water is going to rush in and then slosh back and forth probably for weeks."
+
+**RULE:** 
+Use the biblical description of the Flood's dynamic nature to explain geological features like horizontal bedding planes.
+
+*Source:* `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T13:08:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:06:26-07:00
+window_chars=512000 · digested_bytes=8690020 · rules=27001 · pass=1166
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.t
+
+OUTPUT:
+**QUOTE:**
+"75% of kids from Christian homes that go to public schools are going to lose their faith after one year of college."
+
+**RULE:**
+Identify and address the specific concerns raised by Hovind regarding the loss of faith in young adults due to secular education. Develop a community outreach program aimed at providing spiritual support and resources for students transitioning into higher education, focusing on mentorship, faith-based study groups, and regular faith-sharing events.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

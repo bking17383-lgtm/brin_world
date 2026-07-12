@@ -1,0 +1,75 @@
+{
+  "ts": "2026-07-12T16:26:15-07:00",
+  "overall": "FAIL",
+  "ok": false,
+  "fail_count": 1,
+  "warn_count": 0,
+  "checks": [
+    {
+      "name": "brin_talk_8101",
+      "ok": true,
+      "detail": "200 {\"ok\": true, \"agent\": \"brin\", \"voice\": \"sunshine\", \"port\": 8101, \"live\": true, \"",
+      "level": "ok"
+    },
+    {
+      "name": "jane_talk_8100",
+      "ok": true,
+      "detail": "200 {\"ok\": true, \"locked\": false}",
+      "level": "ok"
+    },
+    {
+      "name": "roku_page_static",
+      "ok": true,
+      "detail": "index.html 7702b",
+      "level": "ok"
+    },
+    {
+      "name": "brin_index_tap",
+      "ok": true,
+      "detail": "index.html 20867b",
+      "level": "ok"
+    },
+    {
+      "name": "hook_law",
+      "ok": true,
+      "detail": "HOOK_LAW.txt 1148b",
+      "level": "ok"
+    },
+    {
+      "name": "complement",
+      "ok": true,
+      "detail": "BRIN_COMPLEMENT.txt 1767b",
+      "level": "ok"
+    },
+    {
+      "name": "carry_hot",
+      "ok": false,
+      "detail": "carry load missing ['HOOK LAW', 'ROKU', 'COMPLEMENT']",
+      "level": "fail"
+    },
+    {
+      "name": "roku_cluster",
+      "ok": true,
+      "detail": "roku handler claims REAL ECP",
+      "level": "ok"
+    },
+    {
+      "name": "roku_garage",
+      "ok": true,
+      "detail": "Garage online \u00b7 app=Native UI \u00b7 nav may need Permissive \u00b7 Roku Settings \u2192 System \u2192 Advanced \u2192 Control by mobile apps \u2192 Network access \u2192 Permissive",
+      "level": "info"
+    },
+    {
+      "name": "brin_public",
+      "ok": true,
+      "detail": "200 {\"ok\": true, \"agent\": \"brin\", \"voice\": \"sunshine\", \"port\": 8101, \"live\": true, \"",
+      "level": "ok"
+    }
+  ],
+  "hard_fails": [
+    "carry_hot"
+  ],
+  "owner": "brin",
+  "role": "jane_fix_watchdog",
+  "bl": "FAIL \u00b7 Brin watchdog \u00b7 fails=1 \u00b7 checks=10 \u00b7 2026-07-12T16:26:15-07:00"
+}

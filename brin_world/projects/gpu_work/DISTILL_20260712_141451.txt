@@ -1,0 +1,86 @@
+GPU WORK · 2026-07-12T14:14:38-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:12:08-07:00
+window_chars=512000 · digested_bytes=9336862 · rules=29050 · pass=1250
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_10_rule
+
+OUTPUT:
+**QUOTE:** "The opposite of a good idea can be another good idea."
+
+**RULE (RUNNABLE):**
+Identify and embrace ideas that challenge conventional wisdom, as they may offer unique solutions not considered by others.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:** "Don't design for average; look out on the extreme."
+
+**RULE (RUNNABLE):**
+Focus on understanding and catering to niche markets or extreme users, as their needs can drive innovation that eventually benefits a broader audience.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:** "It doesn't pay to be logical if everybody else is being logical."
+
+**RULE (RUNNABLE):**
+Seek out unconventional approaches and solutions that deviate from the norm, as following established logic can lead to predictable outcomes.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:** "Tests counterintuitive things because nobody else will."
+
+**RULE (RUNNABLE):**
+Conduct experiments and test ideas that defy conventional thinking, as they can provide a competitive edge by exploring uncharted territories.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:** "Solving problems using only rationality is like playing golf using only one club."
+
+**RULE (RUNNABLE):**
+Diversify your problem-solving methods to include both rational and irrational approaches, as relying solely on logic can limit the scope of potential solutions.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:** "Dare to be trivial."
+
+**RULE (RUNNABLE):**
+Pay attention to small, seemingly insignificant details and changes, as they can have a disproportionately large impact on user experience.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_10_rules_UirCaM5kg9E.txt
+
+---
+
+**QUOTE:** "The world is dominated by people who don't believe in magic."
+
+**RULE (RUNNABLE):**
+Embrace the power of psychological and emotional factors, as they can significantly influence human behavior and decision-making.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt
+
+---
+
+**QUOTE:** "Tests counterintuitive things because nobody else will."
+
+**RULE (RUNNABLE):**
+Conduct tests on ideas that go against the grain, as they can reveal innovative solutions not considered by others.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

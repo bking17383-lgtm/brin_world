@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "cluster": "devin_receipts",
+  "stub": false,
+  "pending": 4,
+  "received": 0,
+  "silent": true,
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/devin_receipts/PROOF.txt",
+  "bl": "ALERT \u00b7 receipts \u00b7 pending=4 recv=0 \u00b7 /home/bking17383/drop_pile/brin_world/brin5/clusters/devin_receipts/PROOF.txt"
+}

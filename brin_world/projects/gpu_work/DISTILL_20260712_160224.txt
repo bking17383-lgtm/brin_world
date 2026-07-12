@@ -1,0 +1,58 @@
+GPU WORK · 2026-07-12T16:02:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:58:44-07:00
+window_chars=512000 · digested_bytes=10517747 · rules=32770 · pass=1406
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.
+
+OUTPUT:
+**QUOTE:**
+"Dean he wrote the book of pandas and people which you can get through our ministry. Dr Denny at Texas Tech University had on his website for years that if you wanted to get recommended from medical school, you had to confess to believing in evolution."
+
+**RULE:**
+Verify all scientific claims with empirical evidence rather than religious doctrine.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=16000 -----
+"the fact of the matter is the founding fathers when they gave the first amendment article one the same day I believe voted to give I think s or 10 or $15,000 something to a mission in uh St Louis to help some a Catholic Mission reach the Indians there with what they thought was the Gospel um"
+
+**RULE:**
+Separation of church and state is a constitutional principle, not a historical fact based on a single vote.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=16000 -----
+"the speed of light has apparently decreased so rapidly that experimental error cannot explain it here's a chart showing that the speed of light has declined in the last 150 years about 1960 the chart seems to level off and everybody since about 1960 has gotten the same number if you measure the speed of light today you're probably going to get 186282 something miles per second okay that could be because in the late 50s and early s they began using the atomic clock to measure the speed of light and the atomic clock uses the wavelength of a cesium 133 atom which means you're using light to measure light"
+
+**RULE:**
+The speed of light is a constant, supported by extensive scientific evidence, not subject to rapid changes as suggested.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=16000 -----
+"number five since the speed of light is not proven to be consistant why would star distance have anything to do with age of the universe some people say oh wait a minute now I know we can't measure the distance with uh triangulation Parallax trigonometry what about measuring with seid variables or red shift that's the other way they try to do it and also loaded with flaws in the theory"
+
+**RULE:**
+Distance measurements using parallax are reliable methods for estimating star distances, despite challenges, and should not be dismissed as flawed.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=16000 -----
+"the red shift is the idea that when light goes uh from a star the red is shifted over they look at the light through a spectroscope and you'll see black lines on there and the black lines are shifted toward the red end of the spectrum"
+
+**RULE:**
+Redshift does not definitively prove an expanding universe; alternative explanations should be considered.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=16000 -----
+"the sun is obviously burning you can step outside and look at it in the daytime the sun is losing about 5 million tons of mass every second the sun is obviously burning and losing an enormous amount of fuel so if you go back in time and add 5 million tons per second to the sun you start to create a problem"
+
+**RULE:**
+The Sun's observed mass loss does not necessarily imply it was larger in the past, challenging claims about its age.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=16000 -----
+"the fact is the sun is shrinking this chart shows the measurements of the not only the polar diameter but the equatorial diameter the sun has uh North and South Pole like the Earth does both measurements are diminishing in the last years it's been observed"
+
+**RULE:**
+Sun measurements should be interpreted with caution, considering natural oscillations and other factors before concluding a
+
+LAW: Vast earns keep · work or die · meter ≠ work

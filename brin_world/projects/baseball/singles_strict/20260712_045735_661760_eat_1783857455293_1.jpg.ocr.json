@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_strict/20260712_045735_661760_eat_1783857455293_1.jpg",
+  "name": "20260712_045735_661760_eat_1783857455293_1.jpg",
+  "tag": "strict",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 30.6,
+  "bw": true,
+  "chars": 74,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "aa ~~} Nat as : gn | ry 45 N . eeee: : \u00e9 a Y \u00a2 P% Ay, - N Bi ect are g i }"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_062958_17837765926411327040298157222042.jpg",
+  "name": "up_20260711_062958_17837765926411327040298157222042.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 34.6,
+  "bw": true,
+  "chars": 41,
+  "years": [],
+  "brands": [],
+  "names": [
+    "AIRES"
+  ],
+  "raw_preview": "< ' : es | Fo Ea: ee ; : S \u201cRt AIRES. GSS"
+}

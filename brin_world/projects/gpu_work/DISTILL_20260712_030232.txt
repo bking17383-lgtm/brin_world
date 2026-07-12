@@ -1,0 +1,86 @@
+GPU WORK · 2026-07-12T03:02:16-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:00:03-07:00
+window_chars=512000 · digested_bytes=1899995 · rules=5269 · pass=272
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+OUTPUT:
+**QUOTE:**
+"place the devil is a liar he doesn't want you to go to heaven. The scientists that go around teaching evolution are great conmen, the story they are teaching may be the greatest hoax ever."
+
+**RULE:** Identify and challenge pseudoscientific claims in educational materials by promoting critical thinking and evidence-based education.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Evolution is a postulate to which all theories, all hypotheses must henceforth bow in order to be thinkable and true."
+
+**RULE:** Encourage open inquiry by questioning the foundational assumptions of evolutionary theory and promoting diverse scientific perspectives.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"if you go against Evolution you're likely to lose your job at a public school."
+
+**RULE:** Advocate for academic freedom and the right to teach diverse scientific theories without fear of professional repercussions.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Evolution is based on lies and bad science there is no good science to back it up."
+
+**RULE:** Promote accurate scientific education by ensuring that all theories, including evolution, are taught with the best available evidence and critical analysis.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"if you can get your kids out private school home school get them out if you can."
+
+**RULE:** Support parents in making informed educational choices for their children, ensuring access to a variety of educational resources and perspectives.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"Evolution is the formation foundation for the New World Order."
+
+**RULE:** Debunk conspiracy theories by promoting transparent and evidence-based scientific education.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"Evolution is dangerous because it's bad science based on lies."
+
+**RULE:** Encourage a rigorous examination of all scientific theories, including evolution, to ensure they are grounded in empirical evidence and logical reasoning.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+---
+
+**QUOTE:**
+"Evolution is the foundation for communism Marxism Nazism socialism racism."
+
+**RULE:** Separate scientific theories from political ideologies by teaching evolution as a natural science, not as a basis for social or political movements.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

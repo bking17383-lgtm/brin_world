@@ -1,0 +1,65 @@
+FINGERS REAL · 2026-07-12T16:28:02-07:00
+tools_on_disk=52
+verbs:
+  - write: / remember: / instruct: / world · NOT pack (Jane packs)
+  - brin6 check|tick|fill|grow|hire|stack|truth|make
+  - brin5 make|run|learn --brain --spawn|scan|keys
+  - brin go|log|hot|fix|watchdog|carry
+  - make me a robot to <job>
+  - make a webpage called <title>
+crew_brin_mods=47
+BOTTOM LINE: fingers = agency paths on disk · not Cursor
+BECAUSE: Brian wants exponential logic+fingers · robots/swarms
+
+crew/brin_alerts.py
+crew/brin_archive.py
+crew/brin_ask_gemini.py
+crew/brin_ask_groq.py
+crew/brin_ask_openrouter.py
+crew/brin_batch.py
+crew/brin_chat_watch.py
+crew/brin_digest.py
+crew/brin_fast.py
+crew/brin_fleet_sync.py
+crew/brin_forge.py
+crew/brin_format.py
+crew/brin_grow.py
+crew/brin_growth_meter.py
+crew/brin_heman.py
+crew/brin_inject.py
+crew/brin_jane_fix_watchdog.py
+crew/brin_jane_queue.py
+crew/brin_kids_truth.py
+crew/brin_level_chime.py
+crew/brin_logic_gate.py
+crew/brin_loop.py
+crew/brin_mail.py
+crew/brin_make_page.py
+crew/brin_make_robot.py
+crew/brin_mapper.py
+crew/brin_memory.py
+crew/brin_milestone_track.py
+crew/brin_own.py
+crew/brin_prefer_ipv4.py
+crew/brin_report.py
+crew/brin_retard_louder.py
+crew/brin_robot_preload.py
+crew/brin_sandbox_runner.py
+crew/brin_scan.py
+crew/brin_school.py
+crew/brin_scrub_reply.py
+crew/brin_solo_help.py
+crew/brin_speak.py
+crew/brin_step.py
+crew/brin_tester_api.py
+crew/brin_tool_auto.py
+crew/brin_transcript_log.py
+crew/brin_truth_ask.py
+crew/brin_version.py
+crew/brin_watcher.py
+crew/brin_welcome_gift.py
+bin/brin
+bin/brin5
+bin/brin6
+bin/brin-hire
+bin/brin-make

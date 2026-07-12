@@ -1,0 +1,11 @@
+FAILURE INCIDENT · 20260710_bluetooth_usb_unowned
+================================================================================
+WHAT: Bluetooth / USB / plug-in devices ("fixing local machine" lane)
+SYMPTOM: Probe exists (lsusb) · no ownership loop · no failure corpus until now
+ROOT: Touched the idea · never owned pairing/trust/agent control end-to-end
+BASIC_MISS: Fancy robot army before device identity + trust basics
+OWN_FIX:
+  · Any BT/USB touch → incident if fail · lesson if win
+  · Own: discover → trust → control → proof (same as Roku Permissive lesson)
+STATUS: OPEN · corpus bootstrapped · control not built
+CATEGORY: own_what_we_touch · bluetooth · usb

@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_110037_17837928169858640517627058879320.jpg",
+  "name": "up_20260711_110037_17837928169858640517627058879320.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 32.7,
+  "bw": true,
+  "chars": 152,
+  "years": [],
+  "brands": [],
+  "names": [
+    "SEAN"
+  ],
+  "raw_preview": "\u2019 E- f i } | & = ex: \u2018 a a oa e& aa a or iis Pa us goede j ; a) i eee\u201d MS : a sy 4 \u2014\u2014 - ah Pe an fe: 2 ee wv SEAN ek Sg SS | ; ie a J b\\ \u00a5. a ee! ag \u2014 ."
+}

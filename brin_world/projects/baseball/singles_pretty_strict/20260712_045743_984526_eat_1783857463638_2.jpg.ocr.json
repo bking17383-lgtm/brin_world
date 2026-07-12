@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_045743_984526_eat_1783857463638_2.jpg",
+  "name": "20260712_045743_984526_eat_1783857463638_2.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 892,
+  "area": 535200,
+  "chroma": 15.1,
+  "bw": true,
+  "chars": 171,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Runt"
+  ],
+  "raw_preview": "=. a $3 iat a \u00b0 Sor oe ps -, ry \u2018 ne ty co iy, 7 eos \u00a5)) Be - = < ,) ad + ah Wee 2 wr \u20ac Ae <> ae PAF whe od ? 2 . a0 SS Runt \u00bb\\ Nae he v S j Se\u2019 & ip @* \u00abo,? cs? e E Sze 9"
+}

@@ -1,0 +1,4 @@
+PROOF · jane_fix_watchdog · 2026-07-12T16:26:15-07:00
+overall=FAIL fails=1
+script=~/jane/crew/brin_jane_fix_watchdog.py
+theater=False

@@ -1,0 +1,43 @@
+GPU WORK · 2026-07-12T09:56:01-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T09:53:49-07:00
+window_chars=512000 · digested_bytes=6462932 · rules=19896 · pass=872
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"High the cap Capstone was never installed the entrance goes down Broadway or you can turn around and change your direction and go up the narrow way to the king's chamber in the king's chamber there's an empty tomb apparently the tests have revealed there's never been a person buried in there again it may be Christian symbolism I don't know."
+
+**RULE:**
+Investigate historical and archaeological evidence regarding the Great Pyramid, focusing on the presence or absence of the Capstone and its significance. Compare findings with biblical references to 144,000 sealed stones and Christian symbolism.
+
+-----
+**SOURCE FILE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=88000
+
+**QUOTE:**
+"Genesis 1 tells us God moved upon the face of the waters when God made the Earth it was underwater which means it was not a hot molten Mass somebody is wrong WR so the question is was the earth hot or was it not hot well let's look at the scientific evidence Robert Gentry from Knoxville Powell Tennessee near Knoxville has done great research on radio polonium Halos his website is halo.com if you want to get a hold of Robert Gentry I've been to his house in his laboratory it's amazing the stuff he did on radio polonium Halos he discovered in granites all over the world there are little tiny Rings you can't see them without a good microscope but these rings are sort of like best the best analog would be if a hang grenade exploded in Jello-O all the fragments would fly out and be stuck in the in the Jell-O if you had a big block of jello it would make a Halo well as polonium decays it's radioactive as it decays it sends off these little particles and they all go a certain distance so you end up just similar to The Hang grenade you end up with a ring of these little particles if this happens in hot molten rock it's going to Decay make it little Halo and the Halo is going to melt it's going to disappear if the rock was already cold it would leave a ring behind and these rings are found in rock all over the world and Robert Gentry did a lot of research on this and said folks these rocks were never a hot molten Mass because this is palon that is original it's not a daughter product of something else and let it's leaving a ring behind this rock was never hot."
+
+**RULE:**
+Conduct an in-depth analysis of the geological evidence, particularly focusing on Robert Gentry’s research on polonium halos. Evaluate whether these findings support or contradict the theory of Earth forming as a hot molten mass.
+
+-----
+**SOURCE FILE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=88000
+
+**QUOTE:**
+"the Green River in uh Northwestern United States has a lot of layers of rock around it this is called The Green River formation if you take two pieces of glass with different colored sand in between like you can buy at the mall and you flip it over it automatically sorts into many different layers if you only have two densities of of sand in there the black and the white are two different densities why does it make hundreds of layers well you can take Rock from the Green River formation which has millions of layers grind it up to powder sprinkle it in moving water and it'll sort it into hundreds of layers again here you have only two densities and yet it makes hundreds of layers so it's not proof these layers are annual deposits or anything else it's proof that was moving water actually when they drill into this rock in the Green River formation they find what's called an event horizon a layer of Ash sometimes between two event Horizons they find a number of layers and they go over and drill again and they find up to 30% difference 35% different number of layers it can't be annual layers okay the Green River does not prove the Earth is millions of years old."
+
+**RULE:**
+Analyze the geological evidence from the Green River formation, focusing on the presence or absence of annual layering. Use scientific methods such as drilling and sediment analysis to determine if these layers are indeed indicative of long periods of time.
+
+-----
+**SOURCE FILE:** 20260710_hovind_se
+
+LAW: Vast earns keep · work or die · meter ≠ work

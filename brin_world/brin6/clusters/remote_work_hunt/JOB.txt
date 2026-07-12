@@ -1,0 +1,9 @@
+JOB · remote_work_hunt
+updated=2026-07-11T04:38:00-07:00
+KIND=REAL
+Brian sleep order: find remote work human+AI face can do.
+NO LinkedIn login · NO password ask.
+Source: public boards (Remotive · RemoteOK) · LinkedIn API = MISSING on disk.
+Insurance: Brian pays if we screw up · still don't fake apply.
+Output: projects/remote_work_hunt/HITS.jsonl + SHORTLIST.txt + bus stamp
+LAW: LinkedIn TOS · no scrape · official API only or skip LinkedIn

@@ -1,0 +1,4 @@
+JOB · drive_key_hunt
+updated=2026-07-12T14:29:26-07:00
+KIND=REAL
+Scan Drive for key-ish names · paths only · stamp DRIVE_KEY_HUNT + PROOF.

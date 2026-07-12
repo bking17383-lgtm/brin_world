@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T12:32:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:30:20-07:00
+window_chars=512000 · digested_bytes=8277630 · rules=25660 · pass=1112
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.t
+
+OUTPUT:
+**QUOTE:**
+"Evolution is a religion not a science. Both views, both creation and evolution, are inherently religious but the news media and the textbooks try to make it appear as if this is an argument between religion and science."
+
+**RULE (RUNNABLE):**
+Identify and separate scientific facts from religious interpretations in educational materials. Encourage critical thinking by questioning the origin of matter, energy, and laws of nature without assuming a naturalistic explanation.
+
+SOURCE: 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

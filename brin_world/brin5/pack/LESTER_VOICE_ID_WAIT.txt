@@ -1,0 +1,10 @@
+LESTER LIBRARIAN · voice-id hunt · 2026-07-10T08:32:58-07:00
+Brian: Lester=librarian · we boss him. BRB.
+
+STATUS
+  · CB2 speakers/: brian+sarah slots exist · samples=0 (empty centroids)
+  · Drive: SPEAKER_ID law + speaker CODE in jane2_pack · no vector profiles found yet
+  · When Brian returns: either (1) Lester found IDs → restore paths here
+                      or (2) Enroll print once each on brin.hitme.dev
+
+WAITING ON: Brian / Lester voice-id find result

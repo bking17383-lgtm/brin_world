@@ -1,0 +1,5 @@
+RORY = Rory Sutherland · 2026-07-10T22:56:16-07:00
+Brian: very famous · "the financier"
+Ogilvy UK · behavioural economics · Alchemy · TED
+gathered_talks=9
+dir=/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory

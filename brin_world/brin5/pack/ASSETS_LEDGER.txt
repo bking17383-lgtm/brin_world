@@ -1,0 +1,19 @@
+ASSETS LEDGER · 2026-07-10T07:46:55-07:00
+UNIQUE API KEYS: 42
+  Lester Drive: 38 · Jane CB2: 11 · Brin brains: 5
+BRIN5 ROBOTS/CLUSTERS: 11
+  - assets_inventory
+  - brian_deal
+  - discord_companion
+  - fingers
+  - google_drive_scan
+  - hovind_rory
+  - maintenance
+  - memorabilia
+  - orphan_hunt
+  - sandbox_gym
+  - scan_orphans_on_disk
+WEBPAGES: 1
+  - https://brin.hitme.dev/pages/brin-is-happy/
+FLEET registry 72 = bots capacity map · NOT keys
+LIVE chat: https://brin.hitme.dev/

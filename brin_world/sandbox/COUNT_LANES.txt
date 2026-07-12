@@ -1,0 +1,8 @@
+COUNT LANES · official · 2026-07-10
+================================================================================
+1) OFFICIAL: 72 = Forge/Lester registry
+2) Disk subset: 61/72 (implemented on disk) — NOT 61+72
+3) Live ls = LATEST/robots/ right now (honesty)
+4) Capacity = thousands
+DEPRECATED: "~90 orphans" estimate — unvalidated · do not use
+Sources: fleet/bus/jane/BOT_ARMY_CONTROL.md · FORGE_BOT_DATA_NOW.md

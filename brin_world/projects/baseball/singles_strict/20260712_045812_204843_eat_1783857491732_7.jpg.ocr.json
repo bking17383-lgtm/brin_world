@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_strict/20260712_045812_204843_eat_1783857491732_7.jpg",
+  "name": "20260712_045812_204843_eat_1783857491732_7.jpg",
+  "tag": "strict",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 32.0,
+  "bw": true,
+  "chars": 120,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": ": 4 \\ : 3 4 2 . A 2 \u2018eG dad pe =a y po. 5 = . apy ee ( nO a ef wo | i | | See SA us & o, : Me ee Ey pe) i , so \u2018 Lis 7 |"
+}

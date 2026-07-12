@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty_strict/20260712_045751_912757_eat_1783857471431_4.jpg",
+  "name": "20260712_045751_912757_eat_1783857471431_4.jpg",
+  "tag": "pretty",
+  "w": 600,
+  "h": 739,
+  "area": 443400,
+  "chroma": 30.0,
+  "bw": true,
+  "chars": 0,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": ""
+}

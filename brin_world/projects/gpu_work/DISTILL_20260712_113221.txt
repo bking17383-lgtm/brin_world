@@ -1,0 +1,78 @@
+GPU WORK · 2026-07-12T11:32:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:28:07-07:00
+window_chars=512000 · digested_bytes=7554818 · rules=23442 · pass=1016
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.t
+
+OUTPUT:
+**QUOTE:**
+"r with certain rights they kept talking about the right of the people because of the fact they were created by God when you get a bunch of people together who believe they were created, they don't make good slaves they're going to throw the tea in the harbor and start a big war."
+
+**RULE:**
+Identify and challenge any claims of divine creation rights that are used to justify oppressive or discriminatory practices. Promote education and critical thinking to counteract such beliefs.
+
+--- 
+
+**QUOTE:**
+"the schools are their primary method of teaching their evolution Theory which says rights come from government not from God this fellow said fundamentalists have no fundamentalist parents have no right to indoctrinate their children in their beliefs."
+
+**RULE:**
+Advocate for the separation of church and state in education. Encourage critical examination of all belief systems, ensuring that educational content is based on evidence and not religious doctrine.
+
+--- 
+
+**QUOTE:**
+"75% of kids from Christian homes that go to secular schools lose their faith after one year of college there's a great book called The Medusa file by Craig Roberts."
+
+**RULE:**
+Promote open dialogue about the importance of faith in education. Encourage students to critically engage with diverse viewpoints while maintaining respect for religious beliefs.
+
+--- 
+
+**QUOTE:**
+"the Civil War was deliberately done in order to get more toward a One World Government so it was World War I the 1929 Depression was deliberately caused to get people to come in and get a Social Security number which by the way is a voluntary system."
+
+**RULE:**
+Educate on historical events with critical analysis, distinguishing between conspiracy theories and established facts. Promote informed citizenship and understanding of governmental policies.
+
+--- 
+
+**QUOTE:**
+"the Cuban Missile Crisis was deliberate see the Russians they have a technique they say we'll take two steps forward and one step back and everybody thinks we retreated they wanted a missile base they wanted a military base in Cuba so they put in a military base and missiles Kennedy huffed and puffed about the missiles you know the big Missile Crisis in '62 and they took the the missiles out we think and left the military base two steps forward one step back."
+
+**RULE:**
+Teach students to critically analyze historical events, distinguishing between official narratives and potential hidden agendas. Encourage a balanced view of history that includes multiple perspectives.
+
+--- 
+
+**QUOTE:**
+"the Bible says swear not at all get out of that club just quit okay quit supporting them if you got all that free time on your hands go do something around the church go win somebody to Christ amen."
+
+**RULE:**
+Promote ethical behavior and critical thinking. Encourage individuals to question and verify claims before accepting or supporting any organization, ensuring actions align with personal values.
+
+--- 
+
+**QUOTE:**
+"the New World Order folks have a goal to reduce the population to 1 half billion as soon as possible you watch I think it'll happen in the next who knows in my lifetime for sure probably in the next few years."
+
+**RULE:**
+Educate on demographic trends and global challenges such as overpopulation, climate change, and resource scarcity. Promote sustainable practices and policies that address these issues without resorting to conspiracy theories.
+
+--- 
+
+**QUOTE:**
+"the Earth is 4.5 billion years old the oldest fossils are 3.5 billion years old UK carots evolve from procaryotes about one and a half billion years ago they just teach it like it's a fact."
+
+**RULE:**
+Promote scientific literacy by teaching evidence-based knowledge in schools. Encourage students to question and verify information, fostering an environment where critical thinking is valued over unquestioned acceptance of dogma.
+
+LAW: Vast earns keep · work or die · meter ≠ work

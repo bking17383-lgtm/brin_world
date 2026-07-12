@@ -1,0 +1,112 @@
+SPECIALIST CLUSTERS · 2026-07-12T16:28:05-07:00
+KIND=REAL
+REAL=44 ['always_check_mail_this_will_nag_anything', 'assets_inventory', 'attic_track', 'baseball_teach', 'brian_deal', 'cbox_watch', 'check_cursor_tokens_on_tpg_and_bking_acc', 'check_jane_mail_make_sure_he_gets_it', 'devin_receipts', 'discord_companion', 'drive_key_hunt', 'eater_scan', 'failure_learn', 'fear_fix', 'fingers', 'fixing_local_machine_make_bots_so_they_c', 'floater_tester', 'generic', 'get_bot_army_to_keep_my_webpages_up_if_t', 'google_drive_scan', 'gpu_work', 'hovind_rory', 'hovind_tighten', 'jane_email_poll_jane_hitme_dev_write_mai', 'jane_fix_watchdog', 'learn_spawn', 'maintenance', 'memorabilia', 'normal_check', 'ocr_backend', 'orphan_hunt', 'remote_work_hunt', 'research_modern_patent_and_how_much_to_p', 'robot_army_many_specialists_with_real_jo', 'roku_home', 'sandbox_gym', 'scan_orphans_on_disk', 'shove_google_map', 'specialist_clusters', 'team_check', 'tpg_parachute', 'video_edit_school', 'we_need_you_to_make_robots_to_control_ou', 'wisdom_test']
+STUB=0 []
+OTHER=[]
+----
+BRIN KIDS TRUTH · disk only · 2026-07-12T16:28:05-07:00
+========================================================================
+total=44  REAL=44  STUB=0  OTHER=0
+LAW: never invent ROBOT OUTPUT · read handler.py + JOB.txt
+
+── REAL (does work) ──
+  ✓ always_check_mail_this_will_nag_anything [brin5] · cluster=always_check_mail_this_will_nag_anything · REAL · nag jane@hitme.dev inbox
+      job: KIND=REAL
+  ✓ assets_inventory [brin5] · cluster=assets_inventory · brin5.0 · runs fleet_scanner
+      job: Inventory real assets only: ls paths, official 72 registry, 61/72 disk, brin_world, LATEST/robots, b
+  ✓ attic_track [brin5] · cluster=attic_track · REAL · SHOVE OCR inventory · ~6k · Part1 no insurance
+      job: KIND=REAL
+  ✓ baseball_teach [brin5] · cluster=baseball_teach · REAL · today IDs → skinny teach law (no OCR flood)
+      job: KIND=REAL
+  ✓ brian_deal [brin5] · cluster=brian_deal · REAL · gather how-to deal with Brian → notes on disk (NOT pack)
+      job: KIND=REAL
+  ✓ cbox_watch [brin5] · cluster=cbox_watch · REAL · watch convert_inbox cbox videos · Jane too busy for phones
+      job: KIND=REAL
+  ✓ check_cursor_tokens_on_tpg_and_bking_acc [brin5] · cluster=check_cursor_tokens_on_tpg_and_bking_acc · REAL · dual-account Cursor token probe
+      job: KIND=REAL
+  ✓ check_jane_mail_make_sure_he_gets_it [brin5] · cluster=check_jane_mail_make_sure_he_gets_it · REAL · verify jane mail path from disk
+      job: KIND=REAL
+  ✓ devin_receipts [brin5] · cluster=devin_receipts · REAL · Brin gets receipts · Jane leads · no phone tag
+      job: KIND=REAL
+  ✓ discord_companion [brin5] · cluster=discord_companion · REAL status · token check + inbox/outbox inventory (no secret 
+      job: KIND=REAL
+  ✓ drive_key_hunt [brin5] · cluster=drive_key_hunt · REAL · hunt Drive for key-ish names · paths only · never print se
+      job: KIND=REAL
+  ✓ eater_scan [brin5] · cluster=eater_scan · REAL · Brin OCR eater.hitme.dev (photos + video)
+      job: KIND=REAL
+  ✓ failure_learn [brin5] · cluster=failure_learn · REAL · corpus of failures → lessons (own what we touch)
+      job: KIND=REAL
+  ✓ fear_fix [brin5] · cluster=fear_fix · REAL · popular fears → one basic fix · beyond Bad Nephew
+      job: KIND=REAL
+  ✓ fingers [brin5] · cluster=fingers · brin6 · REAL agency inventory (not Cursor)
+      job: KIND=REAL
+  ✓ fixing_local_machine_make_bots_so_they_c [brin5] · cluster=fixing_local_machine_make_bots_so_they_c · REAL · USB/disk local probe
+      job: KIND=REAL
+  ✓ floater_tester [brin5] · cluster=floater_tester · REAL · smoke-test float lane writes proof
+      job: KIND=REAL
+  ✓ generic [brin6] · cluster=generic · brin6.0 · team stack worker
+      job: ocr backend watch engines vote --job ocr_backend
+  ✓ get_bot_army_to_keep_my_webpages_up_if_t [brin5] · cluster=get_bot_army_to_keep_my_webpages_up_if_t · REAL · probe public doors · stamp downt
+      job: KIND=REAL
+  ✓ google_drive_scan [brin5] · cluster=google_drive_scan · inventory Drive names · no secret print
+      job: Scan Google Drive / Ultra files using keys in ~/.stan only · inventory names+paths to disk · never p
+  ✓ gpu_work [brin5] · cluster=gpu_work · REAL · Vast Ollama earns keep · work or die
+      job: KIND=REAL
+  ✓ hovind_rory [brin5] · cluster=hovind_rory · REAL · digest teach into growing CONTEXT WINDOW
+      job: KIND=REAL
+  ✓ hovind_tighten [brin5] · cluster=hovind_tighten · REAL · collapse quote→rule spam · distinct IF→THEN
+      job: KIND=REAL
+  ✓ jane_email_poll_jane_hitme_dev_write_mai [brin5] · cluster=jane_email_bot · REAL · Jane's email bot (Brin-made · Jane 1:1 wired).
+      job: KIND=REAL
+  ✓ jane_fix_watchdog [brin5] · cluster=jane_fix_watchdog · Brin owns Jane's shipped fixes · monitor
+      job: Brin monitors Jane's shipped fixes (continuity / watch / nudge).
+  ✓ learn_spawn [brin6] · cluster=learn_spawn · REAL · pointer to brin6 learn spawn proof
+      job: KIND=REAL
+  ✓ maintenance [brin5] · cluster=maintenance · REAL · ops health: disk, cron grow, keepalive stamps
+      job: KIND=REAL
+  ✓ memorabilia [brin5] · cluster=memorabilia · REAL · catalog memorabilia-ish paths on disk
+      job: KIND=REAL
+  ✓ normal_check [brin6] · cluster=normal_check · brin6 · health probe
+      job: KIND=REAL
+  ✓ ocr_backend [brin5] · cluster=ocr_backend · REAL · multi-engine OCR backend · Jane lite
+      job: KIND=REAL
+  ✓ orphan_hunt [brin5] · cluster=orphan_hunt · brin5 · real scan via fleet_scanner
+      job: Find real orphan bots via ls/registry paths — no invented robot_NNN.
+  ✓ remote_work_hunt [brin6] · Brin kid · remote_work_hunt · public boards only · no LinkedIn login.
+      job: KIND=REAL
+  ✓ research_modern_patent_and_how_much_to_p [brin5] · cluster=research_modern_patent_and_how_much_to_p · REAL · process patent scout → Jane
+      job: KIND=REAL
+  ✓ robot_army_many_specialists_with_real_jo [brin5] · cluster=robot_army_many_specialists_with_real_jo · REAL · army rollup assets+orphans+truth
+      job: KIND=REAL
+  ✓ roku_home [brin5] · cluster=roku_home · brin5.5 · pointer to real ECP
+      job: Status/devices for house Rokus. Prefer we_need_you_to_make_robots_to_control_ou for control.
+  ✓ sandbox_gym [brin5] · cluster=sandbox_gym · REAL · theory gym writes timed proof experiments
+      job: KIND=REAL
+  ✓ scan_orphans_on_disk [brin5] · cluster=scan_orphans_on_disk · REAL · disk orphan scan via fleet_scanner
+      job: KIND=REAL
+  ✓ shove_google_map [brin5] · cluster=shove_google_map · REAL · map Google Drive → SHOVE lanes · house geo · unique audi
+      job: KIND=REAL
+  ✓ specialist_clusters [brin5] · cluster=specialist_clusters · REAL · inventory REAL vs STUB kids to disk
+      job: KIND=REAL
+  ✓ team_check [brin6] · cluster=team_check · brin6.0 · team stack worker
+      job: run cluster team_check
+  ✓ tpg_parachute [brin6] · cluster=tpg_parachute · brin6 · mail TPG lifeline
+      job: KIND=REAL
+  ✓ video_edit_school [brin5] · cluster=video_edit_school · Brin · ffmpeg school · NOT OCR
+      job: video_edit_school · practice web encode + cbox chronology · no OCR
+  ✓ we_need_you_to_make_robots_to_control_ou [brin5] · cluster=we_need_you_to_make_robots_to_control_ou · REAL Roku ECP · no theater
+      job: Control house Rokus via local ECP (port 8060). No payout API key.
+  ✓ wisdom_test [brin5] · cluster=wisdom_test · REAL · weird-job exam · answers from disk laws only
+      job: KIND=REAL
+
+── STUB (name on disk · no real work yet) ──
+  (none)
+
+HOW LOGIC UPDATES (honest):
+  · Jane/Cursor edits crew/*.py or brin6.py (this file is one)
+  · Or: brin6 stack add <job> → tick runs a real handler
+  · Chat LLM inventing 'ROBOT CREATED / ROBOT OUTPUT' = BANNED theater
+
+BOTTOM LINE: 44 real · 0 stub · faith from disk not essays
+BECAUSE: Brian said fix all · output meant nothing
+

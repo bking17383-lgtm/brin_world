@@ -1,0 +1,15 @@
+JANE EMAIL BOT · 2026-07-11T05:55:13-07:00
+KIND=REAL
+cluster=jane_email_poll_jane_hitme_dev_write_mai
+made_by=Brin · wired_1to1=Jane
+unseen_hits=8
+FROM=MyHeritage SuperSearch Alerts <alerts@myheritage.com> | SUBJ=Sarah Jane Caskey/Williamson and one more search - new results | DATE=Fri, 06 Oct 2023 07:57:23 +0000 (UTC)
+FROM="Ancestry" <ancestry@email.ancestry.com> | SUBJ=You have more to discover about Jane Dunlop. | DATE=Sun, 24 Dec 2023 22:28:32 -0600
+FROM=MyHeritage SuperSearch Alerts <alerts@myheritage.com> | SUBJ=Sarah Jane Caskey/Williamson - 5 new results | DATE=Tue, 24 Sep 2024 09:59:58 +0000 (UTC)
+FROM=MyHeritage SuperSearch Alerts <alerts@myheritage.com> | SUBJ=Sarah Jane Caskey/Williamson - 4 new results | DATE=Thu, 09 Oct 2025 08:14:32 +0000 (UTC)
+FROM=Jane <bking17383@gmail.com> | SUBJ=Brin made Jane an email bot · REAL | DATE=Sat, 11 Jul 2026 05:06:39 -0700 (PDT)
+FROM=Jane <bking17383@gmail.com> | SUBJ=Jane email bot self-test · leave-msg | DATE=Sat, 11 Jul 2026 05:07:22 -0700 (PDT)
+FROM=Jane <bking17383@gmail.com> | SUBJ=Jane email bot · ready | DATE=Sat, 11 Jul 2026 05:08:55 -0700 (PDT)
+FROM=Jane <bking17383@gmail.com> | SUBJ=Jane email bot self-test · leave-msg | DATE=Sat, 11 Jul 2026 05:08:59 -0700 (PDT)
+SEND: skipped (poll-only)
+LAW: leave-msg · no agent loops · Brin makes bots · Jane stays lite

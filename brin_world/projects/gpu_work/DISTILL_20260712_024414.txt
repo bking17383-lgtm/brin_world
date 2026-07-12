@@ -1,0 +1,54 @@
+GPU WORK · 2026-07-12T02:44:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:42:19-07:00
+window_chars=512000 · digested_bytes=1576165 · rules=4253 · pass=230
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+OUTPUT:
+**QUOTE:**
+"Before the Flood, when people lived to be 900, reptiles would get really big. I think dinosaurs were big lizards that lived with Adam and Eve."
+
+**RULE:**
+Identify and document instances where historical or biblical accounts are used to support creationist views, particularly regarding human and dinosaur coexistence.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+---
+
+**QUOTE:**
+"Human tracks with dinosaur tracks have been found in several locations around the world. Finding human tracks together with dinosaur tracks is pretty unusual."
+
+**RULE:**
+Research and verify claims of human and dinosaur coexistence through geological and archaeological evidence, focusing on specific sites mentioned like Glen Rose Texas.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+---
+
+**QUOTE:**
+"Before the Flood, God gave them a perfect place to live. He told Adam and Eve to eat the green herbs, fruit, vegetables, and seeds."
+
+**RULE:**
+Examine biblical texts related to dietary instructions and compare with modern nutritional science for validation or refutation.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+---
+
+**QUOTE:**
+"Before the Flood, all animals were vegetarian. After the flood, God said every moving thing that liveth shall be meat for you."
+
+**RULE:**
+Analyze fossil records and ancient texts to determine if there is evidence supporting the claim of pre-flood vegetarianism among animals.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

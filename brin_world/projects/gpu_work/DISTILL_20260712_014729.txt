@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T01:47:27-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Kids / pets / home while I'm away
+KNOWN FIX: One check channel you trust · one person who has a key · one return time said out loud.
+BASIC: Own the channel. Partial truth > fake 'all systems green'.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Simplified Home Safety Protocol
+
+**WHY_IT_WORKS:** Clear, concise communication ensures safety measures are always in place.
+
+**DO_NOW:**  
+1. Identify one trusted check-in channel.  
+2. Assign one key holder.  
+3. Confirm return time together.
+
+**DO_NOT:** Overcomplicate with unnecessary details.
+
+LAW: Vast earns keep · work or die · meter ≠ work

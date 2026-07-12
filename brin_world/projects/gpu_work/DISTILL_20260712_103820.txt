@@ -1,0 +1,71 @@
+GPU WORK · 2026-07-12T10:38:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:36:20-07:00
+window_chars=512000 · digested_bytes=6998585 · rules=21633 · pass=944
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"The Brachiosaurus was about 85 ft long and weighed between 30 and 80 tons but there's a problem the nostrils were the same size of a modern day horse's. Did they suffocate or was there a different atmosphere on Earth 6,000 years ago?"
+
+**RULE:**
+Investigate historical atmospheric conditions postulated by creationist models to explain the large sizes and unique features of pre-flood dinosaurs.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=483 -----
+**QUOTE:**
+"the Bible says during this time the people lived over 900 years."
+
+**RULE:**
+Explore biblical and scientific interpretations of longevity in pre-flood humans, comparing with modern genetic and environmental factors.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=894 -----
+**QUOTE:**
+"the Bible says God made the world about 6,000 years ago not millions of years ago."
+
+**RULE:**
+Analyze geological and paleontological evidence for a young Earth perspective versus traditional evolutionary timelines.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=1439 -----
+**QUOTE:**
+"the Bible says the scoffers are ignorant of how God made the heavens by his word and the Earth standing out of the water and in the water."
+
+**RULE:**
+Examine the theological implications of creationist interpretations, particularly regarding the gap theory and its compatibility with biblical texts.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=3498 -----
+**QUOTE:**
+"the Bible says in Genesis 1 in the beginning God created the Heaven and the Earth you skip down to verse five and it says the evening and the morning were the first day."
+
+**RULE:**
+Compare different translations of Genesis 1, focusing on the use of "day" (yom) and its context within the creation narrative.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=4398 -----
+**QUOTE:**
+"the Bible says in Genesis 1 that God created man in his own image."
+
+**RULE:**
+Discuss the theological and anthropological significance of humanity's creation, contrasting with evolutionary perspectives on human origins.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=4893 -----
+**QUOTE:**
+"the Bible says Adam was 130 when Seth was born now Cain and Abel were born before that but we don't have any dates for those guys so Adam and Eve could have been in the garden for a hundred years before they sinned."
+
+**RULE:**
+Evaluate biblical timelines, considering both literal and metaphorical interpretations of Genesis narratives.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=5398 -----
+**QUOTE:**
+"the Bible says God said let us make man in our image so God created man in his own image the words are used interchangeably all through scripture."
+
+**RULE:**
+Analyze the theological implications of "image of God," exploring its meaning across various biblical texts and creationist interpretations.
+
+LAW: Vast earns keep · work or die · meter ≠ work

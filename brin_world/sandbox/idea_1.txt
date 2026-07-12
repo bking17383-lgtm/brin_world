@@ -1,0 +1,2 @@
+# written 2026-07-10T04:40:54-07:00 · brin write
+60min drill: write one concrete self-improve test to disk; pass = Jane can cat this file; fail = narrating paths. Theory: tool-first beats essay.

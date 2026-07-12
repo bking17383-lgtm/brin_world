@@ -1,0 +1,59 @@
+GPU WORK · 2026-07-12T10:50:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:49:41-07:00
+window_chars=512000 · digested_bytes=7136956 · rules=22093 · pass=962
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.tx
+
+OUTPUT:
+**QUOTE:**
+"have public schools yeah let's ask that one first"
+
+**RULE:** 
+Evaluate the educational system critically, considering both its strengths and inherent limitations. Advocate for parental involvement and alternative education options to ensure a quality learning environment.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=24000 -----
+**QUOTE:**
+"if you want to find out why we have a public school system our 10th Amendment to the Constitution says the federal government's got no business being involved in education but we've got a public school system as part of a bigger long range plan toward a new world order that's KL Marx's idea Communist Manifesto plank number 10 free public education"
+
+**RULE:** 
+Analyze the historical and ideological influences on educational systems, recognizing both intended benefits and potential hidden agendas. Encourage critical thinking about government involvement in education to promote informed decision-making.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=24000 -----
+**QUOTE:**
+"when the dinosaurs got off the ark they faced a very hostile climate things had changed remember Before the Flood they lived over 900 years after the flood only 400 and then 400 and then 200 and then 100 something changed After the flood folks the canopy of water they used to protect them was gone and you're not going to make it to 100 or 200 for sure you might make it to 100 but you won't make it to 200 not in this world"
+
+**RULE:** 
+Explore the environmental changes post-Flood that affected human longevity. Discuss how these changes could have impacted survival and adaptation, encouraging a deeper understanding of historical and scientific contexts.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=24000 -----
+**QUOTE:**
+"dragons are mentioned in the bible 35 times and as the population began to grow after the flood the population of dragons began to go down because nobody wants to live next door to a dragon"
+
+**RULE:** 
+Investigate the cultural and historical references to mythical creatures like dragons, considering their symbolic significance and how they may reflect real-world phenomena or fears. Analyze the impact of human expansion on wildlife populations.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=24000 -----
+**QUOTE:**
+"there are thousands of stories of people killing dragons they killed them for meat there'd be a lot of hamburger and one bracki Horus they killed them for medicine it's amazing how many ancient recipes call for dragon bones to be ground up and put in with the medicine"
+
+**RULE:** 
+Research historical accounts and cultural practices related to mythical creatures, exploring their roles in traditional medicine and cuisine. Examine the scientific basis or lack thereof for such claims.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt @off=24000 -----
+**QUOTE:**
+"the Bible tells us Daniel was a man who understood science he knew full well that pitch is made from tree sap and it's very sticky they used to have whole Industries in America just making pitch to use to uh waterproof ships they would coat them with pitch made from treap particularly Pine and fat is very salty tasting and just about all animals like salty tasting things Hunters put out salt licks for the deer right or cat cattle have like salt lcks and hair won't digest he mixed them all together tossed them in the dragon liked the taste swallowed them but they wouldn't digest"
+
+**RULE:** 
+Examine historical uses of natural materials, such as pitch and fat, in practical applications like shipbuilding. Investigate how ancient knowledge was applied to solve real-world problems and understand the scientific principles behind these practices.
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96
+
+LAW: Vast earns keep · work or die · meter ≠ work

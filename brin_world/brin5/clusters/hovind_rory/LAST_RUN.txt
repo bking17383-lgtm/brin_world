@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "cluster": "hovind_rory",
+  "stub": false,
+  "pct": 100,
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/hovind_rory/PROOF.txt",
+  "bl": "PASS \u00b7 hovind_context \u00b7 teach=100% \u00b7 digest=100.0% \u00b7 window=512000 \u00b7 rules=201"
+}

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T14:02:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:00:09-07:00
+window_chars=512000 · digested_bytes=9198142 · rules=28607 · pass=1232
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.t
+
+OUTPUT:
+**QUOTE:**
+"Number one there were less animals to be killed than there were animals, okay so you're more likely to find animal bones than human bones simply because there there were more of them."
+
+**RULE (RUNnable):**
+To analyze fossil records, consider that due to the higher population of animals compared to humans in prehistoric times, animal fossils are more commonly found. This suggests a need for careful identification and context when studying human remains.
+
+**SOURCE:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=72000
+
+LAW: Vast earns keep · work or die · meter ≠ work

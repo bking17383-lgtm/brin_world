@@ -1,0 +1,30 @@
+GPU WORK · 2026-07-12T14:14:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:12:08-07:00
+window_chars=512000 · digested_bytes=9336862 · rules=29050 · pass=1250
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_10_rule
+
+OUTPUT:
+**QUOTE:**
+"Absolute [applause] honor. Thank you. Fantastic.
+Thank you. Now, I've worked in advertising for 36 years, and to be honest, I've got a lot more that I can learn from you than you can learn from me."
+
+**RULE (RUNNABLE):**
+In the realm of advertising and hospitality, where rationality is often the bronze standard, embracing magic—defined as psychological ingenuity—is crucial. To apply this in practice, consider the following steps:
+
+1. **Identify Emotional Responses:** Recognize that your primary product is an emotional response to a service or experience.
+2. **Incorporate Magic into Solutions:** When faced with problems, think beyond logical solutions and explore creative, psychologically impactful alternatives.
+3. **Ask Behavioral Questions:** Instead of focusing solely on objective measures (like time, cost), ask how you can make the experience more enjoyable or memorable for customers.
+4. **Reduce Anxiety Through Visibility:** For issues like range anxiety in electric cars, focus on making charging points more visible and accessible to reduce psychological barriers.
+
+By integrating these principles, businesses can create more engaging and satisfying experiences that go beyond mere functionality.
+
+LAW: Vast earns keep · work or die · meter ≠ work

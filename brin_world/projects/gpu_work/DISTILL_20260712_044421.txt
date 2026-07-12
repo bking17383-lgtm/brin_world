@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T04:44:05-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:42:38-07:00
+window_chars=512000 · digested_bytes=3130141 · rules=9282 · pass=434
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+OUTPUT:
+**QUOTE:**
+"Ridges in the back I know a monitor lizard when I see one this was not a monitor lizard. This had those ridges down its back."
+
+**RULE:**
+Identify and challenge false information presented in science textbooks by providing accurate, evidence-based alternatives.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"Dr. Hovind taught science for 15 years then he got his PhD in education."
+
+**RULE:**
+Verify the credibility and qualifications of educators to ensure accurate scientific information is being conveyed.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Evolution is a fact not Theory. Birds arose from non-birds and humans from non-humans."
+
+**RULE:**
+Promote critical thinking by distinguishing between scientific theories and facts, encouraging students to question and verify information.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Grand Canyon is a washed out Spillway. There used to be two big lakes, Grand Lake and Hopi Lake."
+
+**RULE:**
+Present alternative geological explanations for natural phenomena, encouraging students to consider multiple interpretations.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Rivers don't flow uphill. There is no Delta nobody knows where the mud is that got washed out of there."
+
+**RULE:**
+Use physical evidence and logical reasoning to challenge and correct misconceptions presented in textbooks.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Second Peter chapter 3, knowing this first there shall come in the last days scoffers."
+
+**RULE:**
+Educate students about historical and scientific skepticism, encouraging them to critically evaluate information.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"James Hutton developed an idea called uniformitarianism the present is the key to the Past."
+
+**RULE:**
+Discuss the historical development of scientific theories and their impact on modern understanding.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+---
+
+**QUOTE:**
+"Charles Lyell said his goal was to free the science from Moses."
+
+**RULE:**
+Highlight the importance of separating religious and scientific discourse in educational settings.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

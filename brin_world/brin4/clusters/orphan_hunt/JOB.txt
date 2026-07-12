@@ -1,0 +1,3 @@
+JOB · orphan_hunt
+updated=2026-07-10T05:53:46-07:00
+Find real orphan bots via ls/registry paths — no invented robot_NNN.

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T09:20:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T09:18:08-07:00
+window_chars=512000 · digested_bytes=6043213 · rules=18601 · pass=818
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.tx
+
+OUTPUT:
+**QUOTE:**
+"came along and caused people to doubt the Earth was 6,000 years old then his book had a very strong influence on a lawyer from Scotland named Charles Lyall. Lyall wrote a book in 1830 and in his book he developed what we call today the geologic column."
+
+**RULE:**
+Identify key figures like Charles Lyall who influenced scientific theories through their writings, and trace how these ideas spread to other scientists such as Darwin.
+
+Source filename: `20260710_hovind_seminar_05_n0tmYLEkdM8.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,19 @@
+ROKU HOME CONTROL · REAL WIRE · 2026-07-10 Jane fix-all
+================================================================================
+NOT theater. handler.py calls jane/crew/roku_ecp.py (ECP :8060 · no password).
+
+DEVICES (last scan)
+  · Garage 192.168.1.174 — online (often). Volume 200 · Home/Select 403 until Permissive.
+  · Bedroom 192.168.1.236 — offline on last scan (stick off / other net).
+  · 3rd Roku — not on 192.168.1.0/24 right now.
+
+SARAH HOOK
+  https://brin.hitme.dev/pages/roku/
+
+BRIAN MUST (can't remote this)
+  Settings → System → Advanced → Control by mobile apps → Network access → Permissive
+
+NEVER SAY
+  "roku robot ONLINE / idle / 1.0.0" without devices_payload proof.
+
+Word: real ECP · volume_ok · nav needs Permissive · page is hook

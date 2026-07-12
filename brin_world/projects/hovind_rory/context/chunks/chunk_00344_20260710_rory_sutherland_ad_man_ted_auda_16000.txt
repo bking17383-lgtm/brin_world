@@ -1,0 +1,98 @@
+source=20260710_rory_sutherland_ad_man_ted_audakxABYUc.txt
+offset=16000
+len=3325
+ts=2026-07-12T03:46:12-07:00
+
+ else
+we can do two quotations to more or less
+end with uh one of them uh is poetry is
+when you make new things familiar and
+familiar things new which isn't a bad
+definition of what our job is to help
+people appreciate what is unfamiliar but
+also to gain a greater appreciation and
+place a far higher value on uh those
+things which are already existing
+there's some evidence by the way that
+things like social networking help do
+that because they help people share news
+they give badge value to Everyday little
+trivial activities so they actually
+reduce the need for actually spending
+great money on display and increase the
+kind of third party enjoyment you can
+get from the smallest simplest things in
+life which is attractive the second one
+is the second GK chesteron quote of the
+session which is we're perishing for
+want of Wonder not for want of Wonders
+which I think for anybody involved in
+technology is perfectly true and a final
+thing when you place a value on things
+like health love sex and other things
+and learn to place a material value on
+what you've previously discounted for
+being merely untangle a thing not seen
+you realize you're much much wealthier
+than you ever imagined so thank you very
+much
+[Applause]
+[Music]
+indeed traffic is a global epidemic us
+traffic is creating 45% of the world's
+air pollution in the UK time wasted in
+traffic costs 20 billion a year would
+you pay for cleaner air on a faster
+commute Stockholm put it to a vote I
+voted for it yes I voted for it
+I vote for it we're not old enough to
+vote
+vote we had to do something in Stockholm
+to improve the environment and to get a
+better flow in the traffic we put a
+price on taking your car into the
+central parts of Stockholm and we call
+that congestion
+charges if you start a system like this
+and it doesn't work on the first day
+then you will be in big trouble it must
+be perfect from day one
+there are 18 entry gates to the city
+each is equipped with cameras pictures
+are taken of the rear and front license
+plates these pictures are sent to a
+central system that identifies the
+license plates and makes sure that the
+right person pays for the right passages
+one of the obstacles we overcame was the
+OCR the optical character reading of the
+license plate we went out to IBM's
+Global organization and the R&amp;D centers
+and find a very good software we could
+use use and we managed to implement it
+in 2 months time this is the heart of
+the system where all images and passages
+are being processed over 99% of old
+pictures are correctly
+identified no it's nice this is how it
+should be all the
+time behind me you can see the traffic
+and the clock is 6:00 p.m. before we had
+the congestion charging the traffic was
+chewing up at this time of the day just
+idea I think it's a good idea because I
+think that we should take care of the
+environment in the city the traffic went
+down with about 22% and the air
+pollution was about 14% better it's a
+huge International interest from
+different part of the world from uh the
+United States from Latin America from
+China and it's really a pleasure to tell
+people not what we are planning to do
+but what we actually have done in
+Stockholm I voted for it yes I did not
+my husband so but I did I think he is
+not thinking like me for the future I'm
+thinking for the children and the
+grandchildren

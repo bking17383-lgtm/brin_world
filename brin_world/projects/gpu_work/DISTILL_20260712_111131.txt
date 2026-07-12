@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T11:11:24-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:06:20-07:00
+window_chars=512000 · digested_bytes=7322415 · rules=22656 · pass=986
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.tx
+
+OUTPUT:
+**QUOTE:**
+"ey found two Ms on the trees / two in 40 years so they glued dead Ms to / the tree to take that picture for your / kids's textbook those are dead Ms glue it on a tree Trump it's a lie the story is a phony but they still teach it that's all they've got I think that page ought to be torn out of the book"
+
+**RULE:**
+Identify and challenge pseudoscientific claims in educational materials. Report discrepancies between historical evidence and current textbooks, advocating for accurate information.
+
+*Source:* `20260710_hovind_seminar_04_8OLavV3Z9oU.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,19 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/20260712_050747_811979_eat_1783858067293_5.jpg",
+  "name": "20260712_050747_811979_eat_1783858067293_5.jpg",
+  "tag": "keep_wood",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 98.2,
+  "bw": false,
+  "chars": 157,
+  "years": [],
+  "brands": [],
+  "names": [
+    "DVN EPC"
+  ],
+  "raw_preview": "py. CUR y 7 PO DVN EPC of y f ( ~ Vic. SZ >l | jw eat \u201c|| ; PPD donsiton picker I fo ~ 7, My \u00a2 & \\ | Oy , z ye NS foo 4 Sp HOU, of <j DP Ani \\ A \\ ES 4"
+}

@@ -1,0 +1,26 @@
+GPU WORK · 2026-07-11T22:44:03-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Tech fails when you need it (TV / remote / 'smart' house)
+KNOWN FIX: Name the basic miss · stop retry loops · one human setting flip · stamp PARTIAL honestly.
+BASIC: 403 = policy. Permissive on stick. Screen share > spam.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Stop Infinite Retry Loops
+
+**WHY\_ITWORKS:** This prevents your device from continuously trying to connect, saving energy and avoiding frustration.
+
+**DO\_NOW:**  
+1. Identify the device causing issues.
+2. Set it to "Do Not Connect" or similar option.
+3. Manually reconnect when needed.
+
+**DO\_NOT:**  
+- Avoid leaving devices in auto-retry mode.
+
+LAW: Vast earns keep · work or die · meter ≠ work

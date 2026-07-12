@@ -1,0 +1,22 @@
+GPU WORK · 2026-07-12T12:14:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:10:14-07:00
+window_chars=512000 · digested_bytes=8055047 · rules=24995 · pass=1082
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_behavioural_thi
+
+OUTPUT:
+**QUOTE:** "Wine tastes better if you pour it from a heavier bottle. A restaurant wants you to drink wine. Why? Wine doesn't have a known price anchor, so you can mark it up like a bastard."
+
+**RULE:** When presenting products with ambiguous value, use sensory cues like weight or packaging to enhance perceived quality and justify higher prices.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

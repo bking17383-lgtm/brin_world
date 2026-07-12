@@ -1,0 +1,77 @@
+GPU WORK · 2026-07-12T04:32:05-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:31:42-07:00
+window_chars=512000 · digested_bytes=2986141 · rules=8871 · pass=416
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+OUTPUT:
+**QUOTE:**
+"the Bible says there was no death till Adam sinned your textbook says dinosaurs died before man got here somebody is seriously wrong we're going to discuss today who it is"
+
+**RULE:** Verify all historical and scientific claims against multiple credible sources. Discrepancies between religious texts and empirical evidence should be highlighted.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"the Bible says there was water above the firmament also the Bible says most of the water that's now in the oceans used to be under the crust of the earth"
+
+**RULE:** Cross-reference biblical accounts with geological and paleontological data. Ensure any proposed theories are supported by scientific evidence.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"if this is all true did Noah take dinosaurs on the ark they asked Billy Graham were there dinosaurs on Noah's Ark he said no apparently not"
+
+**RULE:** Investigate historical and scientific records of Noah’s Ark. Cross-check with archaeological findings and ancient texts to determine if any evidence supports or refutes the claim.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"the big ones were big but the little ones were little and Noah was 600 years old when he built that boat I just bet he was smart enough to figure out you don't have to bring the biggest ones"
+
+**RULE:** Analyze historical shipbuilding practices and compare them with biblical accounts. Ensure any assumptions about ancient knowledge are grounded in historical evidence.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"the first self-replicating systems must have emerged in this organic soup so their Theory says 20 billion years ago Big Bang 4.6 billion years ago the earth cooled down it rained on the rocks for millions of years turned them into soup and the soup came alive"
+
+**RULE:** Evaluate evolutionary theories against empirical data from paleontology, genetics, and molecular biology. Ensure any proposed timelines are supported by scientific consensus.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"the Bible says the Earth was filled with violence everybody was wicked All Flesh had corrupted his way everything was corrupt and God said to Noah the end of All Flesh has come before me"
+
+**RULE:** Cross-reference biblical accounts with historical records of ancient civilizations. Ensure any proposed narratives align with archaeological findings and historical texts.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+---
+
+**QUOTE:**
+"the Chinese have a story called The High King Classic it's one of the oldest stories in the world it says the father of their civilization is a guy named fuhai"
+
+**RULE:** Investigate comparative mythology and folklore. Cross-check with historical records from China to determine if any evidence supports or refutes the claim.
+
+**SOURCE:** /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260
+
+LAW: Vast earns keep · work or die · meter ≠ work

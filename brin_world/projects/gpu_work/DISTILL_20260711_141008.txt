@@ -1,0 +1,19 @@
+GPU WORK · 2026-07-11T14:10:06-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Bad date · weird call · trapped socially
+KNOWN FIX: Open Bad Nephew · trusted contacts first · hold for help · leave.
+BASIC: Contacts before the date. App is useless empty.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+TITLE: Build a Safety Net  
+WHY_IT_WORKS: Trusted contacts provide immediate support in social distress.  
+DO_NOW: 1. Share your schedule with a friend. 2. Keep emergency numbers handy. 3. Practice quick exits from situations.  
+DO_NOT: Ignore uncomfortable social cues; act on them instead.
+
+LAW: Vast earns keep · work or die · meter ≠ work

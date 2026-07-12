@@ -1,0 +1,23 @@
+GPU WORK · 2026-07-12T12:26:08-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:22:32-07:00
+window_chars=512000 · digested_bytes=8196492 · rules=25387 · pass=1100
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing
+
+OUTPUT:
+**QUOTE:** "The power of reframing things cannot be overstated. What we have is exactly the same thing, the same activity, but one of them makes you feel great and the other one, with just a small change of posture, makes you feel terrible."
+
+**RULE (RUNNABLE):** Reframe activities to enhance their perceived value or utility. Small changes in context or perspective can significantly alter how people perceive and engage with tasks.
+
+*Source Filenames:*  
+- `20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

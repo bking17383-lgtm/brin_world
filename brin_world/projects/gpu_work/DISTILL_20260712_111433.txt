@@ -1,0 +1,55 @@
+GPU WORK · 2026-07-12T11:14:19-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:12:21-07:00
+window_chars=512000 · digested_bytes=7370415 · rules=22796 · pass=992
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.tx
+
+OUTPUT:
+**QUOTE:** "The experiment was a fraud; it's a lie; it's a fake. It didn't work, and they never came close to making life in the laboratory."
+
+**RULE:** Conduct experiments with clear objectives and rigorous methodologies to validate claims of artificial life creation.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "The DNA is the most complicated molecule in the universe. One DNA strand is about six or seven feet long."
+
+**RULE:** Understand and appreciate the complexity of DNA but avoid overstating its simplicity to support evolutionary claims.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "They tell the kids that the human and chimpanzee are related, the human and orangutan are 96% similar. That proves a common ancestor."
+
+**RULE:** Encourage critical thinking by questioning the assumptions behind such claims and emphasizing the need for empirical evidence.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "The fossil record shows that an organism evolved through many small changes over time. That's a lie."
+
+**RULE:** Teach the importance of critical analysis and skepticism when evaluating claims based on the fossil record.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "The horse evolution is all wrong over 50 years ago. It's proven wrong and never happened in nature."
+
+**RULE:** Ensure that scientific claims are based on current, peer-reviewed evidence rather than outdated or discredited theories.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "The DNA is the most complicated molecule in the universe. One DNA strand is about six or seven feet long."
+
+**RULE:** Use accurate and up-to-date scientific information to explain the complexity of DNA, avoiding hyperbole.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "They tell the kids that the human and chimpanzee are related. The human and orangutan are 96% similar."
+
+**RULE:** Promote critical thinking by questioning such claims and encouraging students to seek empirical evidence before accepting evolutionary relationships.
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt @off=104000 -----
+**QUOTE:** "The fossil record provides some of the strongest evidence that species evolved over time. There is no such thing as a fossil record."
+
+**RULE:** Teach students to critically evaluate claims based on the fossil record and understand the limitations and interpretations involved in paleontology.
+
+LAW: Vast earns keep · work or die · meter ≠ work

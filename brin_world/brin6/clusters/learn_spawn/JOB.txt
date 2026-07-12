@@ -1,0 +1,4 @@
+JOB · learn_spawn
+updated=2026-07-10T22:43:49-07:00
+KIND=REAL
+Run learn/spawn cycle · proof on disk

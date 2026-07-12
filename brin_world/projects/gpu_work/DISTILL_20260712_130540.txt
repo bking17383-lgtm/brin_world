@@ -1,0 +1,56 @@
+GPU WORK · 2026-07-12T13:05:28-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:02:11-07:00
+window_chars=512000 · digested_bytes=8642020 · rules=26820 · pass=1160
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.t
+
+OUTPUT:
+**QUOTE:** "Dr. Hovind taught science for 15 years, then got his PhD in education. He's always had a love for teaching but discovered that many textbooks contain fallacies."
+
+**RULE:** Educators should critically evaluate the content of their textbooks to ensure accuracy and avoid presenting misinformation to students.
+
+--- 
+
+**QUOTE:** "I'm not against science; I collect science textbooks. However, there are some things in these books that just simply aren't true."
+
+**RULE:** Textbook authors and publishers must adhere to factual standards and avoid including false or misleading information.
+
+--- 
+
+**QUOTE:** "Evolution is a religion this textbook says, 'Birds arose from non-birds and humans from non-humans.' No person who pretends to any understanding of the natural world can deny these facts."
+
+**RULE:** Educational materials should present scientific theories without religious or ideological bias.
+
+--- 
+
+**QUOTE:** "The evolutionist is going to tell you that Canyon forms slowly by a little bit of water and lots of time, millions of years. The creationist is going to tell you oh the Canyon formed quickly by lots of water and a little bit of time."
+
+**RULE:** Teachers should present scientific theories with multiple interpretations and encourage critical thinking rather than promoting a single perspective.
+
+--- 
+
+**QUOTE:** "There are over 100 pages where Evolution theory is presented to kids, not one mention of creation. If they do mention it, it's always in ridicule like the one I showed you a minute ago."
+
+**RULE:** Educational content should be balanced and respectful, avoiding the marginalization or ridiculing of any scientific theory.
+
+--- 
+
+**QUOTE:** "The geologic column is actually the Bible for the evolutionist. It can only be found one place on planet Earth—the textbooks."
+
+**RULE:** Textbooks must accurately represent scientific theories without conflating them with religious doctrines.
+
+--- 
+
+**QUOTE:** "If somebody charges you with circular reasoning, here's how they answer: 'The charge of circular reasoning can be handled several ways—it can be ignored, it's not the proper concern of the public, or it can be admitted as a common practice.'"
+
+**RULE:** Educational materials should avoid circular reasoning and present scientific theories in a transparent and logical manner.
+
+LAW: Vast earns keep · work or die · meter ≠ work

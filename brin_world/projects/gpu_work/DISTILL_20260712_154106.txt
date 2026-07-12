@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T15:41:00-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:36:04-07:00
+window_chars=512000 · digested_bytes=10242028 · rules=32004 · pass=1370
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.
+
+OUTPUT:
+**QUOTE:**
+"to feel / when we see Satan you got to be kidding / that's it when I went to um Massachusetts first time to speak at a church up there I went to see Plymouth Rock you know where the pilgrims landed / you know and we walked up to this little Pavilion and the preacher said well go ahead and say it / I said say what he said say what everybody says when they see Plymouth Rock I said that's it he said yep that's it that's what everybody says it's a rock about this big with a date on there 1620 you know that's it yeah we're going to look at Satan and say that's the one that made the Nations tremble you got to be kidding"
+
+**RULE:**
+Identify and challenge satanic influences by recognizing their deceptive tactics, such as making simple truths seem complex or irrelevant. When confronted with such deceptions, quote scripture directly to counteract false narratives.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

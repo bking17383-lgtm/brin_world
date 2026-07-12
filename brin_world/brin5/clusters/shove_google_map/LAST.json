@@ -1,0 +1,390 @@
+{
+  "t": "2026-07-12T16:26:36-07:00",
+  "drive": {
+    "ok": true,
+    "total_files": 273,
+    "lane_counts": {
+      "cbox_dump": 20,
+      "dump": 17,
+      "other": 37,
+      "photo_probe": 143,
+      "shove_candidate": 5,
+      "video_probe": 51
+    },
+    "recent": [
+      {
+        "name": "eat (1).mp4",
+        "lane": "video_probe",
+        "bytes": 2289575,
+        "mtime": "2026-07-12T15:52:08"
+      },
+      {
+        "name": "https:  share (12).g.txt",
+        "lane": "other",
+        "bytes": 40,
+        "mtime": "2026-07-12T11:50:14"
+      },
+      {
+        "name": "python.py",
+        "lane": "other",
+        "bytes": 544,
+        "mtime": "2026-07-12T09:38:51"
+      },
+      {
+        "name": "20260712_082935_cbox_h_375fe0393a_20260712_082927.mp4",
+        "lane": "cbox_dump",
+        "bytes": 3569753,
+        "mtime": "2026-07-12T08:29:35"
+      },
+      {
+        "name": "20260712_082935_cbox_h_375fe0393a_20260712_082927.mp4.json",
+        "lane": "cbox_dump",
+        "bytes": 482,
+        "mtime": "2026-07-12T08:29:35"
+      },
+      {
+        "name": "Screenshot_20260712_081753_Chrome.jpg",
+        "lane": "photo_probe",
+        "bytes": 411674,
+        "mtime": "2026-07-12T08:17:59"
+      },
+      {
+        "name": "20260712_081334_cbox_h_375fe0393a_20260712_081319.mp4",
+        "lane": "cbox_dump",
+        "bytes": 13072350,
+        "mtime": "2026-07-12T08:13:36"
+      },
+      {
+        "name": "20260712_081334_cbox_h_375fe0393a_20260712_081319.mp4.json",
+        "lane": "cbox_dump",
+        "bytes": 482,
+        "mtime": "2026-07-12T08:13:36"
+      },
+      {
+        "name": "yum.mp4",
+        "lane": "video_probe",
+        "bytes": 3440103,
+        "mtime": "2026-07-12T08:02:13"
+      },
+      {
+        "name": "eat.mp4",
+        "lane": "video_probe",
+        "bytes": 23377941,
+        "mtime": "2026-07-12T07:29:59"
+      },
+      {
+        "name": "eatValidation.mp4",
+        "lane": "video_probe",
+        "bytes": 182603594,
+        "mtime": "2026-07-12T07:01:10"
+      },
+      {
+        "name": "20260712_065910.mp4",
+        "lane": "video_probe",
+        "bytes": 182603594,
+        "mtime": "2026-07-12T07:00:55"
+      },
+      {
+        "name": "fleet. example.mp4",
+        "lane": "video_probe",
+        "bytes": 4894639,
+        "mtime": "2026-07-12T06:57:40"
+      },
+      {
+        "name": "20260712_064340.mp4",
+        "lane": "video_probe",
+        "bytes": 72195000,
+        "mtime": "2026-07-12T06:44:30"
+      },
+      {
+        "name": "20260712_064320.mp4",
+        "lane": "video_probe",
+        "bytes": 14219230,
+        "mtime": "2026-07-12T06:43:34"
+      },
+      {
+        "name": "20260712_064236.mp4",
+        "lane": "video_probe",
+        "bytes": 11708502,
+        "mtime": "2026-07-12T06:42:50"
+      },
+      {
+        "name": "20260712_063333.mp4",
+        "lane": "video_probe",
+        "bytes": 46891166,
+        "mtime": "2026-07-12T06:34:20"
+      },
+      {
+        "name": "6 local LLMs I've used that prove they're not just smaller versions of cloud models",
+        "lane": "other",
+        "bytes": 92,
+        "mtime": "2026-07-12T05:58:11"
+      },
+      {
+        "name": "I finally ditched Ollama after using llama.cpp's WebUI, and I'm not going back anytime soon",
+        "lane": "other",
+        "bytes": 98,
+        "mtime": "2026-07-12T05:57:26"
+      },
+      {
+        "name": "XRecorder_20260712_08.mp4",
+        "lane": "video_probe",
+        "bytes": 35872184,
+        "mtime": "2026-07-12T05:40:43"
+      },
+      {
+        "name": "XRecorder_20260712_07.mp4",
+        "lane": "video_probe",
+        "bytes": 2774135,
+        "mtime": "2026-07-12T05:15:50"
+      },
+      {
+        "name": "XRecorder_20260712_06.mp4",
+        "lane": "video_probe",
+        "bytes": 10870811,
+        "mtime": "2026-07-12T05:13:28"
+      },
+      {
+        "name": "20260712_050109.mp4",
+        "lane": "video_probe",
+        "bytes": 240402215,
+        "mtime": "2026-07-12T05:03:10"
+      },
+      {
+        "name": "eat2fix.mp4",
+        "lane": "video_probe",
+        "bytes": 4631023,
+        "mtime": "2026-07-12T04:59:38"
+      },
+      {
+        "name": "eatFix.mp4",
+        "lane": "video_probe",
+        "bytes": 13880839,
+        "mtime": "2026-07-12T04:55:06"
+      },
+      {
+        "name": "shove (1).mp4",
+        "lane": "shove_candidate",
+        "bytes": 22886956,
+        "mtime": "2026-07-12T04:19:40"
+      },
+      {
+        "name": "janevoiceFix.mp4",
+        "lane": "video_probe",
+        "bytes": 9924386,
+        "mtime": "2026-07-12T03:55:48"
+      },
+      {
+        "name": "shove trouble.mp4",
+        "lane": "shove_candidate",
+        "bytes": 2705490,
+        "mtime": "2026-07-12T03:53:52"
+      },
+      {
+        "name": "20260712_031441.mp4",
+        "lane": "video_probe",
+        "bytes": 134622587,
+        "mtime": "2026-07-12T03:15:58"
+      },
+      {
+        "name": "20260712_025902.mp4",
+        "lane": "video_probe",
+        "bytes": 198378573,
+        "mtime": "2026-07-12T03:00:50"
+      },
+      {
+        "name": "20260712_025633.mp4",
+        "lane": "video_probe",
+        "bytes": 38508406,
+        "mtime": "2026-07-12T02:57:01"
+      },
+      {
+        "name": "20260712_025449.mp4",
+        "lane": "video_probe",
+        "bytes": 173633916,
+        "mtime": "2026-07-12T02:56:21"
+      },
+      {
+        "name": "20260712_012353.jpg",
+        "lane": "photo_probe",
+        "bytes": 4084115,
+        "mtime": "2026-07-12T01:24:02"
+      },
+      {
+        "name": "20260712_012330.jpg",
+        "lane": "photo_probe",
+        "bytes": 4161711,
+        "mtime": "2026-07-12T01:23:45"
+      },
+      {
+        "name": "videoFix2.mp4",
+        "lane": "video_probe",
+        "bytes": 10394694,
+        "mtime": "2026-07-11T12:13:34"
+      },
+      {
+        "name": "landerFix.mp4",
+        "lane": "video_probe",
+        "bytes": 14729963,
+        "mtime": "2026-07-11T12:09:42"
+      },
+      {
+        "name": "videoTesterFix.mp4",
+        "lane": "video_probe",
+        "bytes": 14299796,
+        "mtime": "2026-07-11T11:48:15"
+      },
+      {
+        "name": "shovetester.mp4",
+        "lane": "shove_candidate",
+        "bytes": 57337236,
+        "mtime": "2026-07-11T11:29:22"
+      },
+      {
+        "name": "shove4video2.mp4",
+        "lane": "shove_candidate",
+        "bytes": 142894536,
+        "mtime": "2026-07-11T11:17:00"
+      },
+      {
+        "name": "20260711_111004_cbox_workshop_top_drawer_20260711_110959.mp4",
+        "lane": "cbox_dump",
+        "bytes": 1072279,
+        "mtime": "2026-07-11T11:10:03"
+      }
+    ]
+  },
+  "houses": {
+    "ok": true,
+    "houses": [
+      {
+        "house_id": "home",
+        "label": "home",
+        "lat": null,
+        "lon": null,
+        "item_count": 1221,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/attic_track/ITEMS.jsonl"
+      },
+      {
+        "house_id": "h_ac58849fca",
+        "label": "sarah_weekend_city",
+        "lat": 41.8781,
+        "lon": -87.6298,
+        "item_count": 1,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_ac58849fca/ITEMS.jsonl",
+        "geo": {
+          "ok": true,
+          "label": "Printer's Row, Chicago, Illinois",
+          "display_name": "South Federal Street, Printer's Row, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60604, United States",
+          "source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence"
+        }
+      },
+      {
+        "house_id": "h_cdae61fd4c",
+        "label": "nyc_probe",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "item_count": 0,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_cdae61fd4c/ITEMS.jsonl",
+        "geo": {
+          "ok": true,
+          "label": "Civic Center, New York, New York",
+          "display_name": "Civic Center, Lower Manhattan, Manhattan, New York County, New York, 10000, United States",
+          "source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence"
+        }
+      },
+      {
+        "house_id": "h_0f4156c9ae",
+        "label": "la_probe",
+        "lat": 34.0522,
+        "lon": -118.2437,
+        "item_count": 0,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_0f4156c9ae/ITEMS.jsonl",
+        "geo": {
+          "ok": true,
+          "label": "Downtown, Los Angeles, California",
+          "display_name": "West 1st Street, Civic Center, Downtown, Los Angeles, Los Angeles County, California, 90012, United States",
+          "source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence"
+        }
+      },
+      {
+        "house_id": "h_375fe0393a",
+        "label": "away house",
+        "lat": 34.373517,
+        "lon": -119.0658251,
+        "item_count": 83,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_375fe0393a/ITEMS.jsonl",
+        "geo": {
+          "ok": true,
+          "label": "Santa Paula, California",
+          "display_name": "Royal Oaks Place, Santa Paula, Ventura County, California, 93061, United States",
+          "source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence"
+        },
+        "label_mapped": "Santa Paula, California"
+      },
+      {
+        "house_id": "h_07bc32c29d",
+        "label": "away house",
+        "lat": 35.1070368,
+        "lon": -120.6124103,
+        "item_count": 0,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_07bc32c29d/ITEMS.jsonl",
+        "geo": {
+          "ok": true,
+          "label": "Grover Beach, California",
+          "display_name": "South 16th Street, Grover Beach, San Luis Obispo County, California, 93445, United States",
+          "source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence"
+        },
+        "label_mapped": "Grover Beach, California"
+      },
+      {
+        "house_id": "h_642c73b5bf",
+        "label": "away house",
+        "lat": 37.7749,
+        "lon": -122.4194,
+        "item_count": 0,
+        "items_path": "/home/bking17383/drop_pile/brin_world/projects/shove_houses/h_642c73b5bf/ITEMS.jsonl",
+        "geo": {
+          "ok": true,
+          "label": "Mission, San Francisco, California",
+          "display_name": "Market Street, Civic Center, Mission, San Francisco, California, 94102, United States",
+          "source": "nominatim/osm \u00b7 not Studio \u00b7 Maps-shaped fence"
+        },
+        "label_mapped": "Mission, San Francisco, California"
+      }
+    ],
+    "n": 7
+  },
+  "unique": {
+    "ok": true,
+    "semi_unique": true,
+    "verdict": "Front feel + house geo + dedup + count lanes = semi-unique vs Collectix/Sortly",
+    "edges": [
+      "FEEL: click-and-forget / throw-in-drawer (Collectix = form-first)",
+      "WHERE-first zone before OCR theater",
+      "House geo fence: one house \u2192 one ITEMS.jsonl (175m)",
+      "STT ~15s for unique/oddball (no UPC) \u00b7 elder-paced",
+      "Video OCR dedup: frame\u2260object \u00b7 UPC stable \u00b7 merge angles",
+      "Count law: SHOVE drawer \u2260 Drive dumps \u2260 baseball collections",
+      "Part1 inventory only \u00b7 insurance Part2 reserved (not Encircle clone)",
+      "C-box short video lane separate from SHOVE count"
+    ],
+    "gaps": [
+      "voice_transcript still 0 on items \u00b7 STT unique not live on snaps yet",
+      "modern UPC match thin \u00b7 oddball majority honest",
+      "home GPS unbound \u00b7 away houses mapped",
+      "disk tight \u00b7 watch before 6k flood"
+    ],
+    "video_dedup": {
+      "ok": true,
+      "same_content_id": true,
+      "uid_a": "upc_012345678905",
+      "uid_b": "upc_012345678905",
+      "sighting_a": "sight_aaaa1111",
+      "sighting_b": "sight_bbbb2222",
+      "id_method": "upc",
+      "no_frame_suffix_on_upc": true
+    }
+  },
+  "ocr_bl": "BL: PASS \u00b7 inventory-ocr build \u00b7 items=1221 added=73"
+}

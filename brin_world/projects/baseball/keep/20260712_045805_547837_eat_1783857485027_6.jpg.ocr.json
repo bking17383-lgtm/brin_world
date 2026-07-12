@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/20260712_045805_547837_eat_1783857485027_6.jpg",
+  "name": "20260712_045805_547837_eat_1783857485027_6.jpg",
+  "tag": "keep_wood",
+  "w": 720,
+  "h": 960,
+  "area": 691200,
+  "chroma": 41.6,
+  "bw": false,
+  "chars": 32,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "3 3 \\ ort} i x YS a an ea ee A"
+}

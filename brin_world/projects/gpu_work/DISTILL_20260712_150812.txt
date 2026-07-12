@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T15:08:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:07:22-07:00
+window_chars=512000 · digested_bytes=9920166 · rules=30950 · pass=1328
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.t
+
+OUTPUT:
+**QUOTE:**
+"Behemoth eats grass, as an ox. Some people say hey elephants eat grass and my Bible says elephant a lot of animals eat grass okay look at the next verse his strength is in his loins his force is in the naval of his belly the biggest part on him is his belly they say elephants have a big belly yep you're right hippos have a big belly brosaurs has a big belly he has a big belly so does he yeah next verse says he moveing his tail like a cedar wait a minute his Tail's like a cedar tree have you ever seen an elephant's tail not like a cedar tree have you ever seen a hippo tail not like a cedar tree"
+
+**RULE:**
+Identify specific characteristics in the text (like Behemoth's tail) and compare them with known animals to highlight discrepancies. Use these comparisons to argue against the literal interpretation of the passage.
+
+Source filenames: 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

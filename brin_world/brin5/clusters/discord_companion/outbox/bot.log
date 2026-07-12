@@ -1,0 +1,10 @@
+BL: WAIT · no DISCORD_BOT_TOKEN
+1) Create app at https://discord.com/developers/applications
+2) Bot → Reset Token → copy
+3) Enable Privileged Intents: Message Content · Server Members
+4) Write ~/.stan/discord.env:
+     DISCORD_BOT_TOKEN=...
+     DISCORD_OWNER_ID=your_snowflake_id
+5) Invite bot with Connect + Speak + Send Messages
+6) brin-discord  (or: bash ~/jane/brin5/discord_companion/start.sh)
+

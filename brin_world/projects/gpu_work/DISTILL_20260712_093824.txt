@@ -1,0 +1,96 @@
+GPU WORK · 2026-07-12T09:38:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T09:34:11-07:00
+window_chars=512000 · digested_bytes=6228552 · rules=19203 · pass=842
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.tx
+
+OUTPUT:
+**QUOTE:**
+"the scoffers are dumb on purpose about two things number one about the creation how God made the heavens by his word how the Earth was standing in the water and out of the water we cover all that on video"
+
+**RULE:**
+Explain key biblical creation accounts, such as the primordial waters and the separation of heaven and earth, using visual aids or videos to reinforce understanding.
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=8000 -----
+Moses had the original
+so no just because Babylonian story was
+written first does not mean it came
+first
+
+**QUOTE:**
+"the Bible says the world we have today is kept in store reserved unto judgment there's a judgment coming see the scoffers don't want to admit there was a creation they don't want to admit there was a flood and they don't want to admit there's a judgment coming that's really what it boils down to"
+
+**RULE:**
+Highlight biblical passages about judgment, such as 2 Peter 3:3-7, during teachings to emphasize the importance of acknowledging God’s sovereignty over creation and history.
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=8000 -----
+Moses had the original
+so no just because Babylonian story was
+written first does not mean it came
+first
+
+**QUOTE:**
+"the evolution story starts 20 billion years ago they start with the beginning also and even the evolutionists will say there has to be a time when there was no time"
+
+**RULE:**
+Present counterarguments against evolutionary timelines by discussing the concept of timelessness in Genesis, using visual aids or analogies to help illustrate this point.
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=8000 -----
+Moses had the original
+so no just because Babylonian story was
+written first does not mean it came
+first
+
+**QUOTE:**
+"the Bible says in the beginning that's time God created the Heaven that space and the Earth that's matter"
+
+**RULE:**
+Use a timeline or diagram to visually represent the sequence of creation as described in Genesis 1, emphasizing the simultaneity of time, space, and matter.
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=8000 -----
+Moses had the original
+so no just because Babylonian story was
+written first does not mean it came
+first
+
+**QUOTE:**
+"the Bible says in the beginning that's time God created the Heaven that space and the Earth that's matter"
+
+**RULE:**
+Create a visual representation of the creation sequence, highlighting how each element (time, space, matter) is created simultaneously to underscore the biblical account.
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=8000 -----
+Moses had the original
+so no just because Babylonian story was
+written first does not mean it came
+first
+
+**QUOTE:**
+"the Bible says in the beginning that's time God created the Heaven that space and the Earth that's matter"
+
+**RULE:**
+Develop a visual timeline or flowchart to illustrate the creation sequence as described in Genesis 1, showing how time, space, and matter are all created simultaneously.
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.txt @off=8000 -----
+Moses had the original
+so no just because Babylonian story was
+written first does not mean it came
+first
+
+**QUOTE:**
+"the Bible says in the beginning that's time God created the Heaven that space and the Earth that's matter"
+
+**RULE:**
+Use a visual aid, such as a diagram or flowchart, to illustrate the creation sequence from Genesis 1, emphasizing the simultaneity of time, space, and matter.
+
+----- SOURCE 20260
+
+LAW: Vast earns keep · work or die · meter ≠ work

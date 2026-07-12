@@ -1,0 +1,18 @@
+FAILURE INCIDENT · 20260710_pages_no_security_chmod
+================================================================================
+WHAT: brin.hitme.dev static deploy (UX redesign /pages/design)
+SYMPTOM: 403 Forbidden · nginx Permission denied on index.html · redirect cycle
+ROOT: tar deploy left dirs mode 700 (drwx------) · nginx www-data cannot stat
+BASIC_MISS:
+  · Shipped fancy Fraunces/sunshine UX before basic file permissions
+  · No post-deploy chmod a+rX in the habit (added later to deploy_linode.sh)
+  · "Security" here was inverted — locked out the public on purpose by accident
+OWN_FIX:
+  · Always chmod -R a+rX after static deploy
+  · Deploy script now does it
+  · Checklist: public pages = readable · secrets = NOT in static
+STATUS: FIXED · deploy_linode.sh patched
+CATEGORY: basics_before_fancy · web_permissions
+NOTE: Brian: "why didn't we have security on our pages when we started?
+  basic crap makes fancy stuff work" — this incident IS that lesson.
+  Real security later = auth where needed · not 700 on public HTML.

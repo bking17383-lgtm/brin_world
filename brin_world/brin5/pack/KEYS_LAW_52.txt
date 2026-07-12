@@ -1,0 +1,18 @@
+BRIN5.2 · unique-keys truth · 2026-07-10
+================================================================================
+Bump: 5.0 → 5.2 (Brian ask · keys unique wire)
+
+KEYS LAW
+  · Count UNIQUE secret VALUES (fingerprint) — not env filenames, not fleet 72/61
+  · NEVER invent LESTER_1 .. LESTER_N
+  · NEVER say keys == bots == 72
+  · Sources: ~/.stan + jane/keys + Drive lester_keys.md + LESTER6 + brian exports
+  · CB1 may hold more · Puppy ≈ 0
+  · Ask: "how many keys are unique?" → brin5 keys / disk truth
+
+CLI
+  brin5 keys
+  brin5 status   # includes keys_unique
+  brin> how many keys are unique?
+
+Word: unique values · not theater · 5.2

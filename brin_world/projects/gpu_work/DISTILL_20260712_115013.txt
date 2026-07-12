@@ -1,0 +1,41 @@
+GPU WORK · 2026-07-12T11:50:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:48:23-07:00
+window_chars=512000 · digested_bytes=7782537 · rules=24076 · pass=1046
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.t
+
+OUTPUT:
+**QUOTE:**
+"the speed of light is not a constant, and there have been articles suggesting its value may change over time."
+
+**RULE (RUNnable):**
+```python
+def check_light_speed_constancy(articles):
+    for article in articles:
+        if "speed of light" in article and "constant" in article:
+            return True
+    return False
+
+# Example usage
+articles = [
+    "the speed of light is not a constant um the radio physical Research Institute in Russia uh the cosmologist there said the speed of light was 10 billion times faster at Time Zero",
+    "Einstein was wrong about the speed of light, it's not a constant so I don't think we can prove what light is and I don't think we can prove lights always travel the same speed"
+]
+
+if check_light_speed_constancy(articles):
+    print("Articles suggest the speed of light may change.")
+else:
+    print("No articles suggesting the speed of light is not constant found.")
+```
+
+This Python function checks if any article in a list mentions that the speed of light is not a constant.
+
+LAW: Vast earns keep · work or die · meter ≠ work

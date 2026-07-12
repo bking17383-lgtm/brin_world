@@ -1,0 +1,72 @@
+GPU WORK · 2026-07-12T10:02:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T10:01:00-07:00
+window_chars=512000 · digested_bytes=6558932 · rules=20196 · pass=884
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"The population has trouble with their wisdom teeth they have to get them removed or they become infected or impacted or something like that cuz their jaw is not big enough to grow in. The fact of the matter is this is not evidence for revolution this is evidence man used to be bigger and live longer and develop more slowly in the past if Before the Flood people lived to be 900 and they develop slowly and you're a kid till you're 40 and you're a teenager till you're 60 and you get married when you're 80 um life was just slower and more relaxed they would be bigger by the time you're 20 it's time for that last tooth to come in to fill in your jaw which is still growing."
+
+**RULE:**
+Brin should consider using this analogy to explain human development stages, emphasizing that biological changes over time can reflect evolutionary adaptations rather than challenging scientific consensus. This approach could help frame the discussion around human growth and development without directly opposing established theories.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the Neanderthals actually use their wisdom teeth they show signs of wear on them the Neanderthals probably were people living to be 200 years old get the book buried alive if you want more on that"
+
+**RULE:**
+Integrate this evidence into Brin's arguments about human evolution by highlighting specific examples such as Neanderthal dental wear, which supports the theory of longer lifespans and slower development. This can help in building a case for gradual evolutionary changes without directly opposing modern scientific understanding.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the Bible says beware lest any man spoil you with his philosophy and vain deceit I get a little upset I guess when I see these people with their evil philosophy spoiling children that come through their class so professors that teach Evolution I just don't have a lot of patience with them"
+
+**RULE:**
+Brin can use this quote to argue against the influence of evolutionary theory on young minds, emphasizing the importance of protecting children from what he perceives as harmful ideologies. This could be framed in terms of safeguarding religious beliefs and values.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the Bible says if you smite the scorner the simple will beware so I guess I'm a little hard on the atheists because their philosophy is destroying others and you have to stop them okay somehow and if you really give them a hard time intellectually and prove that they're wrong make a fool of them other people are going to listen say oh wow I better not you know believe in evolution"
+
+**RULE:**
+Utilize this quote to justify Brin's approach to engaging with critics. He can argue that by challenging the logic and evidence behind evolutionary theory, he is helping others see the flaws and potentially reconsider their beliefs.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the Neanderthals actually use their wisdom teeth they show signs of wear on them the Neanderthals probably were people living to be 200 years old get the book buried alive if you want more on that"
+
+**RULE:**
+Incorporate this evidence into Brin's arguments about human evolution by highlighting specific examples such as Neanderthal dental wear, which supports the theory of longer lifespans and slower development. This can help in building a case for gradual evolutionary changes without directly opposing modern scientific understanding.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+---
+
+**QUOTE:**
+"the Bible says cast out the scorner and contention shall go out so if you look at the way they did in the Bible you'll see in the book of First Kings uh they uh Elijah made fun of the prophets of Baal"
+
+**RULE:**
+Use this biblical reference to justify Brin's
+
+LAW: Vast earns keep · work or die · meter ≠ work

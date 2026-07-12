@@ -1,0 +1,47 @@
+RECEIPTS LAW · Jane leads · Brin bots always · Brian · 2026-07-12
+================================================================================
+Brian: get receipts. you are the leader. use brin bots always.
+Brian: teach her.
+
+WHO
+---
+  · Jane = leader · stamps deliveries · does NOT phone-tag Devin
+  · Brin = ALWAYS runs receipts bots · verifies · nags · stamps proof
+  · Devin = ACKs on disk · not Google shells
+
+HONEST RULE (no theater)
+------------------------
+  · delivered_disk ≠ received
+  · receipt = Devin-side ACK AFTER delivery timestamp
+  · NEVER score Jane outbox / LEADER_* / RECEIPT_NAG / law text as ACK
+  · NEVER treat bare word "ACK" as every *_ACK token
+  · last from_devin before delivery = SILENT · still PENDING
+
+TRACKED TOKENS (need_ack)
+-------------------------
+  · HEMAN_ACK
+  · GOOGLE_KEY_ACK
+  · CBOX_PATH_ACK
+  · PIVOT_ACK
+
+HOW DEVIN RECEIPTS
+------------------
+  bash ~/jane/mail/devin-msg.sh to-jane "TOKEN" "OK"
+  echo OK > ~/fleet/bus/devin/receipts/TOKEN.txt
+
+BRIN BOT
+--------
+  cluster = devin_receipts · KIND=REAL
+  aliases: brin6 run receipts | brin6 run devin_ack
+  proof: fleet/bus/jane/RECEIPTS_LATEST.txt
+  ledger: fleet/bus/jane/receipts/DELIVERIES.jsonl
+  on swarm + brute rotation · nag until ACK
+
+TEACH POINT
+-----------
+  Leader orders · bots prove · Brian checks RECEIPTS_LATEST
+  If PENDING > 0 · keep watching · do not claim PASS
+  If keyword hits look green but Devin silent · FIX the bot · stay honest
+
+Word: receipts · Brin always · Jane leads · no fake ACK
+================================================================================

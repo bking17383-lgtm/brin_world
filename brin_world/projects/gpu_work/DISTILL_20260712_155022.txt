@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T15:50:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T15:48:14-07:00
+window_chars=512000 · digested_bytes=10379367 · rules=32335 · pass=1388
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.
+
+OUTPUT:
+**QUOTE:**
+"God could do that why use a flood anyway? Why make Noah spend who knows how long building a boat?"
+
+**RULE:** 
+Analyze the biblical narrative of the Flood to understand God's purpose beyond just destruction. Explore the symbolic and practical significance of construction, preparation, and faith in divine guidance.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"the flood left evidence a miracle would not. You can go all over the world and pick up fossils."
+
+**RULE:** 
+Examine geological evidence such as fossils to support the biblical account of a global flood, emphasizing how natural processes can corroborate supernatural events.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"the Earth has cracks all over it. Seams like a baseball the Mid-Atlantic Ridge the San Andreas fault."
+
+**RULE:** 
+Discuss the geological evidence of plate tectonics to support the hydroplate theory, highlighting specific fault lines and their implications for understanding the Flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"the oceans average 12,000 feet deep just a 600-foot change would put Chicago underwater."
+
+**RULE:** 
+Evaluate the geological and hydrological evidence to argue for a recent flood event that could explain the current distribution of water on Earth.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"how do you freeze an elephant in less than five hours? I called Bird's Eye frozen food people in New York."
+
+**RULE:** 
+Investigate the scientific principles behind rapid freezing and apply them to the biblical account of how mammoths were preserved, supporting a recent catastrophic event.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"the magnetic field's getting weaker which indicates it's the Earth is less than 25,000 years old."
+
+**RULE:** 
+Analyze the scientific evidence of a weakening magnetic field to argue for a young Earth and support the biblical timeline.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"the continents were connected. It's just the Low Places are full of water that's all."
+
+**RULE:** 
+Examine the geological evidence to challenge the theory of continental drift and support a recent catastrophic event like the Flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+---
+
+**QUOTE:**
+"the pre-flood Earth had a lot of subterranean water about half of what is now in our oceans."
+
+**RULE:** 
+Discuss the hydroplate theory to explain the geological features and fossil records, supporting the biblical account of a global flood.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

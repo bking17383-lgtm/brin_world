@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T02:56:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:56:02-07:00
+window_chars=512000 · digested_bytes=1762536 · rules=4797 · pass=254
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+OUTPUT:
+**QUOTE:**
+"Dr. Hovind taught science for 15 years, then he got his PhD in education. He’s always had a love for teaching but one thing that he's discovered is that in many of the science textbooks across America today there are some fallacies, some false information being presented."
+
+**RULE (Runnable):**
+Identify and challenge any false or misleading information in your current educational materials by cross-referencing with reputable scientific sources. Report discrepancies to relevant authorities or publishers.
+
+*Source File:* 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

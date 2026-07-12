@@ -1,0 +1,38 @@
+BRIN CARRY · updated 2026-07-12T06:09:34-07:00 · source=jane_eat_learn
+========================================================================
+## HOT · EAT LEARN · 2026-07-12T06:09:34-07:00
+• EAT = INGEST door only (eat.hitme.dev) · not shove
+• DIVIDE: valuable CollX raw>$2 vs keep · KEEP ALL data
+• Video → chop+zoom object stills · parent video is container
+• DUP VALIDATE: machine_chop + session_burst = SAME_CARD_SAME_SESSION (not extra cards)
+• user_reshoot = same CollX after ≥10min · Brian didn't trust / re-shot
+• collx_year_fanout = several CollX years on same files · still ONE physical card
+• Catalog: highest $ first · geo Safe-for-now piles (may move later)
+• Proof this session: lands=5 → unique≈1 · overcount≈4 · session_dups=1 reshoot=0
+• CLI: python3 ~/jane/crew/eater_dup_validate.py lane baseball
+• API: /api/eater/dupes?lane=baseball
+• Word: same session ≠ extra cards · keep all · Brin learns eat
+
+
+BRIN CARRY · updated 2026-07-11T01:36:08-07:00 · source=manual
+========================================================================
+BRIN CARRY · updated 2026-07-10T19:22:19-07:00 · source=jane_no_grow
+========================================================================
+## HOT · NO GROW JANE · 2026-07-10T19:22:19-07:00
+• FACT: cannot grow Jane any more
+• Kinda-works = enemy · architecture wasted if Brin flaky
+• Brin must WORK before wild Brian / money
+• Jane stays lite · proof: fleet/bus/jane/NO_GROW_JANE.txt
+• Word: no grow Jane · Brin must work · loved
+
+BRIN CARRY · updated 2026-07-10T18:32:06-07:00 · source=jane_fix_all_brin6
+========================================================================
+## HOT · FIX ALL BRIN6 · 2026-07-10T18:32:06-07:00
+• switch health=brin6 · archive=brin5.5
+• kids truth wire · no ROBOT OUTPUT theater
+• cron */10 brin6 fill · stack working
+• proof: fleet/bus/jane/FIX_ALL_BRIN6.txt
+• Word: not idle · disk truth · faith from wires
+
+BRIN CARRY · updated 2026-07-10T18:03:52-07:00 · source=jane_brin6_live
+=======================

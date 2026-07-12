@@ -1,0 +1,38 @@
+GPU WORK · 2026-07-12T12:14:11-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:10:14-07:00
+window_chars=512000 · digested_bytes=8055047 · rules=24995 · pass=1082
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_behavioural_thi
+
+OUTPUT:
+**QUOTE:** "Wine tastes better if you pour it from a heavier bottle."
+
+**RULE:** When serving wine in a restaurant, use heavier bottles to enhance perceived quality and value, as customers associate weight with higher quality.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "Painkillers are more effective if they're red."
+
+**RULE:** Market painkillers in red packaging to leverage the perceived effectiveness, as studies show red pills are associated with increased alertness and energy.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:** "Pharmaceutical companies can trick consumers by branding their products, making them more effective in the consumer's mind."
+
+**RULE:** Brand and market medications with premium packaging and labeling to enhance perceived effectiveness, as patients report better pain relief from branded products even when chemically identical.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

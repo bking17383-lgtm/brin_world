@@ -1,0 +1,32 @@
+SHOVE GOOGLE MAP · Brin army · 2026-07-12T16:26:36-07:00
+========================================================================
+KIND=REAL · Jane=SHOVE only · Brin maps Google Drive + houses
+
+GOOGLE DRIVE (convert_inbox)
+  root=/mnt/shared/GoogleDrive/MyDrive/convert_inbox
+  total=273 · lanes={'cbox_dump': 20, 'dump': 17, 'other': 37, 'photo_probe': 143, 'shove_candidate': 5, 'video_probe': 51}
+  law=cbox/video dumps ≠ SHOVE count · SHOVE_COUNT_LAW
+
+HOUSES (Maps-shaped fence via OSM · no Studio billing)
+  · home · label=home · mapped=- · items=1221 · lat=None lon=None
+  · h_ac58849fca · label=sarah_weekend_city · mapped=Printer's Row, Chicago, Illinois · items=1 · lat=41.8781 lon=-87.6298
+  · h_cdae61fd4c · label=nyc_probe · mapped=Civic Center, New York, New York · items=0 · lat=40.7128 lon=-74.006
+  · h_0f4156c9ae · label=la_probe · mapped=Downtown, Los Angeles, California · items=0 · lat=34.0522 lon=-118.2437
+  · h_375fe0393a · label=away house · mapped=Santa Paula, California · items=83 · lat=34.373517 lon=-119.0658251
+  · h_07bc32c29d · label=away house · mapped=Grover Beach, California · items=0 · lat=35.1070368 lon=-120.6124103
+  · h_642c73b5bf · label=away house · mapped=Mission, San Francisco, California · items=0 · lat=37.7749 lon=-122.4194
+
+SEMI-UNIQUE
+  verdict=Front feel + house geo + dedup + count lanes = semi-unique vs Collectix/Sortly
+  edges=8 · gaps=4
+
+COUNT
+SHOVE · items=141 uids=141 modern=1 oddball=70 unknown=70 over50=0 upc=1
+LANES · shove=141 · collections=285 (baseball/cards SEPARATE) · dump=795 · all_rows=1221
+DUMP (not SHOVE): karen photos=639, unlabeled · dump=134, tmp cbox frames=7, karen clips=5
+BOTTOM LINE: 141 SHOVE drawer/inbox · not 1221 (dumps/collections excluded from SHOVE count)
+
+DEDUP prove={'ok': True, 'same_content_id': True, 'uid_a': 'upc_012345678905', 'uid_b': 'upc_012345678905', 'sighting_a': 'sight_aaaa1111', 'sighting_b': 'sight_bbbb2222', 'id_method': 'upc', 'no_frame_suffix_on_upc': True}
+OCR BL: PASS · inventory-ocr build · items=1221 added=73
+
+Word: Brin maps Google · Jane SHOVE · semi-unique · go

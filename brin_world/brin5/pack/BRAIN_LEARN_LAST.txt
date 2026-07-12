@@ -1,0 +1,11 @@
+brain learn 2026-07-10T19:28:08-07:00
+keys_files=['groq.env', 'gemini.env', 'openrouter.env', 'brin.env']
+proposals=8 spawn=True
+- specialist_clusters: brian_deal
+- specialist_clusters: fingers
+- specialist_clusters: assets_inventory
+- specialist_clusters: orphan_hunt
+- specialist_clusters: hovind_rory
+- specialist_clusters: sandbox_gym
+- specialist_clusters: fixing_local_machine_make_bots_so_they_c
+- specialist_clusters: floater_tester

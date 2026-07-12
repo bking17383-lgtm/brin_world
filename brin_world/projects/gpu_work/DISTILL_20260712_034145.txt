@@ -1,0 +1,48 @@
+GPU WORK · 2026-07-12T03:41:28-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:38:16-07:00
+window_chars=512000 · digested_bytes=2408117 · rules=6991 · pass=338
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+OUTPUT:
+**QUOTE:** "I brought the Jewish authorities I told them what I found they haven't touched it they're afraid to touch it they learned from a guy named Aza years ago in 1 Chronicles when Aza touched the ark and God killed him so they haven't touched it but they do know it's there and they're going to bring it out as soon as they're ready."
+
+**RULE:** Verify historical claims by cross-referencing with established sources; avoid making unfounded assertions without evidence.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=35000 -----
+**QUOTE:** "I don't know there been an awful lot of sightings that are pretty hard to explain that appeared to be something like a Bigfoot I don't know what it is but here are the theories some people say they're all hoaxes or misidentified that certainly could be true I don't know there are many stories that simply can't be explained I don't think as hoaxes or misidentified there seem to be pretty reliable sightings with hard to explain things like deep footprints."
+
+**RULE:** Evaluate evidence critically and consider multiple hypotheses; avoid dismissing credible reports without substantial proof.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=53000 -----
+**QUOTE:** "I don't think this is talking about lifespans I think it's talking about you know until the flood comes you got 120 years warning okay verse four though says there were giants in the earth in those days and also after that when the sons of God came into the daughters of men they bear children to them the same became men of renown men of old men of which were of renowned."
+
+**RULE:** Interpret biblical texts within their historical and cultural context; avoid forcing a single interpretation without considering alternative views.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=85000 -----
+**QUOTE:** "I think maybe the phrase on after that might separate this into two totally unrelated thoughts I don't know but the men of renown may not be the Giants it may be totally unrelated but the only verse is on the topic there's just not much to go on apparently God doesn't want us to know about all this or doesn't want us to dwell on this for some reason."
+
+**RULE:** Approach ambiguous biblical passages with humility and openness; recognize that some texts may have multiple interpretations.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=105000 -----
+**QUOTE:** "New Leaf press has a good book called uh UFO end time delusion by uh David Allen Lewis is a shortened version of the same book Reader Digest version UFO 666 uh alien encounters by Chuck mistler again covers a lot on UFOs The cosmic conspiracy by Stan Deo was a good one for UFOs."
+
+**RULE:** Cite sources accurately and provide diverse perspectives; avoid promoting unverified or biased information.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=135000 -----
+**QUOTE:** "I worked very hard for mine I don't know if people worked for theirs or not but I worked hard for mine and I got a PhD if you don't like it then call me bubba or Kent or hey you and let's get back to the topic okay."
+
+**RULE:** Defend one's academic credentials honestly; avoid making unsubstantiated claims about others' qualifications.
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.txt @off=155000 -----
+**QUOTE:** "there are many good sources we have a lot of links on our web page drdino.com we offer four college courses through our ministry uh csse 101 102 103 and 104 in those courses we have taken our seminar and I didn't skip a thing we just chased every rabbit and kicked every dog and went through everything we
+
+LAW: Vast earns keep · work or die · meter ≠ work

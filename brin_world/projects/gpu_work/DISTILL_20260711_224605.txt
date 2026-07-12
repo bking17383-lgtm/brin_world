@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-11T22:46:03-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Did I leave the stove on / door unlocked?
+KNOWN FIX: Same exit checklist every time: stove · locks · lights path · phone + keys.
+BASIC: One laminated card by the door beats memory theater.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Quick Exit Checklist
+
+**WHY_IT_WORKS:** Simplifies and speeds up safety checks.
+
+**DO_NOW:**  
+1. Touch stove, locks, lights.  
+2. Grab phone & keys next to door.  
+3. Go out.
+
+**DO_NOT:** Overthink or delay; just follow the card.
+
+LAW: Vast earns keep · work or die · meter ≠ work

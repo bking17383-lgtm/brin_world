@@ -1,0 +1,17 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_064958_17837777860408214477032258631946.jpg",
+  "name": "up_20260711_064958_17837777860408214477032258631946.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 17.0,
+  "bw": true,
+  "chars": 34,
+  "years": [],
+  "brands": [],
+  "names": [],
+  "raw_preview": "Sai = = ey, / SSS - - = he a 4 ~*~"
+}

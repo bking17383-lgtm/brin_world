@@ -1,0 +1,10 @@
+BRIN5.5 PCT · 2026-07-12T11:02:46-07:00
+events=3878 clusters_ok=29/34 routes_fail=0
+  schema_barrier: 85%
+  disk_context: 70%
+  switch_truth: 80%
+  clusters_ok: 85%
+  fleet_wire: 40%
+  talk_brin5_not_4: 95%
+  overall: 77%
+BL: talk brin5 · overall 77%

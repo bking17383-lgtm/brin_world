@@ -1,0 +1,7 @@
+PROOF · cluster=we_need_you_to_make_robots_to_control_ou · 2026-07-10 Jane
+files=README.txt,JOB.txt,handler.py,PROOF.txt,STATUS.txt
+wire=~/jane/crew/roku_ecp.py
+page=https://brin.hitme.dev/pages/roku/
+theater=False
+actions=devices|discover|key|launch
+note=Volume works on Garage; nav 403 until Permissive on stick.

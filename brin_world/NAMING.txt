@@ -1,0 +1,16 @@
+BRIN NAMING · fast evolution · 2026-07-10
+================================================================================
+Talk name     Path/CLI      Role
+-----------   ----------    ----------------------------------
+brin          brin          chat learner shell (gen C) · THIS prompt
+brin5 / E     brin5         ContextSwitch · typed commit · disk events
+brin4         brin4         archive · archaeology only
+brin3         (same as brin) name drift · same chat lineage
+
+RULES
+  · Bump letter/CLI only when Brian must stop talking to the old one
+  · Pack stamp = YYYYMMDD-HHMMSS every pack (brin5-pack-new)
+  · Never invent use-bot lists for "version"
+  · version command = disk map · no LLM
+
+Word: brin=chat · brin5=switch · type version

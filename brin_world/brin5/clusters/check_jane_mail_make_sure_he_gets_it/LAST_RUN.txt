@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "cluster": "check_jane_mail_make_sure_he_gets_it",
+  "stub": false,
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/check_jane_mail_make_sure_he_gets_it/PROOF.txt",
+  "bl": "PASS \u00b7 jane_mail_check \u00b7 disk \u00b7 /home/bking17383/drop_pile/brin_world/brin5/clusters/check_jane_mail_make_sure_he_gets_it/PROOF.txt"
+}

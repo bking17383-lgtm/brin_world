@@ -1,0 +1,40 @@
+GPU WORK · 2026-07-12T08:14:10-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:10:05-07:00
+window_chars=512000 · digested_bytes=5271837 · rules=16116 · pass=716
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_behavioural_thin
+
+OUTPUT:
+**QUOTE:** "Most people are actually extraordinarily oblique and strange in their behavior. In many cases, a logical incentive will actually have the opposite effect."
+
+**RULE (RUNNABLE):**
+```python
+def evaluate_incentive_effect(incentive_type):
+    """
+    Evaluates the effectiveness of an incentive based on its type.
+    
+    Parameters:
+        incentive_type (str): The type of incentive being evaluated ('logical' or 'perverse').
+        
+    Returns:
+        str: A message indicating whether the incentive is likely to be effective or not.
+    """
+    if incentive_type == "logical":
+        return "A logical incentive may have an opposite effect, as people's behavior can be disproportionately and strangely influenced."
+    elif incentive_type == "perverse":
+        return "Perverse incentives often lead to unexpected outcomes where people do the opposite of what is intended."
+    else:
+        return "Invalid incentive type. Please specify 'logical' or 'perverse'."
+```
+
+**Citation:** This rule is derived from Rory Sutherland's discussion on behavioral economics and cognitive biases, specifically his points about logical incentives having counterintuitive effects. The source file is `/home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/rory/20260710_rory_sutherland_behavioural_thinking_digital_zUeJoS3cTu8.txt`.
+
+LAW: Vast earns keep · work or die · meter ≠ work

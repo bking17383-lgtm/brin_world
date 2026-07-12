@@ -1,0 +1,11 @@
+MAINTENANCE · 2026-07-12T16:26:36-07:00
+KIND=REAL
+--- df ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdb         10G  9.3G  421M  96% /
+grow_log=OK mtime=1783898659 path=/home/bking17383/.stan/logs/brin6_grow.log
+tunnel=OK mtime=1783741363 path=/home/bking17383/.local/bin/vast_brin_tunnel.sh
+hired=OK mtime=1783898795 path=/home/bking17383/.stan/brin_hired.json
+keepalive_hint=OK mtime=1783741363 path=/home/bking17383/fleet/bus/jane/BRIN_VAST_GPU.txt
+check=/home/bking17383/fleet/bus/jane/JANE_HITME_WIRED.txt exists=True
+check=/var/log/nginx/error.log exists=False

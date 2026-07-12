@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T06:02:07-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:01:24-07:00
+window_chars=512000 · digested_bytes=3950331 · rules=11938 · pass=542
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_financin_marketi
+
+OUTPUT:
+**QUOTE:**
+"Of course, there are nightclubs which have the bogus queue, aren't there? They create a queue outside and then my daughter got scammed by that somewhere where you queue for bloody ages. You go and the place is totally empty."
+
+**RULE:**
+Identify and leverage artificial scarcity to enhance perceived value in marketing strategies.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Bernie Maidoff and his Ponzi scheme that really lasted for decades and he stole over $60 billion from investors including billionaires, celebrities, and banks. So what he did, he didn't beg for investors. He did the complete opposite."
+
+**RULE:**
+Create an aura of exclusivity or capacity limitations to attract and retain customers.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Supreme will release a limited product and they are just creating fake scarcity or when the club is actually empty inside but there is a big queue outside. This is how they are using this to create a fake FOMO."
+
+**RULE:**
+Generate false urgency through artificial scarcity to drive immediate purchases.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Red, orange and yellow are perceived as stimulating. They are good for pain relief, energy and alertness. Blue, green and purple, they are perceived as calming."
+
+**RULE:**
+Use color psychology to influence consumer perception and behavior in product design.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Red Bull sells over 10 billion cans a year valued at 20 plus billion dollars globally. Now in many videos like this it was told that Red Bull actually overcame Coke which is kind of misleading because it's not true."
+
+**RULE:**
+Create an emotional connection through unconventional marketing to outmaneuver established competitors.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Frederick the Great wanted people to eat the potato in Prussia. However, this is a foreign food. It looks a bit like a turd. It grows underground. Not a very attractive thing."
+
+**RULE:**
+Use exclusivity and perceived scarcity to make a product more desirable.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Employ all of the world's top male and female supermodels. Pay them to walk the length of the train handing out free shadow patruse for the entire duration of the journey."
+
+**RULE:**
+Incorporate unexpected elements or celebrities to enhance the experience and make it more appealing.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Red Bull, which was launched in 1987. So at the time the logic around soft drinks was about price plus scale plus taste and Red Bull broke all three."
+
+**RULE:**
+Challenge conventional wisdom by introducing a product that defies typical market expectations.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

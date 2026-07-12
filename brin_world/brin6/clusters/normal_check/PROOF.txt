@@ -1,0 +1,14 @@
+BRIN6.0 CHECK · 2026-07-12T16:26:15-07:00
+jane :8100=ok  public=200
+brin :8101=ok  public=200
+watcher=OK_gone
+TPG:
+last_sent: 2026-07-12T16:20:01-07:00
+to: tpgoround@gmail.com
+subject: jane tpg · brin · auto 2026-07-12T16:20:01-07:00
+bytes: 6337
+
+watchdog: watchdog err Command '['/usr/bin/python3', '/home/bking17383/jane/crew/brin_jane_fix_watchdog.py', 'watch']' returned no
+kids_on_disk=44
+BOTTOM LINE: check done · Jane not loaded · proof on disk
+BECAUSE: brin6 normal checking · Dream Law

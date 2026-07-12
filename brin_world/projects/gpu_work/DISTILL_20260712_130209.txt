@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T13:02:02-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:58:27-07:00
+window_chars=512000 · digested_bytes=8600561 · rules=26702 · pass=1154
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_03_LCavM96A2p0.t
+
+OUTPUT:
+**QUOTE:**
+"Brother Hen, why do you go around teach about dinosaurs? Well, Satan is using them to turn our own kids away from God. Somebody ought to set the record straight."
+
+**RULE:**
+Identify and counteract misinformation by educating on biblical truths through engaging media like videos and seminars.
+
+Source filename: 20260710_hovind_seminar_03_LCavM96A2p0.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

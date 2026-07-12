@@ -1,0 +1,31 @@
+{
+  "id": "uid_or_hash",
+  "kind": "modern|antique|oddball|unknown",
+  "name": "",
+  "use": "useful data \u00b7 what is it FOR",
+  "where": "geo zone \u00b7 drawer/attic/garage/room",
+  "geo": {
+    "lat": null,
+    "lon": null,
+    "zone_id": ""
+  },
+  "modern_match": {
+    "upc": "",
+    "brand": "",
+    "confidence": 0
+  },
+  "photos": [
+    "path_primary",
+    "path_second_if_over_50"
+  ],
+  "value": {
+    "liquid_est_usd": 0,
+    "insurance_est_usd": 0,
+    "over_50": false,
+    "second_shot_required": false,
+    "second_shot_done": false
+  },
+  "decision": "KEEP|SELL|TOSS|UNKNOWN",
+  "created": "",
+  "updated": ""
+}

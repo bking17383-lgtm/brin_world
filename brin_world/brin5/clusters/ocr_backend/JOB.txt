@@ -1,0 +1,4 @@
+JOB · ocr_backend
+KIND=REAL
+All OCR engines vote together · queue on disk · Jane lite · bots grind
+CLI: python3 ~/jane/crew/ocr_backend.py watch|once|status

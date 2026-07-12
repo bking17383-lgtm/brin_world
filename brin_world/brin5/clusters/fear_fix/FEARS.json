@@ -1,0 +1,113 @@
+{
+  "updated": "2026-07-12T16:24:16-07:00",
+  "law": "beyond Bad Nephew \u00b7 popular fears \u00b7 one basic fix \u00b7 no therapy claims",
+  "nephew": "https://bad.hitme.dev/",
+  "page": "https://brin.hitme.dev/pages/common-fear/",
+  "counts": {
+    "total": 10,
+    "nephew_lane": 1,
+    "beyond": 9
+  },
+  "fears": [
+    {
+      "id": "bad_date",
+      "fear": "Bad date \u00b7 weird call \u00b7 trapped socially",
+      "popular": true,
+      "nephew_lane": true,
+      "beyond": "Nephew covers this lane. Everything below needs a different fix.",
+      "fix": "Open Bad Nephew \u00b7 trusted contacts first \u00b7 hold for help \u00b7 leave.",
+      "basic": "Contacts before the date. App is useless empty.",
+      "link": "https://bad.hitme.dev/"
+    },
+    {
+      "id": "alone_night",
+      "fear": "Alone at night \u00b7 house sounds \u00b7 something wrong",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "A prank nephew character does not calm a dark house.",
+      "fix": "One room walk \u00b7 lights on path \u00b7 one trusted ping \u00b7 honest status (PARTIAL ok).",
+      "basic": "Eyes + one human. Not more scrapes. Not spam Roku Home.",
+      "link": "https://brin.hitme.dev/pages/roku/"
+    },
+    {
+      "id": "cant_reach",
+      "fear": "Can't reach family \u00b7 phone dies \u00b7 no answer",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "Nephew is for the date you're on \u2014 not the parent who won't pick up.",
+      "fix": "Write 2 backup numbers on paper \u00b7 one shared check-in time \u00b7 voicemail that says when you'll call back.",
+      "basic": "Paper survives dead phones. Ritual beats panic refresh.",
+      "link": ""
+    },
+    {
+      "id": "money_rent",
+      "fear": "Money / rent / house oxygen runs out",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "Comedy apps don't pay $11k. Liquidating the house for GPUs is not courage.",
+      "fix": "Nearest cash path first (goods you already own) \u00b7 boring work floor \u00b7 kill idle burn.",
+      "basic": "Samp inventory/sell \u00b7 kill Vast when idle \u00b7 refuse house liquidation for toys.",
+      "link": ""
+    },
+    {
+      "id": "tech_fails",
+      "fear": "Tech fails when you need it (TV / remote / 'smart' house)",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "Nephew can't flip Roku Permissive. Fancy without basics = fake alive.",
+      "fix": "Name the basic miss \u00b7 stop retry loops \u00b7 one human setting flip \u00b7 stamp PARTIAL honestly.",
+      "basic": "403 = policy. Permissive on stick. Screen share > spam.",
+      "link": "https://brin.hitme.dev/pages/roku/"
+    },
+    {
+      "id": "scam_urgency",
+      "fear": "Scam urgency \u00b7 'wire now' \u00b7 fake authority",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "A nephew joke is not a fraud filter. Urgency is the weapon.",
+      "fix": "STOP \u00b7 hang up \u00b7 call the org on a number you already own \u00b7 never root/wire from a cold ask.",
+      "basic": "Official API / own desk only. Refuse Schwab-root fantasies.",
+      "link": ""
+    },
+    {
+      "id": "stove_door",
+      "fear": "Did I leave the stove on / door unlocked?",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "Character apps don't close doors. Ritual does.",
+      "fix": "Same exit checklist every time: stove \u00b7 locks \u00b7 lights path \u00b7 phone + keys.",
+      "basic": "One laminated card by the door beats memory theater.",
+      "link": ""
+    },
+    {
+      "id": "away_home",
+      "fear": "Kids / pets / home while I'm away",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "Nephew is for your body on a date \u2014 not proof the house is fine.",
+      "fix": "One check channel you trust \u00b7 one person who has a key \u00b7 one return time said out loud.",
+      "basic": "Own the channel. Partial truth > fake 'all systems green'.",
+      "link": "https://brin.hitme.dev/"
+    },
+    {
+      "id": "useless",
+      "fear": "I'm useless / replaceable / forgotten",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "Level meters and nephew skins don't prove you matter.",
+      "fix": "One real job finished today that another human can use \u00b7 proof on disk or in their hands.",
+      "basic": "REAL work + proof > Tamagotchi XP. Grow the thing that ships.",
+      "link": ""
+    },
+    {
+      "id": "death_meaning",
+      "fear": "Death \u00b7 meaning \u00b7 why build anything",
+      "popular": true,
+      "nephew_lane": false,
+      "beyond": "A bad-nephew gag is too small for the big fear. Don't sell therapy.",
+      "fix": "Name who this is for \u00b7 do one act of care \u00b7 keep moral lines (house, widow frame, refuse harm).",
+      "basic": "Purpose is practiced. Freedom to dream \u2260 force-liquidate love.",
+      "link": ""
+    }
+  ]
+}

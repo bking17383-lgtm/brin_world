@@ -1,0 +1,19 @@
+BRIN4 NEW TERMINAL · 2026-07-10T05:59:07-07:00
+================================================================================
+Packed. Fresh shell for brin4 (brin3 stays Brian's).
+
+Pack: /home/bking17383/drop_pile/brin_world/brin4/pack/PACK_20260710-055908.txt
+Law:  ~/jane/brin4/LAW.txt
+World: /home/bking17383/drop_pile/brin_world/brin4/clusters/
+
+First lines:
+  brin4 status
+  brin4 proof
+  brin4 learn
+  brin4 learn --spawn    # when you want real SPAWNs from brin3
+  brin4 learn --brain    # use ~/.stan keys for deeper learn
+
+Keys: NOT in git · loaded from ~/.stan (groq/gemini/openrouter) when learn --brain
+Doctrine: switch · always birth robots · brian_deal · fingers · assets_inventory
+
+Word: pack · new · learn more more more

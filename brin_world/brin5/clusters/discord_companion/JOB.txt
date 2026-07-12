@@ -1,0 +1,4 @@
+JOB · discord_companion
+updated=2026-07-10T22:43:18-07:00
+KIND=REAL
+1) Follow Brian voice channels 2) Learn notes to learn/ + LEARN.jsonl 3) !jane queue for Auntie 

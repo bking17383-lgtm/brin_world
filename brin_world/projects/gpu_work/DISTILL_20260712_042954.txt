@@ -1,0 +1,68 @@
+GPU WORK · 2026-07-12T04:29:34-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:26:37-07:00
+window_chars=512000 · digested_bytes=2943770 · rules=8740 · pass=410
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+OUTPUT:
+**QUOTE:**
+"to the kids and they're calling used to call Modern Man Homo Sapien today they're calling us homo sapien sapien wow what does that mean well sapen means wise So today we're the Wise Wise man"
+
+**RULE:** 
+Verify if "homo sapien sapien" is a recognized term in anthropology; if not, clarify its meaning or origin.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=84000 -----
+**QUOTE:**
+"if you believe your ancestors were a monkey you're a fool there's no question that some of my ancestors probably swung by their necks but none of them swung by their tails"
+
+**RULE:** 
+Research the fossil evidence for bipedalism in early hominids and compare with Hovind’s claims about tail-swinging.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=94000 -----
+**QUOTE:**
+"if you find a fossil in the dirt all you know is it died you don't know it had any kits you sure can't prove it had different kits and why would you think a bone you found in the dirt can do something animals today cannot do which is produce something other than their kind"
+
+**RULE:** 
+Investigate scientific studies on speciation and evolution to determine if Hovind's claims about fossils are accurate.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=104000 -----
+**QUOTE:**
+"chimpanzees are still having babies why don't they make another human and let's watch it this time see evolution only happens in the imagination never in reality"
+
+**RULE:** 
+Examine genetic and biological studies on chimpanzees to understand their reproductive capabilities and compare with Hovind’s statements.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=114000 -----
+**QUOTE:**
+"where does the Stone Age fit into the Bible Well I think right after the flood people got off the ark and they faced a real hostile climate things had changed Noah couldn't tell his grandson to go to the hardware store and get him a shovel there were no hardware stores you would have to make stone tools because that you can make pretty quick it takes a while to dig the iron ore out of the ground and melt it down and make the steel tool so meanwhile you're going to starve to death"
+
+**RULE:** 
+Analyze historical and archaeological evidence for the development of stone tools post-Flood and compare with Hovind’s narrative.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=124000 -----
+**QUOTE:**
+"if you have really neat looking arrowheads they probably had more time to sit there and shape them nothing to do with intelligence"
+
+**RULE:** 
+Review anthropological studies on tool-making techniques and cognitive development in early humans to assess the relationship between tool complexity and human intelligence.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=134000 -----
+**QUOTE:**
+"there's no such thing as prehistoric did you know that word was added to the dictionary about 100 years ago I got some old dictionaries and looked up prehistoric 1766 it wasn't there no such thing as prehistoric"
+
+**RULE:** 
+Check etymological records for the origin of the term "prehistoric" and verify its usage in historical texts.
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=144000 -----
+**QUOTE:**
+"fossils have been found that are 18 inches long you didn't call orcan in those days you called the National
+
+LAW: Vast earns keep · work or die · meter ≠ work

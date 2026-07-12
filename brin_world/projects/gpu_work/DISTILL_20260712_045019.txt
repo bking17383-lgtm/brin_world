@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T04:50:11-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:48:19-07:00
+window_chars=512000 · digested_bytes=3171600 · rules=9434 · pass=440
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+OUTPUT:
+**QUOTE:**
+"trees are... stuck in the mud at the bottom of Spirit Lake many thousands of them are standing up in the vertical position and those trees are going to petrify they're already beginning to petrify it does not take long for things to petrify..."
+
+**RULE:**
+Implement a function `petrify` that simulates the process of petrification, where given a tree object with properties like `age`, `depth`, and `position`, the function updates these properties over time based on environmental factors such as water conditions and sediment. The simulation should reflect how trees can become petrified rapidly under certain conditions.
+
+**SOURCE FILENAME:**
+20260710_hovind_seminar_04_8OLavV3Z9oU.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

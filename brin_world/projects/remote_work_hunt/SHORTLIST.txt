@@ -1,0 +1,85 @@
+REMOTE WORK SHORTLIST · 2026-07-11T04:41:14-07:00
+================================================================
+LAW: no LinkedIn API key on disk · no Brian login used
+Boards: Remotive + RemoteOK (public)
+Total scored hits: 102 · shortlist: 25
+Errors: none
+
+FIT LANE: human face (Brian/Sarah) + AI hands (Jane lite / Brin bots)
+Insurance: Brian covers screw-ups · we still don't auto-apply
+
+1. [5] Senior AI Engineer · Lemon.io · remotive
+   https://remotive.com/remote-jobs/artificial-intelligence/senior-ai-engineer-2090986
+   salary=? · fit=human+AI ops/automation
+2. [4] Senior Product Manager · Lemon.io · remotive
+   https://remotive.com/remote-jobs/product/senior-product-manager-2090984
+   salary=? · fit=human+AI ops/automation
+3. [3] Administrative Assistant Entry Level · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-administrative-assistant-entry-level-recruitlytixs-hirings-1134679
+   salary=? · fit=human+AI ops/automation
+4. [3] Administrative Customer Support · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-administrative-customer-support-recruitlytixs-hirings-1134668
+   salary=? · fit=human+AI ops/automation
+5. [3] Administrative Data Entry File Clerk · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-administrative-data-entry-file-clerk-recruitlytixs-hirings-1134665
+   salary=? · fit=human+AI ops/automation
+6. [3] Architectural Drafter Designer · OnlineJobs.PH · remoteok
+   https://remoteOK.com/remote-jobs/remote-architectural-drafter-designer-onlinejobs-ph-1134584
+   salary=? · fit=human+AI ops/automation
+7. [3] Associate Data Analyst · Arabian Private Holdings · remoteok
+   https://remoteOK.com/remote-jobs/remote-associate-data-analyst-arabian-private-holdings-1134566
+   salary=? · fit=human+AI ops/automation
+8. [3] Computer User Support · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-computer-user-support-recruitlytixs-hirings-1134667
+   salary=? · fit=human+AI ops/automation
+9. [3] Creative Director YouTube · Flick · remoteok
+   https://remoteOK.com/remote-jobs/remote-creative-director-youtube-flick-1134582
+   salary=? · fit=human+AI ops/automation
+10. [3] Creative Strategist · Ramen Bae · remoteok
+   https://remoteOK.com/remote-jobs/remote-creative-strategist-ramen-bae-1134585
+   salary=? · fit=human+AI ops/automation
+11. [3] Customer Support · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-customer-support-recruitlytixs-hirings-1134678
+   salary=? · fit=human+AI ops/automation
+12. [3] Data Entry Specialist Assistant Administrator · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-data-entry-specialist-assistant-administrator-recruitlytixs-hirings-1134677
+   salary=? · fit=human+AI ops/automation
+13. [3] Data Entry Specialist Assistant Administrator · ReLytics Hire · remoteok
+   https://remoteOK.com/remote-jobs/remote-data-entry-specialist-assistant-administrator-relytics-hire-1134602
+   salary=? · fit=human+AI ops/automation
+14. [3] Data Entry Typist · Argus Medical Management, LLC · remoteok
+   https://remoteOK.com/remote-jobs/remote-data-entry-typist-argus-medical-management-llc-1134579
+   salary=? · fit=human+AI ops/automation
+15. [3] Director Educational Partnerships · Sonic Automotive · remoteok
+   https://remoteOK.com/remote-jobs/remote-director-educational-partnerships-sonic-automotive-1134581
+   salary=? · fit=human+AI ops/automation
+16. [3] Human Resources Administrative Coordinator · Enstar Group · remoteok
+   https://remoteOK.com/remote-jobs/remote-human-resources-administrative-coordinator-enstar-group-1134583
+   salary=? · fit=human+AI ops/automation
+17. [3] Human Resources Assistant · Recruitlytixs Hirings · remoteok
+   https://remoteOK.com/remote-jobs/remote-human-resources-assistant-recruitlytixs-hirings-1134680
+   salary=? · fit=human+AI ops/automation
+18. [3] Lead Paralegal · Finch · remoteok
+   https://remoteOK.com/remote-jobs/remote-lead-paralegal-finch-1134580
+   salary=? · fit=human+AI ops/automation
+19. [3] Regional Training Supervisor · Guild Garage Group · remoteok
+   https://remoteOK.com/remote-jobs/remote-regional-training-supervisor-guild-garage-group-1134586
+   salary=? · fit=human+AI ops/automation
+20. [3] SLT HDFC BB Mumbai · Aditya Birla Capital · remoteok
+   https://remoteOK.com/remote-jobs/remote-slt-hdfc-bb-mumbai-aditya-birla-capital-1134629
+   salary=? · fit=human+AI ops/automation
+21. [3] Senior Data Scientist · Lemon.io · remotive
+   https://remotive.com/remote-jobs/data/senior-data-scientist-2090982
+   salary=? · fit=human+AI ops/automation
+22. [3] Warehouse Inventory Clerk · Caribbean Bottling Company (Bahamas) Ltd. · remoteok
+   https://remoteOK.com/remote-jobs/remote-warehouse-inventory-clerk-caribbean-bottling-company-bahamas-ltd-1134648
+   salary=? · fit=human+AI ops/automation
+23. [2] Accounts Assistant · CXC Upstream Ltd · remoteok
+   https://remoteOK.com/remote-jobs/remote-accounts-assistant-cxc-upstream-ltd-1134628
+   salary=? · fit=human+AI ops/automation
+24. [2] Application · Conquer AI · remoteok
+   https://remoteOK.com/remote-jobs/remote-application-conquer-ai-1134673
+   salary=? · fit=human+AI ops/automation
+25. [2] Asset Management Specialist Water Wastewater Treatment · Woodard &amp; Curran · remoteok
+   https://remoteOK.com/remote-jobs/remote-asset-management-specialist-water-wastewater-treatment-woodard-amp-curran-1134569
+   salary=? · fit=human+AI ops/automation

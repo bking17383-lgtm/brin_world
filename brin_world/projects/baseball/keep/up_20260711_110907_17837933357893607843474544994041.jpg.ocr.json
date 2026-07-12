@@ -1,0 +1,21 @@
+{
+  "source": "identify_all",
+  "engine": "tesseract",
+  "path": "/home/bking17383/drop_pile/brin_world/projects/baseball/keep/up_20260711_110907_17837933357893607843474544994041.jpg",
+  "name": "up_20260711_110907_17837933357893607843474544994041.jpg",
+  "tag": "keep_wood",
+  "w": 1280,
+  "h": 1707,
+  "area": 2184960,
+  "chroma": 36.1,
+  "bw": false,
+  "chars": 293,
+  "years": [],
+  "brands": [],
+  "names": [
+    "Wihses",
+    "RGSS BSS",
+    "BUSS"
+  ],
+  "raw_preview": ">a F <\u2014 eel ' pee = } ws } S li pi ~ \u00a5 psi pe om me : ~~ = \u2014_\u2014 S eeu y * - < aed noe 7 ~ 7 ne 2 > #& . \u2014_\u2014 a , , { ys / = = ie \u00a5 \u2018 : E \u2014\u2014<\u2014__7 @ z . Mm Rey K ] la x he seta 7 SS = ane \u201cSS asd BS i a SAR * a 3 8 L Sy Wihses aL ee, | | / \u2014 ae : RGSS BSS SS A : ; : ae St ea OS el at"
+}

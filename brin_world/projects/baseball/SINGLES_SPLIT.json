@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "t": "2026-07-12T15:09:16-07:00",
+  "single_cards": 54,
+  "not_cards_junk": 50,
+  "piles_ignore": 1,
+  "singles_dir": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles",
+  "pretty_dir": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty",
+  "gallery": "/home/bking17383/drop_pile/brin_world/projects/baseball/singles_pretty/index.html",
+  "law": "ignore piles that cannot be read \u00b7 separate singles \u00b7 enhance crop"
+}

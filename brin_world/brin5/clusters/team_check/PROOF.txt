@@ -1,0 +1,6 @@
+PROOF · cluster=team_check
+written=2026-07-11T05:05:52-07:00
+source=dispatch:team_check
+KIND=STUB_UNTIL_WIRED
+files=README.txt,JOB.txt,handler.py,PROOF.txt
+engine=brin5.5

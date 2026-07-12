@@ -1,0 +1,222 @@
+source=20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+offset=24000
+len=8000
+ts=2026-07-12T08:26:10-07:00
+
+f you work for an
+organization of 100 people and you pull
+a sick day you don't really feel
+terrible about it okay but if if you're
+pulling a sick day means the other nine
+or eight people have to work quite a lot
+harder because you're not
+there natural kind of human instincts of
+reciprocation and obligation don't
+really scale up you know into you know
+there's the dunar number famously of 150
+people which is the size of sort of
+military units and Oxbridge colleges and
+so on and that there's that famous D
+danar number coined by Robin danbar once
+described as the number of people you
+know where you could join a
+conversation in which they were engaged
+with someone else without it feeling
+weird it's brilliant different most
+people know about 150 people where
+effectively you know you're at a party
+you see friend X who's one of your dumb
+Bar number one of your 150 people
+talking to a complete stranger and you
+can go over and join that conversation
+without feeling you're a bit of a kind
+of wallflower or being a bit of an idiot
+by butting in and that's the Dunbar
+number 150 there does seem to be some
+number around sports teams around 10 so
+that's a way of Designing for Humanity
+rather than designing for the organogram
+and third case would be I talking to
+someone at some a very successful
+British online retailer called AO
+appliances online is what it stands
+for and he said something fairly similar
+in terms of you know you know the brief
+to the staff is you know very simple
+briefs like treat the customer like you
+treat treat your
+grandmother and if you look at yourself
+in the mirror the shave test and you
+come home at the end of the day would
+your mom be proud of what you've done
+you know they actually said not not
+those kind of metrics of you know speed
+and you know efficiency and how many
+deliveries that you make but the way in
+which they kind of Define customer
+service and you know this would apply to
+call center staff as well is you know
+you know imagine treat the customer like
+you're talking to your
+grand I said there are lots of different
+ways you might talk to your your
+grandmother you've all got different
+grandmothers Etc but basically everybody
+knows what that means and similarly you
+know make your money proud because
+effectively the brief and I think you
+know I think undoubtedly you know one of
+the there are two great virtues to this
+one of which is that the metrics often
+actually get gained or they lead to a
+complete Distortion of
+behavior the second thing with metrics
+is that either people gain them to their
+own advantage or they obey them but find
+them stupid but the loss of autonomy
+that results when you're simply chasing
+a few metrics imagine what it's like to
+work in a call center where you're
+basically incentivized to uh get the get
+the customer off the phone as quickly as
+you possibly can okay the loss of
+autonomy and judgment uh that betokens I
+think and that that you know is deeply
+depressing it's deeply demotivating so a
+final case of that is Zappos we're
+talking to the Fantastic guy who is uh I
+think cheap marketing or or operating
+office of aapos you won't believe this I
+think that he he refused to make speed a
+measure in the call center he said the
+call is as long as it needs to be to
+solve the problem and they had one
+extraordinary outlier which was
+something like a customer service call
+which was seven hours long okay now I
+think it involved a couple of bathroom
+visits on both sides I have no idea what
+the problem was that actually occasioned
+that but that was almost a point of
+principle that if take s hours to solve
+the problem that's how long we spend on
+the line and so this this this business
+where in the urge for quantification and
+the urge for what you might call Des
+psychologization of problems in other
+words you define them by entirely
+objective non- psychological
+non-emotional
+measures we actually made we've actually
+created what I call Soviet style
+capitalism you know it's deeply
+demotivating it's all about kind of you
+know quarterly targets quarterly targets
+I mean at least the Soviet Union had a
+fiveyear plan okay we've got these
+stupid quarterly obsessions with you
+know revenue for you know meeting our
+forecast for Quarter Two okay and
+effectively people feel it's like
+metropolis and people feel fundamentally
+dehumanized by
+this um and you know and and the the
+persistent cost cutting has effectively
+destroyed much of the pleasure of the
+workplace I think you know because
+there's no discretion there's no sort of
+discretionary judgment allowed anymore
+because someone saw any deviation from
+this imaginary Optimum as being a
+cost and you know we we we go into work
+to some extent to exercise our Humanity
+you know you know and that would include
+not only economics or reason or logic if
+would also include things like ethics
+for example was fair and you know this
+attempt the great B Canadian philosopher
+I didn't really know much about until I
+came across him in a festival in Wales
+where he was speaking called John
+Ralston Saul who writes he writes
+actually I wish I'd known about this
+when I wrote my book because it is kind
+of uh there's a book famously called
+Pascal's bastards I think Vol sorry
+volta's
+bastards and it's all about how
+effectively the French in you know the
+French as distinct from the Scottish
+Enlightenment basically became fixated
+with
+reason which is one of kind of what he
+calls seven six six human skill sets I
+think ethics memory Instinct creativity
+you know he lists about six human
+qualities and what happened with the you
+know effectively with the French
+Enlightenment was that um they became
+utterly fixated with reason as a problem
+solving mechanism to the exclusion of
+anything else and he said it not
+designed to be used in
+isolation you've used this term
+psychological psych psychology
+psychology a few times psychologic yeah
+and psychological yeah in other words
+there's a different there's a different
+kind of mechanism for logic and decision
+making within the evolved human brain
+which is actually quite a lot more
+nuanced and more
+sophisticated uh than the kind of
+mechanisms for decision making that
+econom Ms theorize you know because it
+has to it has to account for imperfect
+information it has to account for
+variance in outcome it has to account
+for asymmetrical information and it has
+to account for imperfect trust so you
+know we've evolved to effectively
+operate in decision- making under
+uncertainty as Herbert Simon called it
+and yet most of the actual design of
+procedures that we encounter are
+designed for effectively information
+uh you know decision-making under
+certainty and that's a very special case
+which actually never applies completely
+I would argue um but well certainly very
+rarely actually occurs in the real world
+it mainly actually is found in kind of
+economic models you have a really good
+uh insight into why we think in this
+irrational illogical way which I love I
+think you talk about how if we were you
+know evolving on the Savannah if an
+animals very predictable and very
+logical they're a lot easier to catch
+yeah yeah can you just talk a bit about
+that cuz I no no no I mean I mean things
+like you know the ability to behave
+irrationally you know okay there's a
+claim and I by by the way of all the
+negative reviews I get they weren't
+where I expected at all there's about
+three pages in the book where I
+basically say being a bit Donald Trump
+has its virtues okay which is that no
+one's going to dick with you because
+they're not entirely sure what you're
+going to do now in mind okay I'm this is
+this does not mean I'm I'm absolutely an
+uncritical admirer of the of the Donald
+okay far from it but the guy has
+operated in like the New York real
+estate scene for quite a long time and
+one of the things you got to you got to
+learn in that business is you know no
+one's going to survive in New York real
+estate if they can actually predict what
+you're going to do okay right okay
+imagine okay that is not a world wh

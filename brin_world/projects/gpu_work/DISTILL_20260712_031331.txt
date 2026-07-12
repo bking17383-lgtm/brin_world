@@ -1,0 +1,26 @@
+GPU WORK · 2026-07-12T03:13:29-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Money / rent / house oxygen runs out
+KNOWN FIX: Nearest cash path first (goods you already own) · boring work floor · kill idle burn.
+BASIC: Samp inventory/sell · kill Vast when idle · refuse house liquidation for toys.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Immediate Cash Flow Plan
+
+**WHY_ITWORKS:** Utilizes existing resources and minimizes unnecessary expenses.
+
+**DO_NOW:**  
+1. Inventory unsold items.
+2. Sell goods for quick cash.
+3. Prioritize essential tasks over non-urgent ones.
+
+**DO_NOT:**  
+- Avoid liquidating assets for trivial purchases.
+
+LAW: Vast earns keep · work or die · meter ≠ work

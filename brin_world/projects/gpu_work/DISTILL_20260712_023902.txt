@@ -1,0 +1,71 @@
+GPU WORK · 2026-07-12T02:38:45-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:36:02-07:00
+window_chars=512000 · digested_bytes=1487605 · rules=3968 · pass=218
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+OUTPUT:
+**QUOTE:**
+"Listen kids carefully. If some teacher gets up and says 'Okay kid, You started like a slime and you slowly became a human.' That's a philosophy that's going to destroy your faith."
+
+**RULE:**
+Instruct students not to accept evolutionary narratives about their origins but to trust the Bible's account of creation.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Number one God made this world. Number two he owns it. Number three he makes the rules whether you like it or not. It belongs to him."
+
+**RULE:**
+Teach students that God is the creator and ruler of the universe, emphasizing His sovereignty.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Real serious trouble. That's why we better find a substitute."
+
+**RULE:**
+Highlight the need for salvation through Jesus Christ as a substitute for humanity’s sin.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Real serious trouble. That's why we better find a substitute."
+
+**RULE:**
+Emphasize the seriousness of sin and the necessity of finding a savior.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Real serious trouble. That's why we better find a substitute."
+
+**RULE:**
+Stress the importance of recognizing and addressing one’s sin through faith in Jesus Christ.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Real serious trouble. That's why we better find a substitute."
+
+**RULE:**
+Urge listeners to understand that salvation is necessary and can be found through faith in Christ.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Real serious trouble. That's why we better find a substitute."
+
+**RULE:**
+Advocate for the message of salvation through Jesus Christ as the solution to humanity’s sin problem.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=112000 -----
+**QUOTE:**
+"Real serious trouble. That's why we better find a substitute."
+
+**RULE:**
+Instruct on the concept of substitutionary atonement and the need for individual faith in Jesus Christ.
+
+LAW: Vast earns keep · work or die · meter ≠ work

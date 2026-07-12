@@ -1,0 +1,9 @@
+FAILURE INCIDENT · 20260712_eat_sutton_collx_spam
+================================================================================
+WHAT: eater_scan / eater_name stamped Don Sutton CollX raw>$2 on every tester chop
+SYMPTOM: catalog showed 5× same Don Sutton thumb · meters 116 objects · VALUE flood
+ROOT: chops counted as objects · CollX year variants treated as unique valuables · no today window
+BASIC_MISS: photos_only 12h catalog · collapse by player name · don't OCR-name every _obj
+STATUS: FIXED · 2026-07-12 · eater_today + divide_lane photos_only · tester chops in _tester/
+CATEGORY: eat · catalog · CollX
+OWN: eater / brin eater_scan

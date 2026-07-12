@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T11:44:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T11:40:18-07:00
+window_chars=512000 · digested_bytes=7692157 · rules=23767 · pass=1034
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_06_wZka7Yd2-o4.t
+
+OUTPUT:
+**QUOTE:**
+"feet thick of solid chalk / actually the Latin word krisha means chalk so the Cretaceous age they talk about in the textbook comes from the age of chalk that's all baloney there wasn't a chalk age there were layers of chalk formed during the flood"
+
+**RULE:**
+Identify geological formations as evidence of rapid formation processes, such as the thick layers of chalk mentioned, and attribute them to the Great Flood rather than gradual sedimentation. Use specific examples like the chalk cliffs in Dover, which are claimed to be 300 feet thick, to support the argument.
+
+**SOURCE:** `20260710_hovind_seminar_06_wZka7Yd2-o4.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

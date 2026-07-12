@@ -1,0 +1,9 @@
+FAILURE INCIDENT · 20260712_hovind_rule_spam
+================================================================================
+WHAT: hovind_context_grow appended 33k quote→rule rows with only 2 unique rules
+SYMPTOM: TEACH_READY 100% · quote_rules=33417 · wisdom not growing
+ROOT: every Rory sentence → same spreadsheet rule · every Hovind cue → same deep-time rule · append-only
+BASIC_MISS: distinct IF→THEN · skip duplicate rule+quote · tighten before more grow
+STATUS: FIXED · 2026-07-12 · hovind_tighten · grow skip-dupe · RULES_UNIQUE=12 · fat archived .gz
+CATEGORY: teach · hovind · meter
+OWN: hovind_rory / hovind_context_grow / hovind_tighten

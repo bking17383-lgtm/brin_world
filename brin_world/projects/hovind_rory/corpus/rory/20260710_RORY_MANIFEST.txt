@@ -1,0 +1,66 @@
+RORY SUTHERLAND MANIFEST · 2026-07-10T22:56:16-07:00
+[
+  {
+    "tag": "ad_man_ted",
+    "id": "audakxABYUc",
+    "title": "Life lessons from an ad man | Rory Sutherland",
+    "url": "https://www.youtube.com/watch?v=audakxABYUc",
+    "chars": 18901
+  },
+  {
+    "tag": "alchemy_10_rules",
+    "id": "UirCaM5kg9E",
+    "title": "RORY SUTHERLAND\u2019S 10 RULES OF ALCHEMY",
+    "url": "https://www.youtube.com/watch?v=UirCaM5kg9E",
+    "chars": 16633
+  },
+  {
+    "tag": "alchemy_welcome",
+    "id": "lhlS-Wds02M",
+    "title": "Rory Sutherland - Alchemy: The Surprising Power of Ideas That Don't Make Sense",
+    "url": "https://www.youtube.com/watch?v=lhlS-Wds02M",
+    "chars": 44262
+  },
+  {
+    "tag": "behavioural_thinking_digital",
+    "id": "zUeJoS3cTu8",
+    "title": "Rory Sutherland -  Behavioural Economics, Humans and Advertising",
+    "url": "https://www.youtube.com/watch?v=zUeJoS3cTu8",
+    "chars": 45620
+  },
+  {
+    "tag": "financin_marketing_genius",
+    "id": "C_HOa2yH1PA",
+    "title": "Rory Sutherland | Marketing Genius",
+    "url": "https://www.youtube.com/watch?v=C_HOa2yH1PA",
+    "chars": 31532
+  },
+  {
+    "tag": "irrationality_tedx",
+    "id": "4VuYiEbGQ9Q",
+    "title": "The Lost Genius of Irrationality: Rory Sutherland at TEDxOxford",
+    "url": "https://www.youtube.com/watch?v=4VuYiEbGQ9Q",
+    "chars": 38913
+  },
+  {
+    "tag": "lenny_marketing",
+    "id": "YErOtGMgTNg",
+    "title": "What most people miss about marketing | Rory Sutherland (Vice Chairman of Ogilvy UK, author)",
+    "url": "https://www.youtube.com/watch?v=YErOtGMgTNg",
+    "chars": 81417
+  },
+  {
+    "tag": "perspective_ted",
+    "id": "iueVZJVEmEs",
+    "title": "Rory Sutherland: Perspective is everything",
+    "url": "https://www.youtube.com/watch?v=iueVZJVEmEs",
+    "chars": 17258
+  },
+  {
+    "tag": "small_stuff_ted",
+    "id": "dkLcwHmnPV4",
+    "title": "Rory Sutherland: Sweat the small stuff",
+    "url": "https://www.youtube.com/watch?v=dkLcwHmnPV4",
+    "chars": 13124
+  }
+]

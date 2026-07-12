@@ -1,0 +1,6 @@
+HOVIND_TIGHTEN · 2026-07-12T16:15:01-07:00
+KIND=REAL
+PASS · hovind_tighten · 24→24 rows · unique_rules=12
+before=24 unique=12 slim=24
+freed_rows=0
+LAW: wisdom over volume · grow must not re-spam

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T15:02:12-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:58:20-07:00
+window_chars=512000 · digested_bytes=9829795 · rules=30650 · pass=1316
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.t
+
+OUTPUT:
+**QUOTE:**
+"Before the Flood when people lived to be 900, the reptiles would get to be really big. I think dinosaurs were big lizards that lived with Adam and Eve."
+
+**RULE:**
+Implement a simulation where dinosaur-like creatures grow at an accelerated rate due to their genetic makeup, reflecting the idea of potential for significant growth over long lifespans.
+
+**SOURCE:** 20260710_hovind_seminar_02_OZrmWqg5zqQ.txt @off=80000
+
+LAW: Vast earns keep · work or die · meter ≠ work

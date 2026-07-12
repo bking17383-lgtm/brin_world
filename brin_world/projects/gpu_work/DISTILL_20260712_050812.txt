@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T05:08:05-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T05:04:20-07:00
+window_chars=512000 · digested_bytes=3356003 · rules=10089 · pass=464
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.tx
+
+OUTPUT:
+**QUOTE:**
+"rules and the strongest survive might / makes right there's no way to tell right from wrong I had a professor tell me one time there are no absolutes I said are you absolutely sure blew his little brain now let me think for just a minute how can I be absolutely yeah of course they're absolutes kids today are wandering around in this world with no moral anchor because they don't know right from wrong they really don’t they’re simply is no way to tell."
+
+**RULE:**
+Identify and challenge absolute statements or beliefs, especially those that undermine moral anchors. Encourage the exploration of objective truths found in religious texts like the Bible.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

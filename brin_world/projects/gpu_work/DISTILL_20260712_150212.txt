@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T15:02:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:58:20-07:00
+window_chars=512000 · digested_bytes=9829795 · rules=30650 · pass=1316
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.t
+
+OUTPUT:
+**QUOTE:**
+"Reptiles grow all their life they never stop. Before the Flood, when people lived to be 900, the reptiles would get really big. Dinosaurs were big lizards that lived with Adam and Eve."
+
+**RULE:**
+Implement a growth simulation for reptiles in a virtual ecosystem where the lifespan of these creatures is significantly extended (up to 900 years), allowing them to grow to enormous sizes over time. This model should account for the gradual increase in size as a function of age, reflecting the idea that dinosaurs were large lizards living alongside humans.
+
+**SOURCE FILENAME:**
+20260710_hovind_seminar_02_OZrmWqg5zqQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

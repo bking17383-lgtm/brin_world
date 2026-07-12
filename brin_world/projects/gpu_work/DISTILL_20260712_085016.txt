@@ -1,0 +1,60 @@
+GPU WORK · 2026-07-12T08:50:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T08:46:10-07:00
+window_chars=512000 · digested_bytes=5678980 · rules=17447 · pass=770
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_02_OZrmWqg5zqQ.tx
+
+OUTPUT:
+**QUOTE:**
+"coffers would come / that would walk after their own lust and they would be saying where is the promise of his coming for since the fathers fell asleep all things continue as they were from the beginning of the creation"
+
+**RULE:**
+Implement a function `validate_fossil_records` to check the accuracy of fossil records in educational materials, ensuring they align with biblical teachings. The function should compare the claimed age and characteristics of fossils against the expected values based on biblical timelines.
+
+```python
+def validate_fossil_records(records):
+    """
+    Validate the accuracy of fossil records against biblical teachings.
+    
+    Args:
+    - records (list): A list of dictionaries containing 'name', 'age', and 'characteristics' keys for each record.
+    
+    Returns:
+    - dict: A dictionary indicating whether each record is accurate or inaccurate, with reasons.
+    """
+    inaccuracies = {}
+    for record in records:
+        name = record['name']
+        age = record['age']
+        characteristics = record['characteristics']
+        
+        # Expected values based on biblical teachings
+        expected_age = "not specified"  # Fossils should not be dated millions of years old
+        expected_characteristics = ["human-like", "no signs of evolution"]  # Fossils should align with human creation
+        
+        if age != expected_age or any(char in characteristics for char in expected_characteristics):
+            inaccuracies[name] = f"Inaccurate: {age} years old, {characteristics}"
+    
+    return inaccuracies
+
+# Example usage
+fossil_records = [
+    {"name": "Nebraska Man", "age": "3.5 million years", "characteristics": ["half man half ape"]},
+    {"name": "Piltdown Man", "age": "40,000 years", "characteristics": ["human skull and ape jawbone"]},
+    {"name": "Neanderthal Man", "age": "230,000 to 40,000 years", "characteristics": ["old man with arthritis"]}
+]
+
+print(validate_fossil_records(fossil_records))
+```
+
+Cite source filenames: `20260710_hovind_seminar_02_OZrmWqg5zqQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

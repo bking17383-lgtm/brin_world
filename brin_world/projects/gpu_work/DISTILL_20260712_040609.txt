@@ -1,0 +1,66 @@
+GPU WORK · 2026-07-12T04:05:52-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T04:02:36-07:00
+window_chars=512000 · digested_bytes=2678072 · rules=7823 · pass=374
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_Y
+
+OUTPUT:
+**QUOTE:**
+"everybody assumes you're French unless you're a painter from the Middle Ages in which case you're not called Belgian at all you're called Flemish okay there're actually a lot of famous belgians but everybody assumes they're either French or they're called Flemish because they painted in the 16th century or something and interestingly for the same reason there aren't very many famous marketing campaigns to launch new Innovative products because when a product succeeds everybody forgets the fact that it was the marketing that was instrumental to its success."
+
+**RULE:**
+Identify and document the critical role of marketing in the success of innovative products. Ensure that marketing efforts are recognized and valued, even if they are overshadowed by the final product's success.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"Marketing plays a much greater role in both the speed of adoption and the success of adoption of anything remotely new or innovative but in hindsight, we forget the marketing and we don't say because of the great marketing I bought that product. We go I bought it because it was a great product."
+
+**RULE:**
+Acknowledge and appreciate the impact of marketing on the adoption and success of new products. Recognize that successful products often owe their success to effective marketing strategies, even if they are not always credited.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"Marketing plays a much greater role in both the speed of adoption and the success of adoption of anything remotely new or innovative but in hindsight, we forget the marketing and we don't say because of the great marketing I bought that product. We go I bought it because it was a great product."
+
+**RULE:**
+Incorporate lessons from historical successes to understand the importance of marketing in driving innovation and consumer adoption.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"First of all, when products succeed we forget the extent to which marketing was actually instrumental or decisive in that success. I mean let's Steve Jobs was not a technologist he was a pitch man he was a Huer."
+
+**RULE:**
+Understand and appreciate the role of non-technical skills such as marketing and sales in driving product success, recognizing that these roles are often undervalued.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"First of all, when products succeed we forget the extent to which marketing was actually instrumental or decisive in that success. I mean let's Steve Jobs was not a technologist he was a pitch man he was a Huer."
+
+**RULE:**
+Highlight and celebrate the contributions of marketers and salespeople who are often overshadowed by the technical achievements of product development teams.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"First of all, when products succeed we forget the extent to which marketing was actually instrumental or decisive in that success. I mean let's Steve Jobs was not a technologist he was a pitch man he was a Huer."
+
+**RULE:**
+Evaluate and appreciate the broader impact of marketing beyond just advertising, including positioning, communication, and customer engagement.
+
+----- SOURCE 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt @off=40000 -----
+**QUOTE:**
+"First of all, when products succeed we forget the extent to which marketing was actually instrumental or decisive in that success. I mean let's Steve Jobs was not a technologist he was a pitch man he was a Huer."
+
+**RULE:**
+Promote a balanced view of product development by acknowledging and valuing the contributions of both technical and non-technical teams, recognizing that successful products often require both innovation and effective marketing.
+
+----- SOURCE 20260
+
+LAW: Vast earns keep · work or die · meter ≠ work

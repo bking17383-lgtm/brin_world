@@ -1,0 +1,25 @@
+GPU WORK · 2026-07-12T00:59:28-07:00
+lane=common_fear · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin's GPU worker. Distill ONE actionable house fix. No therapy. No fluff. 6 short lines max.
+FEAR: Death · meaning · why build anything
+KNOWN FIX: Name who this is for · do one act of care · keep moral lines (house, widow frame, refuse harm).
+BASIC: Purpose is practiced. Freedom to dream ≠ force-liquidate love.
+Write: TITLE / WHY_IT_WORKS / DO_NOW (3 steps) / DO_NOT.
+
+
+OUTPUT:
+**TITLE:** Honor Her Memory
+
+**WHY_IT_WORKS:** Honoring a loved one’s memory can provide a sense of purpose and meaning, grounding you in the present.
+
+**DO_NOW:** 
+1. Frame a photo to hang in your home.
+2. Write a short letter expressing gratitude.
+3. Plant her favorite flowers outside.
+
+**DO_NOT:** Force-liquidate possessions or make decisions without reflection.
+
+LAW: Vast earns keep · work or die · meter ≠ work

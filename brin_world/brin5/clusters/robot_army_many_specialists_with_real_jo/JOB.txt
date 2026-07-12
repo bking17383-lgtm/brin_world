@@ -1,0 +1,4 @@
+JOB · robot_army_many_specialists_with_real_jo
+updated=2026-07-10T22:43:18-07:00
+KIND=REAL
+Robot army = many specialists with real jobs; start with assets scan + orphan hunt 

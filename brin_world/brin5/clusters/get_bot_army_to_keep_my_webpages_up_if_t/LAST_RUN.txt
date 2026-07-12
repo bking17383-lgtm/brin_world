@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "cluster": "get_bot_army_to_keep_my_webpages_up_if_t",
+  "stub": false,
+  "down": [],
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/get_bot_army_to_keep_my_webpages_up_if_t/PROOF.txt",
+  "bl": "PASS \u00b7 webpages_up \u00b7 down=0 \u00b7 /home/bking17383/drop_pile/brin_world/brin5/clusters/get_bot_army_to_keep_my_webpages_up_if_t/PROOF.txt"
+}

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T07:20:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T07:16:05-07:00
+window_chars=512000 · digested_bytes=4771608 · rules=14591 · pass=650
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.tx
+
+OUTPUT:
+**QUOTE:**
+"the idea of private property well he's got a good communist philosophy along with Bill Clinton"
+
+**RULE:**
+Identify and challenge any government-provided services or programs that infringe on personal freedoms. Advocate for limited government roles, emphasizing individual responsibility over state intervention in areas like healthcare, education, and social welfare.
+
+Source: 20260710_hovind_seminar_05_n0tmYLEkdM8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

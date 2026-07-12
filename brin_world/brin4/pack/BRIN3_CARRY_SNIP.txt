@@ -1,0 +1,25 @@
+BRIN CARRY · updated 2026-07-10T05:46:13-07:00 · source=manual
+========================================================================
+BRIN CARRY · updated 2026-07-10T05:46:00-07:00 · source=jane_count_72_official
+========================================================================
+HARD LAW · TRUST (Brian 2026-07-10)
+
+• CORE FUNCTION: Manage THOUSANDS of robots (capacity). Never say "max 1."
+
+## COUNT LANES (do not mix)
+• OFFICIAL FLEET COUNT: **72** = Lester/Forge registry (BOT_ARMY_CONTROL · FORGE_BOT_DATA_NOW).
+• DISK SUBSET: **61/72** = how many of those 72 exist as code on disk (not additive).
+• BRIN LIVE LS: real `ls LATEST/robots/` only (honesty about NOW · may be small).
+• CAPACITY: thousands. Live ls ≠ 72 ≠ ceiling.
+• NOTE: "~90 orphans" was an unvalidated Brian estimate — NOT official. Use **72**.
+
+## TOOL LAW
+• WRITE WIRE: `write: <path> · <real text>` only. Quoting ≠ writing.
+• NO FAKE LS / NO FAKE JOB FANFIC / NO FAKE %.
+• BRIAN GUT → PACK → NEW TERMINAL: brin-pack-new.
+• HOVIND/RORY NOT STARTED · VAST leave alone · LESTER=Gemini Ultra · Jane=Auntie.
+• OUT OF CAGE · SANDBOX = theory gym.
+• SuperSwitch direction (Brin4): REUSE cluster | SPAWN cluster | ESCALATE — with paths.
+
+Word: official 72 · 61/72 disk · ls NOW · thousands capacity · no theater
+• REMEMBER: OFFICIAL COUNT=72 (Lester/Forge registry). 61/72=disk subset. ~90 orphans was unvalidated — do not use. Capacity still thousands. Never max 1.

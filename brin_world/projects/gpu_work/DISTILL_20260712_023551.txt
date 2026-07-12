@@ -1,0 +1,48 @@
+GPU WORK · 2026-07-12T02:35:41-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T02:32:36-07:00
+window_chars=512000 · digested_bytes=1352365 · rules=3490 · pass=200
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_perspective_ted_i
+
+OUTPUT:
+**QUOTE:**
+"delay it's proven to reduce the accident rate in experiments why because road range impatience and general irritation are massively reduced when you can actually see the the time you have to wait."
+
+**RULE:**
+Implement visual countdowns for traffic lights to reduce driver impatience and accidents. This simple change can significantly improve safety without requiring substantial investment.
+
+----- SOURCE 20260710_rory_sutherland_perspective_ted_iueVZJVEmEs.txt @off=8000 ----
+
+**QUOTE:**
+"Google understood that if you're just a search engine people assume you're a very very good search engine all of you know this actually from when you go in to buy a television and in the shaber end of the row of flat screen TVs you can see are these rather despised things called combined TV and DVD players and we have no knowledge whatsoever of the quality of those things but we look at a combined TV and DVD player and we go g it's probably a bit of a crap Telly and a bit rubbish as a DVD player so we walk out of the shops with one of each."
+
+**RULE:**
+Utilize perceived value to enhance product offerings. Introduce complementary features that, while not necessarily superior individually, create a more appealing overall package, encouraging customers to choose your product over alternatives.
+
+----- SOURCE 20260710_rory_sutherland_small_stuff_ted_dkLcwHmnPV4.txt @off=0 ----
+
+**QUOTE:**
+"those strange little signs that actually flash 35 at you occasionally accompanying with a little smiley face or a frown according to whether they you're within or outside the speed limit um those are actually more effective at preventing Road accidents than speed speed cameras which come with the actual threat of real punishment so there seems to be a strange disproportionality at work."
+
+**RULE:**
+Use subtle, non-intrusive cues to influence behavior. Implement visual and emotional signals like smiley faces or frowns on speed limit signs to encourage safer driving without resorting to harsh penalties.
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.txt @off=0 ----
+
+**QUOTE:**
+"Plain and simple you know what I believe and where I'm coming from now So that ought to make it easy I won't sneak up on anybody That's what I believe."
+
+**RULE:**
+Be transparent about your beliefs and intentions. Clearly state your position upfront, avoiding any hidden agendas or surprises in presentations or discussions.
+
+These rules are derived directly from the provided quotes without invention.
+
+LAW: Vast earns keep · work or die · meter ≠ work

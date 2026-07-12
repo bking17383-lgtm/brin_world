@@ -1,0 +1,29 @@
+MAKE MODEL · locked 2026-07-10 · Jane validates · we stick to this
+================================================================================
+BRIAN SPEAKS:  "make me a robot"  (also: make a bot / build robots / spawn a cluster)
+              optional job after: "make me a robot to inventory assets"
+
+ONE WIRE:
+  → brin5 make …   (or: brin-make … · live talk · shell intercept)
+  → SPAWN or REUSE a cluster on disk
+  → proof = README.txt + JOB.txt + handler.py + PROOF.txt
+
+ROBOT = cluster folder under:
+  ~/drop_pile/brin_world/brin5/clusters/<name>/
+
+NOT THE MODEL:
+  · Chat essays / use-bot: money-maker lists
+  · Narrating robots without a folder
+  · Waiting in brin> for LLM to "create" bots
+
+COMMANDS:
+  brin5 make to find orphans
+  brin5 make "make me a robot to deal with Brian when busy"
+  brin-make make me a robot to inventory assets
+  # on https://brin.hitme.dev/ same phrase → same wire
+
+PROOF CHECK:
+  ls ~/drop_pile/brin_world/brin5/clusters/
+  brin5 proof
+
+Word: Brian speak → brin5 make → disk proof

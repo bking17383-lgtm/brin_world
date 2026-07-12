@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T03:56:21-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:54:15-07:00
+window_chars=512000 · digested_bytes=2582726 · rules=7584 · pass=362
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_financin_marketin
+
+OUTPUT:
+**QUOTE:**
+"Everybody who's in car sales tries to sell a car. When I try and sell a car, I'm asking myself a different question which is how can I be sure they come to me for their next car?"
+
+**RULE:** 
+Identify and leverage customer retention strategies by focusing on long-term relationships rather than one-time transactions. Establish trust through honest downelling and offering value that aligns with the customer's needs.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Sometimes, as Rory likes to say, you need to consider psychological solutions as well. Because psychological ones are very cheap and sometimes can deliver far better results than the technical ones."
+
+**RULE:** 
+Incorporate psychological tactics in marketing strategies that are cost-effective yet highly impactful. Use techniques like distractions (e.g., mirrors in elevators) or behavioral triggers (e.g., progress bars on websites) to enhance user experience without significant investment.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"While other car salesmen were trying to hit quotas, Joe was writing thank you cards. While others pushed upgrades, Joe remembered your daughter's birthday."
+
+**RULE:** 
+Focus on building strong customer relationships through personal touches and remembering important details about customers' lives. This can significantly enhance brand loyalty and customer satisfaction.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"People need distractions. People don't need speed."
+
+**RULE:** 
+Provide engaging content or activities to keep customers occupied and satisfied, even if the primary service (like elevator travel) might not be as fast as expected. This can improve overall customer experience without substantial investment in infrastructure.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Creating fake scarcity is the winner, especially if we are talking about luxury brands."
+
+**RULE:** 
+Artificially create a sense of exclusivity or limited availability to boost perceived value and desirability. This can be particularly effective in marketing high-end products where customers are willing to pay more for perceived rarity.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Red Bull, which was launched in 1987. So at the time the logic around soft drinks was about price plus scale plus taste and Red Bull broke all three."
+
+**RULE:** 
+Challenge conventional wisdom by introducing a product that defies traditional market assumptions. Red Bull's success lies in its ability to offer a unique value proposition that doesn't rely on standard metrics like affordability, large-scale distribution, or superior taste.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Marketing is about emotion, perception, and framing. It's not just about the best product, the best price, or even the best logic."
+
+**RULE:** 
+Focus on emotional connections and perceptions to influence consumer behavior. Effective marketing should aim to create positive associations and narratives around a brand that resonate with customers' emotions and values.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"The interesting thing about tennis is that the entire drama and exciting narrative of tennis is created by the scoring system."
+
+**RULE:** 
+Design systems and processes that create engaging narratives or experiences. For businesses, this could mean crafting user interfaces, customer journeys, or marketing campaigns that are inherently more compelling due to their structure.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

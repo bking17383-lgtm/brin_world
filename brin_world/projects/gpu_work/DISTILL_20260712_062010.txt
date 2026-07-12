@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T06:20:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T06:16:18-07:00
+window_chars=512000 · digested_bytes=4126815 · rules=12456 · pass=566
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_01_uDV46q8LkAo.tx
+
+OUTPUT:
+QUOTE:
+"I mean, have you ever thought about it? Really what is the purpose to life? Why are we here? Where do we come from and where are we going when this life is over?"
+
+RULE:
+Explore fundamental questions of existence such as origin, purpose, and destiny. Encourage critical thinking by questioning widely accepted scientific narratives like evolution.
+
+SOURCE: /home/bking17383/drop_pile/brin_world/projects/hovind_rory/corpus/20260710_hovind_seminar_01_uDV46q8LkAo.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

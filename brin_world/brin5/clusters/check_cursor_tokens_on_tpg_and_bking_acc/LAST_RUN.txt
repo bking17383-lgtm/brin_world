@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "cluster": "check_cursor_tokens_on_tpg_and_bking_acc",
+  "stub": false,
+  "split_brain": true,
+  "tpg_remaining": 7313,
+  "proof": "/home/bking17383/drop_pile/brin_world/brin5/clusters/check_cursor_tokens_on_tpg_and_bking_acc/PROOF.txt",
+  "bl": "PASS \u00b7 token dual \u00b7 split=True \u00b7 rem=7313 \u00b7 /home/bking17383/drop_pile/brin_world/brin5/clusters/check_cursor_tokens_on_tpg_and_bking_acc/PROOF.txt"
+}

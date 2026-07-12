@@ -1,0 +1,94 @@
+GPU WORK · 2026-07-12T04:02:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:58:19-07:00
+window_chars=512000 · digested_bytes=2630701 · rules=7698 · pass=368
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_irrationality_ted
+
+OUTPUT:
+**QUOTE:**
+"Steve Jobs was not a technologist he was a pitch man. He was a brilliant salesman, a fantastic marketer when products succeed we forget the extent to which marketing was actually instrumental or decisive in their success."
+
+**RULE (RUNNABLE):**
+Identify and leverage the core selling points of your product through creative and psychologically informed marketing strategies rather than relying solely on technical features.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"Timing is so important that don't necessarily reject things simply because they failed in the past. One of the best products I've ever worked on was Facebook Meta TV by Facebook, which was discontinued despite being a brilliant product."
+
+**RULE (RUNNABLE):**
+Evaluate and iterate on your product based on market timing and consumer behavior rather than past failures or current trends.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"The urge to appear serious is in many ways a disaster in marketing. Good marketing often looks like something that could be the subject of a stand-up comedian's routine."
+
+**RULE (RUNNABLE):**
+Embrace humor and playfulness in your marketing efforts to make them more engaging and memorable.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"Sometimes the right thing to do is to get rid of things that are slightly weird, sometimes you kind of celebrate them. Distinctiveness really matters."
+
+**RULE (RUNNABLE):**
+Balance innovation with user comfort by carefully considering which unique features should be retained or removed based on their impact and acceptance.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"Visual distinctiveness and other forms of UX distinctiveness as I said don't go crazy weird but there's this concept of Maya which is maximally advanced yet acceptable."
+
+**RULE (RUNNABLE):**
+Design products with a balance between innovation and user acceptance, ensuring that unique features are both appealing and practical.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"Sometimes the right thing to do is to make things slightly counterintuitive. It's not always about making everything as straightforward as possible."
+
+**RULE (RUNNABLE):**
+Incorporate subtle, non-obvious features or behaviors into your product design that can enhance user experience without overwhelming them.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"Intelligence tests are multiple choice. They're all you know two buses leave a bus station one travels due north they all have an assumption of complete proportionality and linearity."
+
+**RULE (RUNNABLE):**
+Avoid oversimplifying complex problems by considering the nonlinear and multifaceted nature of real-world challenges.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+---
+
+**QUOTE:**
+"The entire identity of that champagne even you can't remember the number it's the name it's the one with the yellow label."
+
+**RULE (RUNNABLE):**
+Focus on creating a strong, distinctive brand identity that resonates emotionally and visually with your target audience.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_lenny_marketing_YErOtGMgTNg.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

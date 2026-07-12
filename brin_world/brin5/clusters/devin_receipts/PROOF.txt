@@ -1,0 +1,21 @@
+DEVIN RECEIPTS · Brin bot · 2026-07-12T16:28:02-07:00
+KIND=REAL
+LAW: Jane leads · Brin gets receipts · always · Devin-side post-delivery ACK only
+to_devin_inbox_files=33
+from_devin_replies=5
+last_from_devin=20260711T152456Z_jane.txt · 2026-07-11T08:24:56
+RECEIVED=0 · PENDING=4
+
+NO RECEIPT (nag):
+  ✗ heman-20260712 · need HEMAN_ACK · HEMAN copy
+      ask Dev: bash ~/jane/mail/devin-msg.sh to-jane "HEMAN_ACK" "OK"
+  ✗ google-key-20260712 · need GOOGLE_KEY_ACK · GOOGLE KEY LIVE
+      ask Dev: bash ~/jane/mail/devin-msg.sh to-jane "GOOGLE_KEY_ACK" "OK"
+  ✗ cbox-path-20260712 · need CBOX_PATH_ACK · CBOX PATH
+      ask Dev: bash ~/jane/mail/devin-msg.sh to-jane "CBOX_PATH_ACK" "OK"
+  ✗ pivot-shells-20260712 · need PIVOT_ACK · PIVOT · stop Google shells
+      ask Dev: bash ~/jane/mail/devin-msg.sh to-jane "PIVOT_ACK" "OK"
+ALERT: no from_devin AFTER tracked deliveries — Dev not polling (last reply Jul 11)
+
+BOTTOM LINE: 4 receipts missing · Brin watching
+BECAUSE: leader orders · bots verify · not Jane receptionist

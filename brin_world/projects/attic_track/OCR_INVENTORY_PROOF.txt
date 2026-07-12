@@ -1,0 +1,25 @@
+SHOVE · OCR INVENTORY · 2026-07-12T16:26:50-07:00
+========================================================================
+NAME: SHOVE · Sarah sponsor · organize hoarders
+PART1: inventory only · insurance/Dad broker = Part2 ignored
+EDGE: disk UIDs + zone counts beat Gemini Live
+SCALE: target ~6000 products
+
+ITEMS=141 · UNIQUE_UIDS=141
+KINDS={'antique_oddball': 70, 'modern': 1, 'unknown': 70}
+WITH_UPC=1 · VALUE_TRIAGE_OVER_50=0 · NEED_2ND_PIC=0
+build: added=73 skipped=2731 force=False
+
+ZONES (top):
+     52  workshop top drawer
+     43  house_pre_lodi
+     21  workshop
+     15  h_375fe0393a
+      8  home
+      1  test drawer
+      1  attic
+
+ITEMS FILE: /home/bking17383/drop_pile/brin_world/projects/attic_track/ITEMS.jsonl
+CLI: shove once | bulk | build | count | search | decide | zones
+SCAN: https://grayskull.hitme.dev/scan.html
+BOTTOM LINE: SHOVE remembers · just shove it · count on disk

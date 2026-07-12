@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T07:50:04-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T07:50:04-07:00
+window_chars=512000 · digested_bytes=5095327 · rules=15539 · pass=692
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"the Green River does not prove the Earth is millions of years old next question what about the Mars rock this article says are we really martians can't believe they cut down a tree to print that in a newspaper anyway the Mars Lander on the lunar landed on and tested Martian soil the sophisticated equipment did not even find a trace of a germ according to NASA"
+
+**RULE:**
+Verify scientific claims with multiple sources. Relying solely on skeptical articles without corroborating evidence can lead to misinformation.
+
+*Source:* `20260710_hovind_seminar_07_QpDSGVImMVQ.txt`
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,9 @@
+CBOX WATCH · 2026-07-12T16:28:02-07:00
+KIND=REAL
+law: Brin watches cbox/email · Jane too busy to answer phones
+inbox=/mnt/shared/GoogleDrive/MyDrive/convert_inbox
+cbox_videos_total=10
+new_since_last=0
+newest=20260712_082935_cbox_h_375fe0393a_20260712_082927.mp4 · 3569753b · 2026-07-12T08:29:35
+BOTTOM LINE: watching · no new cbox since last tick
+BECAUSE: Brian phones Brin channels · not Jane receptionist

@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T13:32:03-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T13:30:21-07:00
+window_chars=512000 · digested_bytes=8970423 · rules=27923 · pass=1202
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_05_n0tmYLEkdM8.t
+
+OUTPUT:
+**QUOTE:**
+"Adam sinned and God cursed it. He said something very fascinating I read my Bible for years before I caught this it just jumped out the page of me here one day Genesis chapter 3. God said to Adam Where Art Thou he was out hiding you know both his fig leaves on and the Lord said hast thou eaten of the tree that I commanded thou shouldest not eat of it look what Adam said the woman that thou gave us to be with me gave me of the tree and I did eat this is the type of confession you get out of your kids you know Adam did you eat off the tree well Lord that woman that you gave me you see him trying to pass the buck here it's mostly her fault and partly your fault God I mean if you hadn't given me that woman I wouldn't be in this mess but finally he confessed this and says yeah I ate it so he says to the woman did you do it she said the snake impelled me"
+
+**RULE:**
+Identify instances of shifting blame or deflection in Adam's response to God. Analyze how such behavior is common among individuals when confronted with wrongdoing, using examples from both religious texts and everyday life.
+
+Source: 20260710_hovind_seminar_06_wZka7Yd2-o4.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

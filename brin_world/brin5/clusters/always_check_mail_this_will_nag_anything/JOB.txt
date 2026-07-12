@@ -1,0 +1,4 @@
+JOB · always_check_mail_this_will_nag_anything
+updated=2026-07-10T22:43:18-07:00
+KIND=REAL
+always check mail. this will nag anything for "jane@hitme.dev" until jane wakes up and exectutes. the mail system routes all _@hitme.dev to bking17383@gmail.com 

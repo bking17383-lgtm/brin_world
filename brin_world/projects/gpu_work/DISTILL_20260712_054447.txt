@@ -1,0 +1,24 @@
+GPU WORK · 2026-07-12T05:44:40-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T05:44:40-07:00
+window_chars=512000 · digested_bytes=3775722 · rules=11352 · pass=518
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.tx
+
+OUTPUT:
+**QUOTE:**
+"English has changed radically in the last 1500 years, and Spanish, Italian, French, and Latin probably had a common root language. In Chinese, you see symbols that contain the gospel story, such as the symbol for boat being related to Noah's Ark."
+
+**RULE (runnable):**
+Analyze the etymology of key words in various languages to trace their origins and identify potential connections to biblical narratives. Use this method to explore linguistic roots that may support or challenge creationist theories.
+
+Source: 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,84 @@
+GPU WORK · 2026-07-12T03:56:05-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T03:54:15-07:00
+window_chars=512000 · digested_bytes=2582726 · rules=7584 · pass=362
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_financin_marketin
+
+OUTPUT:
+**QUOTE:**
+"Everybody who's in car sales tries to sell a car. When I try and sell a car, I'm asking myself a different question which is how can I be sure they come to me for their next car?"
+
+**RULE:** 
+Identify key customer touchpoints where you can build trust and establish long-term relationships rather than focusing solely on immediate transactions.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"While others push upgrades, Joe remembered your daughter's birthday."
+
+**RULE:** 
+Personalize interactions and remember details about customers to foster strong relationships and loyalty.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"People don't need speed. People need distractions."
+
+**RULE:** 
+Provide engaging content or activities to keep customers occupied and satisfied, even if the primary service is not immediately improving.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Frederick the Great declared the potato was now a royal vegetable that only members of the royal family could eat it."
+
+**RULE:** 
+Create perceived exclusivity or scarcity to make something more attractive and desirable.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Red Bull sells over 10 billion cans a year valued at 20 plus billion dollars globally."
+
+**RULE:** 
+Sometimes unconventional marketing strategies can be more effective than traditional approaches, focusing on emotion and perception rather than logic.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_financin_marketing_genius_C_HOa2yH1PA.txt
+
+---
+
+**QUOTE:**
+"Everything was going well for United, and then Phoebus Apollo decided to thwart their midfield efforts."
+
+**RULE:** 
+Acknowledge the role of chance and unpredictability in decision-making processes.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+
+---
+
+**QUOTE:**
+"Economics has almost a monopoly, an unconscious monopoly in many cases, over business decision-making and over government policy-making."
+
+**RULE:** 
+Consider the limitations of economic models that assume rational individual behavior. Integrate insights from behavioral economics to better understand human decision-making.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_irrationality_tedx_4VuYiEbGQ9Q.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

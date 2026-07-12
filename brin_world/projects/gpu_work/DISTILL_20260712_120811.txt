@@ -1,0 +1,44 @@
+GPU WORK · 2026-07-12T12:08:01-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T12:06:18-07:00
+window_chars=512000 · digested_bytes=8010318 · rules=24833 · pass=1076
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_rory_sutherland_alchemy_welcome
+
+OUTPUT:
+**QUOTE:**
+"Reverse benchmarking is a really interesting idea. Find out what the other people are doing badly and do it really, really well."
+
+**RULE:**
+Identify areas where competitors fail or underperform, then innovate to excel in those specific aspects. This approach can create unique selling points that differentiate your business from others.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_alchemy_welcome_lhlS-Wds02M.txt
+
+---
+
+**QUOTE:**
+"Most human behavior doesn't follow physical laws. Input A and you get B, but there's not a lot of sort of linear relationship one to the other."
+
+**RULE:**
+Understand that human behavior is complex and often unpredictable. Design interventions or strategies with this in mind, recognizing that small changes can have significant impacts.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_behavioural_thinking_digital_zUeJoS3cTu8.txt
+
+---
+
+**QUOTE:**
+"The context the medium and the interface within which a decision is taken may have a far greater effect on the decision we make than the long-term consequences of that decision."
+
+**RULE:**
+Optimize your product or service's environment to influence customer behavior positively. The way you present choices can significantly affect outcomes, so design interfaces and contexts that encourage desired actions.
+
+**SOURCE FILENAME:** 20260710_rory_sutherland_behavioural_thinking_digital_zUeJoS3cTu8.txt
+
+LAW: Vast earns keep · work or die · meter ≠ work

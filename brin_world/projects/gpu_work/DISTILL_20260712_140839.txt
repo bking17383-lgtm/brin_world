@@ -1,0 +1,26 @@
+GPU WORK · 2026-07-12T14:08:32-07:00
+lane=hovind_rory · model=qwen2.5:7b-instruct-q4_K_M · base=http://127.0.0.1:8000
+ok=True
+
+PROMPT JOB:
+You are Brin digesting Hovind/Rory teach from CONTEXT_ACTIVE. Write 8 lines: QUOTE (short) → RULE (runnable). Cite source filenames in the window. No invented quotes. No % theater.
+
+HOVIND/RORY CONTEXT_ACTIVE · 2026-07-12T14:04:09-07:00
+window_chars=512000 · digested_bytes=9246142 · rules=28750 · pass=1238
+LAW: working context for Brin grow/carry/GPU · not meter theater
+========================================================================
+
+----- SOURCE 20260710_hovind_seminar_07_QpDSGVImMVQ.t
+
+OUTPUT:
+**QUOTE:**
+"First Kings chapter 4 it says Solomon had 40,000 stalls of horses for his chariots and 12,000 Horsemen when you read the same parallel passage in 2 Chronicles 9 it says Solomon had 4,000 stalls for horses and chariots and 12,000 Horsemen. People say see there's a contradiction here was it 40,000 or 4,000? Both verses are perfectly fine; they had 10 horses per Chariot."
+
+**RULE:**
+To resolve the apparent contradiction in the number of horse stalls between First Kings and 2 Chronicles, consider that each chariot required 10 horses. Therefore, if Solomon had 40,000 stalls for his chariots, he would need 4,000 stalls for the horses (40,000 ÷ 10 = 4,000). The New International Version (NIV) and some other versions misinterpreted this detail.
+
+**SOURCE FILENAME:** 20260710_hovind_seminar_07_QpDSGVImMVQ.txt
+
+This rule applies to similar cases where the Bible mentions numbers that seem contradictory but can be reconciled by understanding additional context or details.
+
+LAW: Vast earns keep · work or die · meter ≠ work

@@ -1,0 +1,9 @@
+FAILURE INCIDENT · 20260712_identify_old_keep_mix
+================================================================================
+WHAT: OCR IDENTIFY_ALL mixed Jul11 keep/up_ junk (battery, heater dish, Dulac) into card ID
+SYMPTOM: "large BW" list was chroma traps · not baseball 8x10s
+ROOT: no 12h / filename-date gate on identify set
+BASIC_MISS: today window law · eater/baseball door · drop old keep from Sarah set
+STATUS: FIXED · 2026-07-12 · OCR_IDENTIFY_TODAY + OCR_TODAY_WINDOW_LAW
+CATEGORY: ocr · cards · mix
+OWN: jane lite / ocr_backend

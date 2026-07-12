@@ -1,0 +1,26 @@
+CURSOR TOKEN PROBE · 2026-07-12T13:10:53-07:00
+KIND=REAL
+law: TOKEN_LAW · tpg primary · agent status json = CLI truth · IDE window may differ
+
+=== TPG (live accessToken + agent status) ===
+live_email=tpgoround@gmail.com about_email=tpgoround@gmail.com tier=Ultra
+CURSOR_API_KEY_TPG=set spare=no
+membership=ultra individual=ultra
+plan_used=32687 / 40000 remaining=7313
+total_pct=21.79133333333333 auto_pct=31.808999999999997 api_pct=1.756
+msg_auto=You've used 22% of your included total usage
+msg_api=You've used 2% of your included API usage
+on_demand=0 / 200 remaining=200
+lane_ok=True
+
+=== BKING / IDE cache ===
+cli_authInfo_email=tpgoround@gmail.com team=None
+bking_api_key_on_disk=NO
+CURSOR_LOCKED=NO
+lock_detail=n/a
+throttle={'day': '2026-07-01', 'hour': '2026-07-01T03', 'daily': 5, 'hourly': 1, 'last': '2026-07-01T03:16:49.383557'}
+
+STALE_BKING_AUTHINFO=NO
+
+BOTTOM LINE: CLI lane=tpg Ultra with headroom · unlock old LOCK if present · THIS IDE chat only follows Settings account — open NEW chat after Settings → tpgoround
+BECAUSE: Brian asked bot to check both accounts · proof on disk

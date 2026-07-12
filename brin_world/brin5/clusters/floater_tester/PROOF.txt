@@ -1,0 +1,4 @@
+FLOATER TESTER · 2026-07-12T16:24:16-07:00
+KIND=REAL
+ok=True
+event_keys=['cluster', 'ts']

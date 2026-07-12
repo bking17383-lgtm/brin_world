@@ -1,0 +1,5 @@
+JOB · eater_scan
+updated=2026-07-12T04:33:00-07:00
+KIND=REAL
+Brin OCR for eater.hitme.dev ingest · photos + video frames.
+Land-first on eater · Brin chews · baseball CollX beep when raw>$2.

@@ -1,0 +1,46 @@
+BASEBALL TEACH · today window · 2026-07-12T16:15:01-07:00
+LAW: 12h stills only · large B&W first · no keep/up_ junk mix
+n=15
+
+## Runnable
+- IF chroma-BW up_ from prior day → NOT card · park not_cards
+- IF jersey GRAIG #9 → Graig Nettles
+- IF Dodgers #19 signed Jim/James Gilliam → Jim Gilliam
+- IF Reggie Jackson ink on BW plate shot → Reggie signed 8x10
+- IF Garvey #6 stretch 395 → Steve Garvey
+- IF Ken McMullen ink To Dave → Ken McMullen promo
+- IF Braves #44 BW swing → LIKELY Hank Aaron
+- IF 1971 Topps black border ATHLETICS vida blue → Vida Blue
+- IF pile Don Sutton black border → name once · don't CollX×year spam
+
+## Today IDs
+· BW01 [BW_LARGE] Play at base · runner #30 sliding · fielder with C-cap (Cubs/Reds) · ball in air
+    20260712_045732_082357_eat_1783857451611_0.jpg
+· BW02 [BW_LARGE] LIKELY Hank Aaron · Braves #44 mid-swing · home plate · BRAVES scoreboard · ump #23
+    20260712_045735_661760_eat_1783857455293_1.jpg
+· BW03 [BW_LARGE] Braves home-plate swing · ump #23 · scoreboard BRAVES + Union 76 · R/H/E 3-5-0 / 1-2-1
+    20260712_045743_984526_eat_1783857463638_2.jpg
+· BW04 [BW_LARGE] LIKELY Hank Aaron · #44 follow-through swing (side/rear)
+    20260712_045746_797022_eat_1783857466450_3.jpg
+· BW05 [BW_LARGE] Graig Nettles · Yankees #9 · name GRAIG on back · wall 395 · tag play
+    20260712_045751_912757_eat_1783857471431_4.jpg
+· BW06 [BW_LARGE] Jim Gilliam / James Gilliam · LA Dodgers #19 · signed
+    20260712_045759_468787_eat_1783857479101_5.jpg
+· BW07 [BW_LARGE] Dodgers dugout duo · #40 + #1 · signed (poss. Rick Sutcliffe era #40)
+    20260712_045805_547837_eat_1783857485027_6.jpg
+· BW08 [BW_LARGE] Reggie Jackson signed · home-plate swing · ump #23 · INN 3 / AT BAT 20
+    20260712_045812_204843_eat_1783857491732_7.jpg
+· BW09 [BW_LARGE] Steve Garvey · Dodgers #6 · stretch at 1B · wall 395
+    20260712_050719_037200_eat_1783858038252_0.jpg
+· BW10 [BW_LARGE] Ken McMullen · LA Dodgers · ink: To Dave / Best Wishes / Ken McMullen
+    20260712_050724_120596_eat_1783858043693_1.jpg
+· BW11 [BW_LARGE] Jim Gilliam / James Gilliam · LA #19 · (same subject as BW06, re-shot)
+    20260712_050731_096655_eat_1783858050703_2.jpg
+· BW12 [BW_LARGE] Reggie Jackson signed · home plate · ump #23 · INN 3 (near-dup of BW08)
+    20260712_050737_434509_eat_1783858056952_3.jpg
+· CL01 [PILE] 1975 Topps John Morlan Pirates pitcher (x2) · also Joe Ferguson · Dodgers frag · Giants NL frag
+    20260712_050741_239312_eat_1783858060847_4.jpg
+· CL02 [PILE] Don Sutton 1971 Topps #160 (black border) + 1970 Topps · Pete Richert 1971 · Dodgers stack
+    20260712_050747_811979_eat_1783858067293_5.jpg
+· CL03 [CARD] Vida Blue · Athletics · pitcher · 1971 Topps black-border (peace sign)
+    up_20260712_083138_17838702902798485743181372652613.jpg
